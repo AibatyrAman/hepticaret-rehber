@@ -1,0 +1,134 @@
+{
+  "slug": "toplu-urun-yukleme",
+  "summary": "Çok sayıda ürünü tek dosyadan ekleyin: şablonu seçin, örnek dosyayı doldurun, kontrol edin ve ürünlerinizi birlikte aktarın.",
+  "lead": "Ürünlerinizi tek tek girmek yerine bir tabloda hazırlayıp hepsini birlikte yükleyin. Aynı yöntemle mevcut ürünlerinizi de güncelleyebilirsiniz.",
+  "facts": [
+    { "icon": "clock", "label": "Süre", "value": "Birkaç adım" },
+    { "icon": "wallet", "label": "Gerekenler", "value": "Satıcı profili ve ürün dosyası" },
+    { "icon": "building", "label": "Sonuç", "value": "Ürünleriniz hesabınızda" }
+  ],
+  "flow": {
+    "title": "Toplu yükleme 4 adımda tamamlanır",
+    "steps": [
+      { "target": "adim-1", "label": "Şablonu seçin" },
+      { "target": "adim-2", "label": "Dosyayı hazırlayın" },
+      { "target": "adim-3", "label": "Yükleyin ve kontrol edin" },
+      { "target": "adim-4", "label": "Ürünleri aktarın" }
+    ],
+    "result": { "target": "sonra", "label": "Ürünleriniz hazır" }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            { "title": "Satıcı profili.", "text": "Sol üstteki **Aktif profil** menüsünden **Satıcı** seçili olmalı." },
+            { "title": "Ürün bilgileriniz.", "text": "Ürün adı, satış birimi ve birim fiyat her ürün için gerekir." },
+            { "title": "Sayfa.", "text": "Sol menüden [[Toplu içe aktarım]] sayfasını açın." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Ürün şablonunu seçin ve örnek dosyayı indirin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-1-sablon.webp", "alt": "Şablon seçme alanı, numaralı alanlarla", "width": 1600, "height": 576 },
+          "fields": [
+            "**Ürün şablonu** — Şablon, dosyanızdaki her sütunun hangi ürün bilgisine karşılık geldiğini belirler. Sistem dosyanızı böyle doğru okur.",
+            "**Boş örnek dosya** — CSV, Excel ve birkaç başka biçimde boş örnek indirebilirsiniz. Ürünlerinizi bu dosyaya satır satır yazarsanız sütun adlarıyla uğraşmazsınız.",
+            "[[Dosya kurallarını ve sütunları göster]] — Dosyanızda olması gerekenleri bir sonraki adımda inceleyin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Dosya kurallarını ve sütunları inceleyin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-kurallar.webp", "alt": "Dosya kuralları: zorunlu ve isteğe bağlı sütunlar", "width": 1600, "height": 576 },
+          "fields": [
+            "**Zorunlu sütunlar** — Ürün adı, satış birimi ve birim fiyat. Satış birimi, fiyatın koli ya da adet gibi hangi birim için geçerli olduğunu söyler.",
+            "**İsteğe bağlı sütunlar** — Kategori, kısa açıklama ve minimum sipariş gibi bilgiler zorunlu değildir; ama alıcıların ürününüzü bulmasını kolaylaştırır.",
+            "**Desteklenen dosyalar** — Ekranda izin verilen dosya biçimleri ve dosya sınırları yazar."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "**Mevcut bir ürünü güncellemek için** dosyadaki **Ürün ID** sütununu doldurun." }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "Dosyanızı yükleyin ve kontrol edin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-dosya.webp", "alt": "Dosya yükleme alanı ve Dosyayı kontrol et düğmesi", "width": 1600, "height": 586 },
+          "fields": [
+            "**Yükleme alanı** — Hazırladığınız dosyayı alana sürükleyin ya da tıklayıp seçin. Dosyanın adı ve boyutu alanda görünür.",
+            "[[Dosyayı kontrol et]] düğmesine basın. Dosya yüklenir ve her satır tek tek denetlenir."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Bu aşamada **henüz hiçbir ürün eklenmez**. Son kararı siz verirsiniz." }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Sonuçlara bakın ve ürünleri aktarın",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-4-sonuc.webp", "alt": "Kontrol sonuçları ve Sorunsuz Ürünleri Aktar düğmesi", "width": 1600, "height": 457 },
+          "fields": [
+            "**Kontrol sonuçları** — Dosyada bulunan ürün sayısını ve bunların kaçının aktarılabilir olduğunu görürsünüz.",
+            "[[Sorunsuz Ürünleri Aktar]] — Sonuçlar uygunsa bu düğmeye basın. Yalnızca kontrolden geçen satırlar aktarılır."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Uzun işlemler arka planda sürer. Aktarım başladığında ve tamamlandığında size e-posta gönderilir." }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Ürünleriniz hazır. Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Aktarım bitince durum **Tamamlandı** olur ve eklenen ürün sayısı görünür. Örneğimizde dört ürünün dördü de eklendi." },
+        { "type": "image", "image": { "src": "adim-5-tamam.webp", "alt": "Tamamlandı durumu ve eklenen ürün sayısı", "width": 1600, "height": 374 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Tamamlandı** — Aktarımın bittiğini gösterir.",
+            "**Eklenen** — Hesabınıza eklenen ürün sayısı. Hemen alttaki **Aktarım durumu** alanında yeni ve güncellenen ürünleri ayrıca izleyebilirsiniz."
+          ]
+        },
+        { "type": "paragraph", "text": "Yeni ürünlerinizi de aynı yöntemle tek dosyadan ekleyebilir ya da güncelleyebilirsiniz. Ürünleri tek tek yüklemek isterseniz [ürün yükleme rehberine](topic:urun-yukleme) bakın." }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "urun-yukleme", "title": "Ürünü tek tek yükleyin", "text": "Tek bir ürünü formla ekleyin." },
+    { "topic": "urun-yonetimi", "title": "Ürünlerinizi yönetin", "text": "Yüklediğiniz ürünleri düzenleyin ve takip edin." }
+  ],
+  "faq": [
+    { "question": "Dosyayı kontrol etmek ürün ekler mi?", "answer": "Hayır. Kontrol sırasında dosya denetlenir, ürün eklenmez. Ürünler yalnızca **Sorunsuz Ürünleri Aktar** düğmesine bastığınızda eklenir." },
+    { "question": "Hangi bilgiler zorunlu?", "answer": "Ürün adı, satış birimi ve birim fiyat. Kategori, kısa açıklama ve minimum sipariş gibi diğer sütunlar isteğe bağlıdır." },
+    { "question": "Mevcut ürünlerimi de güncelleyebilir miyim?", "answer": "Evet. Dosyada **Ürün ID** sütununu doldurmanız yeterlidir." },
+    { "question": "Boş bir dosyayı nereden alırım?", "answer": "**Toplu içe aktarım** sayfasındaki **Boş örnek dosya** düğmelerinden CSV, Excel ve diğer biçimleri indirebilirsiniz." }
+  ],
+  "cta": {
+    "title": "Ürünlerinizi tek dosyadan ekleyin",
+    "text": "Toplu içe aktarım sayfasını açın ve dosyanızı yükleyin.",
+    "label": "Toplu içe aktarıma git",
+    "href": "/dashboard/urunler/import"
+  }
+}

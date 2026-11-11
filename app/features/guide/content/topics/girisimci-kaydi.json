@@ -1,0 +1,144 @@
+{
+  "slug": "girisimci-kaydi",
+  "summary": "HepTicaret'e girişimci olarak kayıt: hesabınızı oluşturun, e-postanızı doğrulayın ve girişimci profilinizi adım adım açın.",
+  "lead": "Hesabınızı oluşturun, e-posta adresinizi doğrulayın ve girişimci profilinizi açın. Bu rehberin sonunda girişim bilgileriniz profilinizde kayıtlı olacak.",
+  "facts": [
+    { "icon": "user", "label": "Rol", "value": "Girişimci / bayilik alan" },
+    { "icon": "check", "label": "Doğrulama", "value": "E-posta ile 6 haneli kod" },
+    { "icon": "building", "label": "Sonuç", "value": "Girişimci profiliniz açık" }
+  ],
+  "flow": {
+    "title": "Kayıt 5 adımda tamamlanır",
+    "steps": [
+      { "target": "adim-1", "label": "Rolü seçin" },
+      { "target": "adim-2", "label": "Hesap oluşturun" },
+      { "target": "adim-3", "label": "E-postayı doğrulayın" },
+      { "target": "adim-4", "label": "Profili etkinleştirin" },
+      { "target": "adim-5", "label": "Girişimi tanıtın" }
+    ],
+    "result": { "target": "sonra", "label": "Doğrulama adımları" }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce hazırlayın",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            { "title": "E-posta adresi.", "text": "Doğrulama kodu bu adrese gelir; düzenli kullandığınız bir adres seçin." },
+            { "title": "Telefon numarası.", "text": "Kayıt formunda istenen iletişim numaranız." },
+            { "title": "Girişiminizin adı, sektörü ve aşaması.", "text": "Profil formunda bunları yazacaksınız." },
+            { "title": "Kısa girişim özeti.", "text": "İş fikriniz, kimlere hitap ettiğiniz ve hedefleriniz." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Girişimci rolünü seçin",
+      "blocks": [
+        { "type": "paragraph", "text": "Ana sayfadaki **Size En Uygun Rolü Seçin** alanında mor renkli **Girişimci** kartındaki [[Girişimci olarak kaydol]] bağlantısına tıklayın." },
+        { "type": "image", "image": { "src": "adim-1-rol.webp", "alt": "Ana sayfada Girişimci rol kartı işaretli", "width": 1600, "height": 656 } },
+        { "type": "note", "tone": "tip", "text": "Bu yoldan başladığınızda, kayıt bitince **doğrudan girişimci profil sayfanıza** gelirsiniz." }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Hesabınızı oluşturun",
+      "blocks": [
+        { "type": "paragraph", "text": "Kayıt ekranı üç aşamalıdır: hesap oluşturma, doğrulama, rol ve profil. İlk adımda yalnızca temel iletişim bilgileriniz istenir; girişim bilgilerinizi birazdan profilde gireceksiniz." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-hesap.webp", "alt": "Hesap oluşturma formu, numaralı alanlarla", "width": 1190, "height": 1354 },
+          "fields": [
+            "**Ad, Soyad** — Hesabınız bu isimle açılır; panelinizde de bu adı görürsünüz.",
+            "**Telefon, E-posta adresi** — Doğrulama kodu bu e-posta adresine gelir.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter; 12 veya daha fazla karakter daha güçlüdür. Aynı şifreyi tekrar alanına da yazın, \"Şifreler eşleşiyor\" yazısı doğru yazdığınızı gösterir.",
+            "**Kullanım Şartları ve Gizlilik Politikası** — Okuyup onay kutusunu işaretleyin.",
+            "[[Hesabımı oluştur]] düğmesine tıklayın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "E-posta adresinizi doğrulayın",
+      "blocks": [
+        { "type": "paragraph", "text": "E-posta adresinize 6 haneli bir kod gönderilir. Girişimci profilini etkinleştirebilmeniz için hesabınızın doğrulanmış olması gerekir." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-kod.webp", "alt": "6 haneli doğrulama kodu ekranı, numaralı alanlarla", "width": 1248, "height": 1228 },
+          "fields": [
+            "**6 haneli doğrulama kodu** — E-postanıza gelen kodu yazın.",
+            "[[Doğrula]] düğmesine tıklayın.",
+            "**Kod gelmediyse** — [[Kodu yeniden gönder]] ile tekrar isteyin ya da [[Yöntemi değiştir]] ile başka bir doğrulama yöntemi seçin."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Kod görünmüyorsa e-postanızın **istenmeyen e-posta (spam)** klasörüne de bakın." }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Girişimci profilini etkinleştirin",
+      "blocks": [
+        { "type": "paragraph", "text": "Doğrulamanın ardından girişimci profil sayfanız açılır. [[Profili etkinleştir]] düğmesine tıklayın; ekrana **Profil bilgileri** formu gelir." },
+        { "type": "image", "image": { "src": "adim-4-aktif.webp", "alt": "Girişimci profil sayfasında Profili etkinleştir düğmesi işaretli", "width": 1600, "height": 639 } }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Girişiminizi tanıtın",
+      "blocks": [
+        { "type": "paragraph", "text": "Sol taraftaki formu doldurup [[Profil bilgilerini kaydet]] düğmesine tıklayın. Bilgileriniz kaydedilince **Profil bilgileriniz kaydedildi** mesajı görünür." },
+        { "type": "image", "image": { "src": "adim-5-profil.webp", "alt": "Girişimci profili: profil bilgileri ve doğrulama adımları", "width": 1600, "height": 966 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Profil bilgileri** — **Girişim adı** alanına girişiminizin adını, **Sektör** alanına çalıştığınız alanı, **Girişim aşaması** alanına işinizin şu anki durumunu yazın. **Girişim özeti** alanında iş fikrinizi, kimlere hitap ettiğinizi ve hedeflerinizi birkaç cümleyle anlatın.",
+            "**Doğrulama adımları** — Sağdaki bu alanda iki adım yer alır: **Girişim profili** ve **Kimlik doğrulaması**."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "Girişim bilgilerinizi istediğiniz zaman profil sayfanızdan güncelleyebilirsiniz." }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Kaydınız tamam. Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Hesabınız ve girişimci profiliniz hazır. Sağdaki **Doğrulama adımları** alanındaki adımları buradan tamamlayabilirsiniz." },
+        {
+          "type": "fields",
+          "items": [
+            "**Girişim profili** — Kaydettiğiniz girişim bilgilerinizi kapsar.",
+            "**Kimlik doğrulaması** — Doğruladığınız hesabınızı bu profile bağlar; belge yüklemeniz gerekmez.",
+            "[[İncelemeye gönder]] — Her adımı, altındaki bu düğmeyle ayrı ayrı gönderirsiniz."
+          ]
+        }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "bayilik-ve-franchise-basvurusu", "title": "Bayilik ve franchise başvurusu", "text": "Girişimci olarak fırsatlara nasıl başvuracağınızı öğrenin." },
+    { "topic": "panel-kullanimi", "title": "Paneli tanıyın", "text": "Panelinizi ve profiller arasında geçişi görün." },
+    { "topic": "hesap-ve-guvenlik", "title": "Hesap ve güvenlik", "text": "Hesap bilgilerinizi ve güvenlik ayarlarınızı yönetin." }
+  ],
+  "faq": [
+    { "question": "Girişimci olarak kayıt kaç adımda tamamlanır?", "answer": "Beş adımda: rolü seçersiniz, hesabınızı oluşturursunuz, e-postanızı doğrularsınız, girişimci profilini etkinleştirirsiniz ve girişim bilgilerinizi kaydedersiniz." },
+    { "question": "Doğrulama kodu gelmezse ne yapmalıyım?", "answer": "Önce istenmeyen e-posta klasörünüze bakın. Ardından [[Kodu yeniden gönder]] bağlantısına tıklayın." },
+    { "question": "Girişim bilgilerimi sonradan değiştirebilir miyim?", "answer": "Evet. Girişim bilgilerinizi istediğiniz zaman profil sayfanızdan güncelleyebilirsiniz." },
+    { "question": "Kimlik doğrulaması için belge yüklemem gerekir mi?", "answer": "Hayır. Kimlik doğrulaması, doğruladığınız hesabınızı girişimci profilinize bağlar; belge yüklemeniz gerekmez." }
+  ],
+  "cta": {
+    "title": "Girişimci hesabınızı açın",
+    "text": "Hesabınızı oluşturun ve girişimci profilinizi başlatın.",
+    "label": "Girişimci olarak kaydol",
+    "href": "/kayit?redirect=%2Fhesabim%2Fprofiller%2Fentrepreneur"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "teklif-alma",
+  "summary": "Ürün sayfasındaki Doğrudan teklif gönder formuyla tedarikçiden teklif isteyin: miktarı, fiyat beklentinizi ve teslimat yerini yazın.",
+  "lead": "Beğendiğiniz ürünün sayfasından tedarikçiye doğrudan teklif talebi gönderin. Miktarı, fiyat beklentinizi ve teslimat yerini yazmanız yeterli.",
+  "facts": [
+    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
+    { "icon": "file", "label": "Nereden", "value": "Ürün sayfasındaki form" },
+    { "icon": "shield", "label": "Gizlilik", "value": "İletişim bilgileri gizli kalır" }
+  ],
+  "flow": {
+    "title": "Teklif talebi 3 adımda gönderilir",
+    "steps": [
+      { "target": "adim-1", "label": "Talep bilgilerini yazın" },
+      { "target": "adim-2", "label": "Seçenekleri ve notu ekleyin" },
+      { "target": "adim-3", "label": "Talebi gönderin" }
+    ],
+    "result": { "target": "sonra", "label": "Yanıtı takip edin" }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce hazırlayın",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            { "title": "Alıcı hesabınız.", "text": "Teklif talebi hesabınızla gönderilir." },
+            { "title": "İstediğiniz miktar.", "text": "Ürünün satış birimiyle düşünün; örneğin koli." },
+            { "title": "Teslimat yeri.", "text": "Teslimat ili veya ülkesi." },
+            { "title": "Şartlarınız.", "text": "Teslimat süresi, ödeme vadesi gibi beklentileriniz." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Talep bilgilerini yazın",
+      "blocks": [
+        { "type": "paragraph", "text": "Teklif almak istediğiniz ürünün sayfasını açın. Sağ taraftaki **Doğrudan teklif gönder** formu, talebinizi tedarikçiye iletmenin en kısa yoludur." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-1-form.webp", "alt": "Doğrudan teklif gönder formu, numaralı alanlarla", "width": 710, "height": 1396 },
+          "fields": [
+            "**Gizli iletişim güvencesi** — Tedarikçinin telefon ve e-posta bilgileri baştan gösterilmez. Bu bilgiler teklif ve pazarlıktan sonra, iki taraf da onay verdiğinde açılır.",
+            "**Talep edilen miktar** — İstediğiniz miktarı yazın. Alanın altında ürünün minimum sipariş miktarı yazar; daha azını giremezsiniz. **Satış birimi** ürünün kendi birimiyle hazır gelir.",
+            "**Teklif birim fiyat beklentiniz** — İsteğe bağlıdır. Hedef bir fiyatınız varsa birim başına yazın. Boş bırakırsanız fiyatı tedarikçi önerir.",
+            "**Teslimat ili / ülkesi** — Zorunludur. Tedarikçi teklifini teslimat yerine göre hazırlar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Seçenekleri ve notu ekleyin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-secenekler.webp", "alt": "Numune ve OEM kutuları, teklif notu ve gönder düğmesi", "width": 710, "height": 1040 },
+          "fields": [
+            "**OEM / private label üretim istiyorum** ve **Önceden numune gönderilmesini istiyorum** — İsteğe bağlı kutulardır. Ürünün kendi markanızla üretilmesini istiyorsanız birincisini, siparişten önce ürünü görmek istiyorsanız ikincisini işaretleyin.",
+            "**Teklif notu ve şartlarınız** — Teslimat süresi, ödeme vadesi ve teknik ayrıntılar gibi şartlarınızı yazın.",
+            "[[Teklif ver ve iletişimi başlat]] düğmesi talebi gönderir."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "Teklif notuna **telefon numarası ya da e-posta adresi yazmayın**. Form bu bilgileri bu aşamada kabul etmez." }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "Talebi gönderin",
+      "blocks": [
+        { "type": "paragraph", "text": "Her şey hazırsa [[Teklif ver ve iletişimi başlat]] düğmesine basın. Ekranda **Teklif Gönderildi** penceresini gördüğünüzde talebiniz tedarikçiye ulaşmış demektir." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-gonderildi.webp", "alt": "Teklif Gönderildi penceresi", "width": 960, "height": 540 },
+          "fields": [
+            "**Teklif Gönderildi** — Talebiniz tedarikçiye iletildi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Tedarikçi talebinizi yanıtladığında, teklifi panelinizdeki **Teklifler** sayfasından takip edebilirsiniz." }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "teklif-yonetimi", "title": "Teklifleri yönetin", "text": "Gelen ve gönderilen tekliflerinizi takip edin." },
+    { "topic": "teklif-onaylama", "title": "Teklifi onaylayın", "text": "Uygun teklifle anlaşmaya varın." },
+    { "topic": "urun-ve-tedarikci-arama", "title": "Ürün ve tedarikçi arayın", "text": "Teklif isteyeceğiniz ürünü bulun." }
+  ],
+  "faq": [
+    { "question": "Birim fiyat beklentisi yazmak zorunda mıyım?", "answer": "Hayır, isteğe bağlıdır. Boş bırakırsanız fiyatı tedarikçi önerir." },
+    { "question": "Hangi alanlar zorunlu?", "answer": "Talep edilen miktar ile teslimat ili / ülkesi zorunludur. Miktar, ürünün minimum sipariş miktarından az olamaz." },
+    { "question": "Tedarikçi telefonumu veya e-postamı görür mü?", "answer": "Baştan görmez. İletişim bilgileri, teklif ve pazarlıktan sonra iki taraf da onay verdiğinde açılır." },
+    { "question": "Teklif notuna iletişim bilgisi yazabilir miyim?", "answer": "Hayır. Form telefon numarası ve e-posta adresini bu aşamada kabul etmez." }
+  ],
+  "cta": {
+    "title": "Teklif istemeye başlayın",
+    "text": "Ürünlere göz atın, beğendiğiniz ürünün sayfasından teklif talebi gönderin.",
+    "label": "Ürünlere göz at",
+    "href": "/urunler"
+  }
+}

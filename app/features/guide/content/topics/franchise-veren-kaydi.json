@@ -1,0 +1,149 @@
+{
+  "slug": "franchise-veren-kaydi",
+  "summary": "Franchise markanız için HepTicaret hesabı açın, e-postanızı doğrulayın ve marka profilinizi adım adım tamamlayın.",
+  "lead": "Franchise markanızı HepTicaret'e taşımak için hesabınızı oluşturun, e-posta adresinizi doğrulayın ve marka profilinizi açın. Bu rehberin sonunda franchise ilanlarınızı oluşturmaya hazır olacaksınız.",
+  "facts": [
+    { "icon": "handshake", "label": "Kimler için", "value": "Franchise veren markalar" },
+    { "icon": "check", "label": "Adımlar", "value": "Hesap, doğrulama, marka profili" },
+    { "icon": "building", "label": "Sonuç", "value": "Marka profiliniz açık" }
+  ],
+  "flow": {
+    "title": "Kayıt 5 adımda tamamlanır",
+    "steps": [
+      { "target": "adim-1", "label": "Rolü seçin" },
+      { "target": "adim-2", "label": "Hesap oluşturun" },
+      { "target": "adim-3", "label": "E-postayı doğrulayın" },
+      { "target": "adim-4", "label": "Profili etkinleştirin" },
+      { "target": "adim-5", "label": "Marka bilgilerini girin" }
+    ],
+    "result": { "target": "sonra", "label": "İlanlarınıza başlayın" }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce hazırlayın",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Franchise markaları ve bayilik verenler aynı profili kullanır. Bu yüzden kayıt sırasında **Bayilik veren** profilini göreceksiniz. Marka ve franchise bilgilerinizi hesabı açtıktan sonra bu profilde girersiniz."
+        },
+        {
+          "type": "checklist",
+          "items": [
+            { "title": "Düzenli kullandığınız e-posta adresi.", "text": "Giriş bilginiz olur, doğrulama kodu da buraya gelir." },
+            { "title": "Telefon numaranız.", "text": "Hesap sahibi olarak size ulaşılacak numara." },
+            { "title": "Şirket adı.", "text": "Vergi levhanızdaki resmî unvanıyla." },
+            { "title": "Marka adı.", "text": "Şubelerinizin tabelasında yazdığı gibi." },
+            { "title": "Kısa marka tanıtımı.", "text": "Hikâyeniz, şube sayınız ve sunduğunuz destekler." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Bayilik / franchise veren rolünü seçin",
+      "blocks": [
+        { "type": "paragraph", "text": "Ana sayfadaki **Size En Uygun Rolü Seçin** alanında turuncu **Bayilik / franchise veren** kartını bulun ve [[Bayilik veren olarak kaydol]] bağlantısına tıklayın." },
+        { "type": "image", "image": { "src": "adim-1-rol.webp", "alt": "Ana sayfada Bayilik / franchise veren rol kartı işaretli", "width": 1600, "height": 651 } },
+        { "type": "note", "tone": "tip", "text": "Bu yoldan başladığınızda kayıt bitince **doğrudan profil sayfanıza** gelirsiniz." }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Hesabınızı oluşturun",
+      "blocks": [
+        { "type": "paragraph", "text": "Bu ilk adımda yalnızca kişisel iletişim bilgileriniz istenir. Marka ve franchise bilgilerinizi birazdan profilde gireceksiniz." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-hesap.webp", "alt": "Hesap oluşturma formu, numaralı alanlarla", "width": 1190, "height": 1194 },
+          "fields": [
+            "**Ad, Soyad** — Hesap sizin adınıza açılır; panelinizde bu adı görürsünüz.",
+            "**Telefon, E-posta adresi** — E-posta adresiniz giriş bilginizdir ve doğrulama kodu buraya gelir.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter. Daha güçlü bir şifre için 12 veya daha fazla karakter önerilir. **Şifreler eşleşiyor** yazısı doğru girdiğinizi gösterir.",
+            "**Kullanım Şartları ve Gizlilik Politikası** — Okuyup onay kutusunu işaretleyin.",
+            "[[Hesabımı oluştur]] düğmesine basın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "E-posta adresinizi doğrulayın",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-kod.webp", "alt": "6 haneli doğrulama kodu ekranı", "width": 1248, "height": 1320 },
+          "fields": [
+            "**6 haneli doğrulama kodu** — E-posta adresinize gelen kodu yazın.",
+            "[[Doğrula]] düğmesine basın. Marka profilinizi açmak için bu doğrulama gereklidir.",
+            "**Kod gelmediyse** — [[Kodu yeniden gönder]] ile tekrar isteyin ya da [[Yöntemi değiştir]] ile başka bir doğrulama yöntemi seçin."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Kod görünmüyorsa e-postanızın **istenmeyen (spam)** klasörüne de bakın." }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Profilinizi etkinleştirin",
+      "blocks": [
+        { "type": "paragraph", "text": "Doğrulamanın ardından **Bayilik veren** profil sayfanız açılır. [[Profili etkinleştir]] düğmesine tıklayın. Aktif profiliniz Bayilik veren olur ve sol menüye **Bayilik ilanları** ile **Başvurular** eklenir." },
+        { "type": "image", "image": { "src": "adim-4-etkinlestir.webp", "alt": "Bayilik veren profil sayfasında Profili etkinleştir düğmesi işaretli", "width": 1600, "height": 651 } }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Marka bilgilerinizi girin",
+      "blocks": [
+        { "type": "paragraph", "text": "**Profil bilgileri** formu açılır. Alanları doldurup [[Profil bilgilerini kaydet]] düğmesine basın; **Profil bilgileriniz kaydedildi** mesajını görürsünüz." },
+        { "type": "image", "image": { "src": "adim-5-profil.webp", "alt": "Bayilik veren profili: profil bilgileri ve doğrulama adımları", "width": 1600, "height": 864 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Profil bilgileri** — **Şirket adı** vergi levhanızdaki resmî unvanla, **Marka adı** ise franchise adaylarının tanıdığı isimle yazılır. **Yetkili kişi** ve **Yetkili telefonu**, markanız adına adaylarla iletişim kuracak kişiyi gösterir; kolay ulaşılabilecek bir numara yazın.",
+            "**Doğrulama adımları** — Şirket profilinizi ve belgelerinizi buradan incelemeye gönderirsiniz. Ayrıntılar için [firma doğrulama rehberine](topic:firma-bilgileri-ve-dogrulama) bakın."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "**Marka hakkında** alanını özenle yazın: markanızın hikâyesini, kaç şubeniz olduğunu ve franchise sisteminiz kapsamında eğitim, tedarik gibi hangi destekleri sunduğunuzu birkaç cümleyle anlatın. Bu bilgileri istediğiniz zaman güncelleyebilirsiniz." }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Kaydınız tamam. Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Panelinizde aktif profil artık **Bayilik veren**. Franchise markanız için hesabınız hazır." },
+        { "type": "image", "image": { "src": "adim-6-panel.webp", "alt": "Bayilik veren paneli ana sayfası", "width": 1600, "height": 533 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Aktif profil** — Şu an hangi profille çalıştığınızı buradan görürsünüz.",
+            "**Bayilik ilanları** ve **Başvurular** — Franchise ilanlarınızı buradan oluşturur, adaylardan gelen başvuruları izlersiniz.",
+            "**Sonraki adımlarınız** — Hesabınızı ve profilinizi tamamlamak için kalan adımları burada takip edin."
+          ]
+        }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "franchise-ilani", "title": "Franchise ilanı oluşturun", "text": "Markanızı franchise adaylarına tanıtın." },
+    { "topic": "firma-bilgileri-ve-dogrulama", "title": "Firma bilgilerinizi doğrulayın", "text": "Şirket profilini ve belgelerinizi incelemeye gönderin." },
+    { "topic": "panel-kullanimi", "title": "Panelinizi tanıyın", "text": "Menüleri ve araçları keşfedin." }
+  ],
+  "faq": [
+    { "question": "Franchise veren için ayrı bir kayıt var mı?", "answer": "Hayır. Franchise markaları ve bayilik verenler aynı profili kullanır. Kayıt akışı ve profil sayfası aynıdır; marka ve franchise bilgilerinizi profilde girersiniz." },
+    { "question": "Doğrulama kodu gelmezse ne yapmalıyım?", "answer": "Önce istenmeyen (spam) klasörünü kontrol edin. Ardından **Kodu yeniden gönder** bağlantısını kullanın." },
+    { "question": "Marka bilgilerini sonradan değiştirebilir miyim?", "answer": "Evet. Profil bilgilerini istediğiniz zaman güncelleyebilirsiniz; sol menüdeki **İşletme profili** sayfasından ulaşırsınız." },
+    { "question": "Franchise ilanlarımı nereden oluştururum?", "answer": "Profiliniz etkinleştikten sonra sol menüde yer alan **Bayilik ilanları** sayfasından." }
+  ],
+  "cta": {
+    "title": "Franchise markanızı HepTicaret'e taşıyın",
+    "text": "Hesabınızı oluşturun, marka profilinizi açın.",
+    "label": "Bayilik veren olarak kaydol",
+    "href": "/kayit?redirect=%2Fhesabim%2Fprofiller%2Ffranchisor"
+  }
+}

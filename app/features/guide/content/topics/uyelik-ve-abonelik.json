@@ -1,0 +1,162 @@
+{
+  "slug": "uyelik-ve-abonelik",
+  "summary": "Üyelik ücretsizdir. Tedarikçi aboneliğinde süreyi seçin, kupon ve ödeme adımını tanıyın; fatura bilgilerinizi ve kartlarınızı yönetin.",
+  "lead": "HepTicaret'e üye olmak ücretsizdir. Abonelik paketleri tedarikçi ve bayilik veren hesaplar içindir. Bu rehberde süreyi seçmeyi, kuponu ve ödeme adımını, ardından aboneliğinizi yönetmeyi anlatıyoruz.",
+  "facts": [
+    { "icon": "wallet", "label": "Üyelik", "value": "Ücretsiz" },
+    { "icon": "clock", "label": "Süre seçenekleri", "value": "Aylık, 6 aylık, yıllık" },
+    { "icon": "file", "label": "Yönetim", "value": "Tek sayfadan" }
+  ],
+  "flow": {
+    "title": "Abonelik 7 adımda yönetilir",
+    "steps": [
+      { "target": "adim-1", "label": "Sayfayı açın" },
+      { "target": "adim-2", "label": "Süreyi seçin" },
+      { "target": "adim-3", "label": "Denemeyi kullanın" },
+      { "target": "adim-4", "label": "Kupon girin" },
+      { "target": "adim-5", "label": "Ödemeye geçin" },
+      { "target": "adim-6", "label": "Bilgileri yönetin" },
+      { "target": "adim-7", "label": "Faturaları görün" }
+    ],
+    "result": { "target": "sonra", "label": "Aboneliğiniz kontrolünüzde" }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce bilin",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            { "title": "Üyelik ücretsizdir.", "text": "Alıcı ve bayilik alan profilleri için herhangi bir paket gerekmez." },
+            { "title": "Paketler kime?", "text": "Abonelik paketleri tedarikçi ve bayilik veren hesaplar içindir." },
+            { "title": "Satıcı profili.", "text": "Paket seçmek için aktif profiliniz Satıcı olmalıdır." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Abonelik sayfasını açın",
+      "blocks": [
+        { "type": "paragraph", "text": "Satıcı profilindeyken sol menüde **Yapılandırma** altındaki [[Abonelik ve faturalandırma]] bağlantısına tıklayın." },
+        { "type": "image", "image": { "src": "adim-1-menu.webp", "alt": "Sol menüde Abonelik ve faturalandırma bağlantısı işaretli", "width": 486, "height": 520 } },
+        { "type": "paragraph", "text": "**Abonelik ve ödemeler** sayfası açılır. Paket seçimi, ödeme ve faturalarınız bu sayfada bir arada." }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Süreyi seçin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-sure.webp", "alt": "Süre seçin alanı ve Ödeme özeti, numaralı", "width": 1600, "height": 663 },
+          "fields": [
+            "**Süre seçin** — Aylık paket $29,90, 6 aylık paket $159,00, yıllık paket $299,04. Uzun süre seçtiğinizde aylık maliyetiniz düşer.",
+            "**Ödeme özeti** — Seçiminize göre hemen güncellenir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "Ücretsiz denemeyi kullanın",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-deneme.webp", "alt": "1 ay ücretsiz dene kutusu ve Bugün ödenecek tutarı, numaralı", "width": 1600, "height": 646 },
+          "fields": [
+            "**1 ay ücretsiz dene** — Deneme hakkınız varsa bu kutu görünür ve işaretli gelir.",
+            "**Bugün ödenecek** — Kutu işaretliyken ₺0,00 olur; paketi ilk ay ücretsiz kullanırsınız."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Kupon kodunuzu girin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-4-kupon.webp", "alt": "Kupon kodu alanı ve Bugün ödenecek tutarı, numaralı", "width": 1600, "height": 655 },
+          "fields": [
+            "**1 ay ücretsiz dene** — İndirim kuponunuz varsa bu kutunun işaretini kaldırın.",
+            "**Kupon kodu** — Alan açılır. Kodu yazıp [[Uygula]] düğmesine tıklayın.",
+            "**Bugün ödenecek** — İndirim bu tutara yansır."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Paket fiyatları dolar cinsindendir. Ödeme, günün kuruyla Türk lirasına çevrilerek alınır; ekrandaki tutar da bu şekilde hesaplanır." }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Güvenli ödeme adımına geçin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-5-odeme.webp", "alt": "Kartımı PayTR'da güvenle kaydet kutusu ve Ödemeye devam et düğmesi, numaralı", "width": 720, "height": 700 },
+          "fields": [
+            "**Kartımı PayTR'da güvenle kaydet** — Kartınızı sonraki ödemelerde yeniden girmek istemiyorsanız işaretleyin.",
+            "[[Ödemeye devam et]] düğmesiyle güvenli ödeme adımına geçin."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Kart bilgileriniz HepTicaret sunucularına değil, doğrudan PayTR altyapısına iletilir. Ödeme tamamlanınca [[Aboneliği yönet]] düğmesiyle bu sayfaya dönersiniz." }
+      ]
+    },
+    {
+      "id": "adim-6",
+      "step": 6,
+      "title": "Fatura bilgilerinizi ve kartlarınızı yönetin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-6-yonetim.webp", "alt": "Fatura bilgileri ve Kayıtlı kartlar alanları, numaralı", "width": 1600, "height": 447 },
+          "fields": [
+            "**Fatura bilgileri** — [[Düzenle]] ile bilgilerinizi güncelleyin.",
+            "**Kayıtlı kartlar** — Abonelik başladığında kart ekleyebilir, varsayılan kartı seçebilir ya da bir kartı kaldırabilirsiniz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-7",
+      "step": 7,
+      "title": "Faturalarınıza ulaşın",
+      "blocks": [
+        { "type": "paragraph", "text": "**Faturalar** kısmında, ödeme sonrasında faturalarınız listelenir. Her birini PDF olarak indirebilirsiniz." },
+        { "type": "image", "image": { "src": "adim-7-fatura.webp", "alt": "Faturalar alanı işaretli", "width": 1600, "height": 227 } }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Aboneliğiniz kontrolünüzde. Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Paketinizi, kartlarınızı ve faturalarınızı istediğiniz zaman **Abonelik ve ödemeler** sayfasından yönetebilirsiniz. Ürünlerinizi yayına hazırlamaya devam edin." }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "urun-yukleme", "title": "Ürün yükleyin", "text": "Fotoğraf, fiyat ve teslimat bilgileriyle ürün taslağı oluşturun." },
+    { "topic": "firma-bilgileri-ve-dogrulama", "title": "Firma bilgilerinizi doğrulayın", "text": "Şirket profilini ve belgelerinizi incelemeye gönderin." },
+    { "topic": "hesap-ve-guvenlik", "title": "Hesap ve güvenlik", "text": "Şifre ve güvenlik ayarlarınızı yönetin." }
+  ],
+  "faq": [
+    { "question": "HepTicaret'e üye olmak ücretli mi?", "answer": "Hayır, üyelik ücretsizdir. Alıcı ve bayilik alan profilleri için herhangi bir paket gerekmez." },
+    { "question": "Abonelik paketleri kimler için?", "answer": "Abonelik paketleri tedarikçi ve bayilik veren hesaplar içindir." },
+    { "question": "Paket fiyatları nelerdir?", "answer": "Aylık paket $29,90, 6 aylık paket $159,00, yıllık paket $299,04. Uzun süre seçtiğinizde aylık maliyetiniz düşer." },
+    { "question": "Ödeme hangi para biriminde alınır?", "answer": "Fiyatlar dolar cinsindendir; ödeme günün kuruyla Türk lirasına çevrilerek alınır. Ekrandaki tutar da bu şekilde hesaplanır." },
+    { "question": "Kart bilgilerim güvende mi?", "answer": "Kart bilgileriniz HepTicaret sunucularına değil, doğrudan PayTR altyapısına iletilir." }
+  ],
+  "cta": {
+    "title": "Aboneliğinizi yönetin",
+    "text": "Paketinizi, kartlarınızı ve faturalarınızı tek sayfadan yönetin.",
+    "label": "Abonelik ve ödemeler",
+    "href": "/dashboard/aboneliklerim"
+  }
+}

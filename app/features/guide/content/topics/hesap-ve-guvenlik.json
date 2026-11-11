@@ -1,0 +1,142 @@
+{
+  "slug": "hesap-ve-guvenlik",
+  "summary": "Hesap ve güvenlik sayfasında adınızı güncelleyin, e-posta adresinizi ve şifrenizi değiştirin, oturumunuzu güvenle kapatın.",
+  "lead": "Hesap bilgileriniz tek sayfada toplanır. Adınızı güncelleyebilir, e-posta adresinizi ve şifrenizi değiştirebilir, işiniz bitince oturumunuzu güvenle kapatabilirsiniz.",
+  "facts": [
+    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
+    { "icon": "user", "label": "Nerede", "value": "Hesap ve güvenlik sayfası" },
+    { "icon": "shield", "label": "Sonuç", "value": "Hesabınız güncel ve güvende" }
+  ],
+  "flow": {
+    "title": "Hesap ayarları 5 adımda yönetilir",
+    "steps": [
+      { "target": "adim-1", "label": "Sayfayı açın" },
+      { "target": "adim-2", "label": "Bilgileri güncelleyin" },
+      { "target": "adim-3", "label": "E-postayı değiştirin" },
+      { "target": "adim-4", "label": "Şifreyi değiştirin" },
+      { "target": "adim-5", "label": "Oturumu kapatın" }
+    ],
+    "result": { "target": "sonra", "label": "Sırada ne var?" }
+  },
+  "sections": [
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Hesap ve güvenlik sayfasını açın",
+      "blocks": [
+        { "type": "paragraph", "text": "Sol menüdeki **Hesap ve güvenlik** bağlantısına tıklayın. Sayfanın en üstünde **Temel bilgiler** kartı yer alır; hemen altında e-posta ve şifre ayarları bulunur." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-1-sayfa.webp", "alt": "Temel bilgiler kartı: e-posta, ad soyad ve telefon", "width": 1600, "height": 377 },
+          "fields": [
+            "**E-posta adresi, Ad soyad, Telefon** — Hesabınızda kayıtlı bilgileriniz.",
+            "[[Düzenle]] — Adınızı, soyadınızı ya da telefonunuzu güncellemek için tıklayın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Temel bilgilerinizi güncelleyin",
+      "blocks": [
+        { "type": "paragraph", "text": "[[Düzenle]] düğmesine tıklayınca kart bir forma dönüşür. Değişikliği yapıp [[Kaydet]] düğmesine basın. Vazgeçerseniz [[İptal]] ile çıkabilirsiniz." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-bilgiler.webp", "alt": "Temel bilgiler düzenleme formu", "width": 1600, "height": 496 },
+          "fields": [
+            "**Ad, Soyad** — Hesabınızda görünen isim budur; doğru yazın.",
+            "**Telefon** — Numarayı değiştirirseniz telefon doğrulamanız sıfırlanır. Yalnızca numaranız gerçekten değiştiyse güncelleyin.",
+            "[[Kaydet]] ile kaydedin, [[İptal]] ile hiçbir şey değiştirmeden çıkın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "E-posta adresinizi değiştirin",
+      "blocks": [
+        { "type": "paragraph", "text": "**E-posta adresini değiştir** kartında [[E-postayı değiştir]] düğmesine tıklayın. Değişiklik iki adımda yapılır: önce hesabın size ait olduğunu onaylarsınız, sonra yeni adresinizi doğrularsınız." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-eposta.webp", "alt": "E-posta adresini değiştir formu", "width": 1600, "height": 729 },
+          "fields": [
+            "**Yeni e-posta adresi** — Kullanmak istediğiniz adresi yazın.",
+            "**Hesap sahipliğini nasıl onaylamak istersiniz?** — Onay kodunun mevcut e-postanıza ya da önceden doğrulanmış telefonunuza gönderilmesini seçin.",
+            "[[Onay kodu gönder]] düğmesine basın. Ardından yeni adresinize ayrı bir kod gelir; onu da girersiniz."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Her iki adım tamamlanana kadar **mevcut e-postanız** kullanılmaya devam eder. Telefonla onay için hesabınızda önceden doğrulanmış ve başka hesaplarla paylaşılmayan bir telefon bulunmalıdır. Her iki yönteme de erişemiyorsanız formdaki destek bağlantısını kullanabilirsiniz; ayrıntı için [destek rehberine](topic:destek) bakın." }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Şifrenizi değiştirin",
+      "blocks": [
+        { "type": "paragraph", "text": "**Şifre değiştir** kartında önce mevcut şifrenizi yazın. Böylece oturumunuz açık kalmış bir cihazda bile şifrenizi bilmeyen biri onu değiştiremez." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-4-sifre.webp", "alt": "Şifre değiştir formu, güç göstergesiyle", "width": 1600, "height": 783 },
+          "fields": [
+            "**Mevcut şifre** — Şu an kullandığınız şifre.",
+            "**Yeni şifre, Şifre tekrar** — Yeni şifreyi iki kez yazın; böylece yazım hatası olmaz.",
+            "**Şifre gücü** — Şifre en az 8 karakter olmalı; yaygın ya da tek karakterin tekrarından oluşan şifreler kullanılamaz. Daha güçlü bir şifre için 12 veya daha fazla karakter ve farklı kelimeler kullanın.",
+            "[[Şifreyi güncelle]] düğmesine basın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Şifre güncellendi, oturumu kapatın",
+      "blocks": [
+        { "type": "paragraph", "text": "Yeni şifreniz hemen geçerli olur. Güvenliğiniz için diğer cihazlardaki açık oturumlarınız kapatılır; bu cihazdaki oturumunuz açık kalır." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-5-sonuc.webp", "alt": "Şifrenizin güncellendiğini bildiren mesaj", "width": 1600, "height": 252 },
+          "fields": [
+            "**Şifreniz güncellendi. Diğer oturumlarınız kapatıldı.** — Bu mesajı gördüğünüzde işlem tamamdır."
+          ]
+        },
+        { "type": "paragraph", "text": "İşiniz bittiğinde, özellikle ortak kullanılan bir bilgisayardaysanız, sol menünün en altındaki [[Çıkış yap]] düğmesiyle oturumunuzu kapatın." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-6-cikis.webp", "alt": "Sol menünün altındaki Çıkış yap düğmesi", "width": 500, "height": 600 },
+          "fields": [
+            "[[Çıkış yap]] — Oturumunuzu bu cihazda kapatır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Hesabınız güncel. Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Bilgilerinizi ve şifrenizi istediğiniz zaman **Hesap ve güvenlik** sayfasından yönetebilirsiniz." },
+        { "type": "note", "tone": "tip", "text": "**Şifrenizi unutursanız:** giriş sayfasındaki [[Şifremi unuttum]] bağlantısına tıklayın, e-postanıza gelen altı haneli kodu girin ve yeni bir şifre belirleyin." }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "destek", "title": "Destek ekibine ulaşın", "text": "Sorunuzu destek ekibine nasıl iletirsiniz, adım adım görün." },
+    { "topic": "uyelik-ve-abonelik", "title": "Üyelik ve abonelik", "text": "Üyelik ücretlerini ve aboneliğinizi nasıl yöneteceğinizi öğrenin." },
+    { "topic": "panel-kullanimi", "title": "Paneli tanıyın", "text": "Panelinizdeki menüleri ve araçları keşfedin." }
+  ],
+  "faq": [
+    { "question": "Adımı ya da soyadımı nasıl değiştiririm?", "answer": "**Hesap ve güvenlik** sayfasında **Temel bilgiler** kartındaki **Düzenle** düğmesine tıklayın, **Ad** ve **Soyad** alanlarını düzeltip **Kaydet** ile kaydedin." },
+    { "question": "Telefon numaramı değiştirirsem ne olur?", "answer": "Telefon numarasını değiştirirseniz telefon doğrulamanız sıfırlanır. Bu yüzden numarayı yalnızca gerçekten değiştiyse güncelleyin." },
+    { "question": "E-posta adresimi değiştirirken eski adresim ne zaman geçersiz olur?", "answer": "Hesap sahipliğini onaylamak ve yeni e-postayı doğrulamak olmak üzere iki adım vardır. Her ikisi de tamamlanana kadar mevcut e-postanız kullanılmaya devam eder." },
+    { "question": "Şifre için kurallar nelerdir?", "answer": "Şifre en az 8 karakter olmalıdır; yaygın ya da tek karakterin tekrarından oluşan şifreler kullanılamaz. Daha güçlü bir şifre için 12 veya daha fazla karakter ve farklı kelimeler kullanın." },
+    { "question": "Şifremi değiştirince diğer cihazlardaki oturumlarım ne olur?", "answer": "Güvenliğiniz için diğer cihazlardaki açık oturumlarınız kapatılır. Şifreyi değiştirdiğiniz cihazdaki oturumunuz açık kalır." }
+  ],
+  "cta": {
+    "title": "Hesap ayarlarınıza gidin",
+    "text": "Bilgilerinizi, e-postanızı ve şifrenizi tek sayfadan yönetin.",
+    "label": "Hesap ve güvenlik",
+    "href": "/hesabim"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "slug": "bayilik-ve-franchise-basvurusu",
+  "summary": "Bayilik ve franchise fırsatlarını filtreleyin, ilan koşullarını inceleyin ve başvurunuzu gönderip panelinizden takip edin.",
+  "lead": "Doğrulanmış markaların bayilik ve franchise ilanlarını bulun, koşulları kendi bütçenizle karşılaştırın ve başvurunuzu birkaç alanla gönderin.",
+  "facts": [
+    { "icon": "search", "label": "Fırsatı bulma", "value": "Filtre ve marka araması" },
+    { "icon": "file", "label": "Başvuru", "value": "Bölge ve not isteğe bağlı" },
+    { "icon": "check", "label": "Takip", "value": "Bayilik Başvurularım sayfası" }
+  ],
+  "flow": {
+    "title": "Başvuru 5 adımda tamamlanır",
+    "steps": [
+      { "target": "adim-1", "label": "Fırsatları listeleyin" },
+      { "target": "adim-2", "label": "Filtreleyin ve arayın" },
+      { "target": "adim-3", "label": "Kartları karşılaştırın" },
+      { "target": "adim-4", "label": "İlanı inceleyin" },
+      { "target": "adim-5", "label": "Başvurunuzu gönderin" }
+    ],
+    "result": { "target": "sonra", "label": "Başvurunuzu takip edin" }
+  },
+  "sections": [
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Fırsatları listeleyin",
+      "blocks": [
+        { "type": "paragraph", "text": "**Bayilikler** sayfasında yayındaki bayilik ve franchise fırsatları kartlar halinde listelenir. Soldaki filtre paneliyle aramanızı daraltabilirsiniz." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-1-liste.webp", "alt": "Bayilikler sayfası: filtre paneli ve fırsat kartları", "width": 1600, "height": 1072 },
+          "fields": [
+            "**Fırsat Türü** — Bayilik, franchise ya da **Tüm fırsat türleri** arasından seçin.",
+            "**Fırsat kartları** — Yayındaki ilanlar burada kart olarak görünür."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Türe ve marka adına göre arayın",
+      "blocks": [
+        { "type": "paragraph", "text": "**Fırsat Türü** altında bayiliği ya da franchise'ı seçtiğinizde liste hemen güncellenir. Aklınızda belirli bir marka varsa **Marka Ara** kutusuna şirket ya da marka adını yazın." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-ara.webp", "alt": "Marka Ara ve Fırsat Türü seçili, tek ilan listede", "width": 1600, "height": 945 },
+          "fields": [
+            "**Marka Ara** — Şirket veya marka adını yazın; yalnızca eşleşen ilanlar kalır.",
+            "**Fırsat Türü** — Seçtiğiniz tür, listenin üstünde filtre etiketi olarak da görünür.",
+            "**Sonuç** — Aramanıza uyan ilan kartı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "Bütçenize uyan fırsatları süzün",
+      "blocks": [
+        { "type": "paragraph", "text": "Daha geniş aramalarda soldaki **Bayilik Filtreleri** başlığı altındaki seçenekleri kullanın. İşaretlediğiniz koşullara uyan ilanlar listede kalır." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-filtre.webp", "alt": "Bayilik filtreleri: yatırım bütçesi, royalty, amorti ve sektör", "width": 660, "height": 1220 },
+          "fields": [
+            "**Yatırım Bütçesi** — Size uygun bütçe aralığını işaretleyin.",
+            "**Royalty / Ciro Payı** — Tüm koşullar, royalty bedeli yok ya da ciro paylı seçeneklerinden birini seçin.",
+            "**Amorti / Geri Dönüş** — Yatırımın geri dönüş süresi aralığını seçin.",
+            "**Sektör** — Hedeflediğiniz sektörü işaretleyin. Hedef şehir için de aynı panelde seçenek bulunur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Kartı okuyun, ilanı inceleyin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-4-kart.webp", "alt": "Fırsat kartı: yatırım bilgileri ve Detaylı İncele düğmesi", "width": 880, "height": 870 },
+          "fields": [
+            "**Kart bilgileri** — Yatırım bütçesi, isim hakkı, geri dönüş süresi ve markanın aktif şube sayısı.",
+            "[[Detaylı İncele]] — İlgilendiğiniz ilanın sayfasını açar."
+          ]
+        },
+        { "type": "paragraph", "text": "İlan sayfasının üstünde toplam yatırımı, geri dönüş süresini ve kâr marjını görürsünüz. Aşağıda markanın tanıtımı ve kurulum bilgileri yer alır." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-5-detay.webp", "alt": "İlan detay sayfası: özet, hakkında, hızlı bilgiler ve bayilik bilgileri", "width": 1600, "height": 790 },
+          "fields": [
+            "**Özet** — Toplam yatırım, geri dönüş ve kâr marjı.",
+            "**Hakkında** — Markanın tanıtımı.",
+            "**Hızlı Bilgiler** — Metrekare kurulum maliyeti ve kurulum süresi.",
+            "**Bayilik Bilgileri** — İsim hakkı bedeli ve toplam bayilik sayısı gibi ayrıntılar."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "Başvurmadan önce bu koşulları **kendi bütçenizle karşılaştırın**." }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Başvurunuzu gönderin",
+      "blocks": [
+        { "type": "paragraph", "text": "Koşullar size uygunsa ilan sayfasındaki [[Başvuru Yap]] düğmesine basın. **Bayilik Başvurusu** penceresi açılır." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-6-form.webp", "alt": "Bayilik Başvurusu penceresi: hedef bölge, notlar ve gönder düğmesi", "width": 1000, "height": 870 },
+          "fields": [
+            "**Hedef Bölge** — Bayiliği açmayı düşündüğünüz şehir ya da ilçe. İsteğe bağlıdır; doldurmanız talebinizin değerlendirilmesini kolaylaştırır.",
+            "**Notlar** — Sektör deneyiminizi, hazır bir yeriniz olup olmadığını ve öğrenmek istediklerinizi kısaca yazın. İsteğe bağlıdır.",
+            "[[Başvuru profili oluştur ve başvur]] — İlk başvurunuzda düğme bu adı taşır; başvuru profiliniz oluşturulur ve başvurunuz markaya iletilir."
+          ]
+        },
+        {
+          "type": "figure",
+          "image": { "src": "adim-7-gonderildi.webp", "alt": "Başvuru Gönderildi onayı", "width": 1000, "height": 580 },
+          "fields": [
+            "**Başvuru Gönderildi** — Bu mesajı gördüğünüzde işlem tamamdır.",
+            "[[Başvurularımı görüntüle]] — Başvurularınızın listesine gider."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "**Bayilik Başvurularım** sayfasında hedef bölgenizi, notunuzu, başvuru tarihini ve başvurunun durumunu görürsünüz. Marka değerlendirdikçe durum güncellenir." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-8-takip.webp", "alt": "Bayilik Başvurularım sayfası: başvuru kartı", "width": 1600, "height": 634 },
+          "fields": [
+            "**Durum** — Başvurunun güncel durumu.",
+            "[[İlanı Gör]] — Başvurduğunuz ilanı açar.",
+            "**Hedef Bölge ve Başvuru Tarihi** — Gönderdiğiniz bilgiler.",
+            "**Notlar** — Başvurunuza yazdığınız not."
+          ]
+        }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "bayilik-ilani", "title": "Bayilik ilanı oluşturun", "text": "Markanız için bayilik ilanı yayınlayın ve yönetin." },
+    { "topic": "franchise-ilani", "title": "Franchise ilanı oluşturun", "text": "Franchise fırsatınızı ilan olarak yayınlayın." },
+    { "topic": "basvuru-yonetimi", "title": "Başvuruları yönetin", "text": "Markanıza gelen başvuruları nasıl inceleyeceğinizi görün." }
+  ],
+  "faq": [
+    { "question": "Hedef Bölge ve Notlar alanlarını doldurmak zorunlu mu?", "answer": "Hayır, ikisi de isteğe bağlıdır. Yine de doldurmanız markanın talebinizi değerlendirmesini kolaylaştırır." },
+    { "question": "Aynı ilana birden fazla kez başvurabilir miyim?", "answer": "Bir ilana bir başvuru yapılır. Başvurunuzu Bayilik Başvurularım sayfasından izleyebilirsiniz." },
+    { "question": "Başvurumun durumunu nereden görürüm?", "answer": "Bayilik Başvurularım sayfasında hedef bölgenizi, notunuzu, başvuru tarihinizi ve başvurunun durumunu görürsünüz." },
+    { "question": "Başvuru profili oluştur ve başvur düğmesi ne yapar?", "answer": "İlk başvurunuzda başvuru profiliniz oluşturulur ve başvurunuz markaya iletilir." }
+  ],
+  "cta": {
+    "title": "Size uygun fırsatı bulun",
+    "text": "Bayilik ve franchise ilanlarını inceleyin, filtrelerle arayın.",
+    "label": "Bayilikleri incele",
+    "href": "/bayilikler"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "hepticaret-rehber",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "dev": "react-router dev",
+    "build": "react-router build",
+    "start": "react-router-serve ./build/server/index.js",
+    "typecheck": "react-router typegen && tsc",
+    "test:guide": "tsx --test app/features/guide/*.test.ts"
+  },
+  "dependencies": {
+    "@react-router/node": "^7.18.3",
+    "@react-router/serve": "^7.18.3",
+    "i18next": "^26.3.6",
+    "isbot": "^5.1.27",
+    "lucide-react": "^0.542.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-i18next": "^17.0.11",
+    "react-router": "^7.18.3"
+  },
+  "devDependencies": {
+    "@react-router/dev": "^7.18.3",
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/node": "^20",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "tailwindcss": "^4.1.4",
+    "tsx": "^4.23.15",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.3",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}

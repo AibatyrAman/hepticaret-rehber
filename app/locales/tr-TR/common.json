@@ -1,0 +1,29 @@
+{
+  "business": {
+    "guide": {
+      "title": "B2B Pazaryeri Rehberi: Toptan Alım ve Satış | HepTicaret",
+      "topic": {
+        "breadcrumbLabel": "Sayfa konumu",
+        "faqHeading": "Sık sorulan sorular",
+        "home": "Kullanım Rehberi",
+        "indexDescription": "Kayıttan teklif yönetimine kadar HepTicaret'teki işlemleri ekran görüntüleriyle adım adım anlatan rehberler.",
+        "indexHeading": "Adım adım kullanım rehberleri",
+        "metaTitle": "{{title}} | HepTicaret Kullanım Rehberi",
+        "nextGuide": "Sonraki rehber",
+        "nextStep": "Sonraki adım",
+        "onThisPage": "Bu sayfada",
+        "openGuide": "Rehberi aç",
+        "pagerLabel": "Rehberler arasında gezinme",
+        "previousGuide": "Önceki rehber",
+        "readTime": "{{minutes}} dk okuma",
+        "supportLink": "Destek ekibine yazın",
+        "supportPrompt": "Sorunuz mu var?",
+        "tagline": "HepTicaret'i adım adım öğrenin",
+        "topicsHeading": "Konular",
+        "topicsLabel": "Rehber konuları",
+        "videoLength": "{{duration}} video",
+        "watchVideo": "Videolu anlatım: {{title}}"
+      }
+    }
+  }
+}

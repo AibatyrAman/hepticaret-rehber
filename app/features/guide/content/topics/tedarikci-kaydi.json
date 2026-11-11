@@ -1,0 +1,133 @@
+{
+  "slug": "tedarikci-kaydi",
+  "summary": "HepTicaret'e ücretsiz tedarikçi kaydı: hesabınızı oluşturun, e-postanızı doğrulayın ve satıcı profilinizi adım adım tamamlayın.",
+  "lead": "Ücretsiz hesabınızı açın, e-postanızı doğrulayın ve satıcı profilinizi tamamlayın. Bu rehberin sonunda ürün taslaklarınızı oluşturmaya hazır olacaksınız.",
+  "facts": [
+    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
+    { "icon": "wallet", "label": "Ücret", "value": "Ücretsiz" },
+    { "icon": "building", "label": "Sonuç", "value": "Satıcı profiliniz açık" }
+  ],
+  "flow": {
+    "title": "Kayıt 4 adımda tamamlanır",
+    "steps": [
+      { "target": "adim-1", "label": "Rolü seçin" },
+      { "target": "adim-2", "label": "Hesap oluşturun" },
+      { "target": "adim-3", "label": "E-postayı doğrulayın" },
+      { "target": "adim-4", "label": "Profili tamamlayın" }
+    ],
+    "result": { "target": "sonra", "label": "Satışa hazırlanın" }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce hazırlayın",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            { "title": "Firma e-posta adresi.", "text": "Teklif ve bildirimler buraya gelir." },
+            { "title": "Cep telefonu.", "text": "Size ulaşılacak numara." },
+            { "title": "Şirket adı.", "text": "Vergi levhasında yazdığı şekliyle." },
+            { "title": "Kısa firma açıklaması.", "text": "Ne ürettiğiniz, nereye sattığınız." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Tedarikçi rolünü seçin",
+      "blocks": [
+        { "type": "paragraph", "text": "Ana sayfadaki **Size En Uygun Rolü Seçin** alanında **Tedarikçi** kartındaki [[Tedarikçi olarak kaydol]] bağlantısına tıklayın." },
+        { "type": "image", "image": { "src": "adim-1-rol.webp", "alt": "Ana sayfada Tedarikçi rol kartı işaretli", "width": 1600, "height": 651 } },
+        { "type": "note", "tone": "tip", "text": "Bu yoldan kaydolduğunuzda, kayıt bitince **satıcı profiliniz otomatik açılır**. Ayrıca profil seçmenize gerek kalmaz." }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Hesabınızı oluşturun",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-hesap.webp", "alt": "Hesap oluşturma formu, numaralı alanlarla", "width": 1190, "height": 1338 },
+          "fields": [
+            "**Ad, Soyad** — Kimliğinizde yazdığı gibi girin.",
+            "**Telefon, E-posta adresi** — Mümkünse firmanıza ait e-posta adresini kullanın; teklif ve bildirimler buraya gelir.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter. Güç çubuğu dolduğunda şifreniz yeterince güçlüdür.",
+            "**Kullanım Şartları** — Okuyup onay kutusunu işaretleyin.",
+            "[[Hesabımı oluştur]] düğmesine basın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "E-posta adresinizi doğrulayın",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-kod.webp", "alt": "6 haneli doğrulama kodu ekranı", "width": 1248, "height": 1320 },
+          "fields": [
+            "**6 haneli doğrulama kodu** — E-postanıza gelen kodu yazın.",
+            "[[Doğrula]] düğmesine basın.",
+            "**Kod gelmediyse** — [[Kodu yeniden gönder]] ile tekrar isteyin ya da [[Yöntemi değiştir]] ile SMS'i seçin."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Kod görünmüyorsa e-postanızın **gereksiz (spam)** klasörüne de bakın." }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Satıcı profilinizi tamamlayın",
+      "blocks": [
+        { "type": "paragraph", "text": "Doğrulamadan sonra satıcı profiliniz açılır. Sol taraftaki formu doldurup [[Profil bilgilerini kaydet]] düğmesine basın." },
+        { "type": "image", "image": { "src": "adim-4-profil.webp", "alt": "Satıcı profili: profil bilgileri ve doğrulama adımları", "width": 1600, "height": 878 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Profil bilgileri** — Şirket adı (vergi levhasındaki gibi), yetkili adı soyadı, iş telefonu, web sitesi ve şirket açıklaması.",
+            "**Doğrulama adımları** — Ürünlerinizin yayına çıkması için şirket profilinizi incelemeye gönderip belgelerinizi yüklersiniz. Bunu [firma doğrulama rehberinde](topic:firma-bilgileri-ve-dogrulama) anlatıyoruz."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "**Açıklamayı özenle yazın.** Alıcılar sizi ilk olarak buradan tanır: ürün gruplarınızı, üretim kapasitenizi ve sevkiyat yaptığınız bölgeleri birkaç cümleyle anlatın." }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Kaydınız tamam. Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Panelinizde aktif profil artık **Satıcı**. Ürün taslaklarınızı hemen oluşturmaya başlayabilirsiniz." },
+        { "type": "image", "image": { "src": "adim-5-panel.webp", "alt": "Satıcı paneli ana sayfası", "width": 1600, "height": 533 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Aktif profil** — Alıcı ve satıcı profilleriniz arasında buradan geçiş yaparsınız.",
+            "[[Ürün ekle]] — İlk ürün taslağınızı oluşturun.",
+            "**Sonraki adımlarınız** — Hesabınızın yayına hazır olması için kalan adımları burada takip edin."
+          ]
+        }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "firma-bilgileri-ve-dogrulama", "title": "Firma bilgilerinizi doğrulayın", "text": "Şirket profilini ve belgelerinizi incelemeye gönderin." },
+    { "topic": "urun-yukleme", "title": "İlk ürününüzü yükleyin", "text": "Fotoğraf, fiyat ve teslimat bilgileriyle ürün taslağı oluşturun." },
+    { "topic": "uyelik-ve-abonelik", "title": "Aboneliğinizi seçin", "text": "Ürünlerinizi alıcılara açmak için size uygun paketi seçin." }
+  ],
+  "faq": [
+    { "question": "Tedarikçi kaydı ücretli mi?", "answer": "Hayır. Hesap açmak ve ürün taslaklarınızı oluşturmak ücretsizdir. Ürünlerinizi yayına almak için bir abonelik seçmeniz gerekir." },
+    { "question": "Doğrulama kodu gelmezse ne yapmalıyım?", "answer": "Önce gereksiz (spam) klasörünü kontrol edin. Ardından **Kodu yeniden gönder** bağlantısını kullanın ya da **Yöntemi değiştir** ile kodu SMS olarak alın." },
+    { "question": "Aynı hesapla hem alıcı hem satıcı olabilir miyim?", "answer": "Evet. Paneldeki **Aktif profil** menüsünden profiller arasında geçiş yapabilir, **Profil yönet veya ekle** ile yeni profil açabilirsiniz." },
+    { "question": "Ürünlerim ne zaman alıcılara görünür?", "answer": "Firma doğrulamanız tamamlanıp uygun bir abonelik seçtiğinizde ve ilanlarınız onaylandığında ürünleriniz yayına çıkar." }
+  ],
+  "cta": {
+    "title": "Tedarikçi hesabınızı açın",
+    "text": "Kurumsal alıcılara ulaşmaya bugün başlayın. Kayıt ücretsiz.",
+    "label": "Tedarikçi olarak kaydol",
+    "href": "/kayit?redirect=%2Fhesabim%2Fprofiller%2Fseller"
+  }
+}

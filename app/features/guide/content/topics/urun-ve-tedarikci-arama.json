@@ -1,0 +1,150 @@
+{
+  "slug": "urun-ve-tedarikci-arama",
+  "summary": "Aradığınız ürünü arama kutusu ve filtrelerle bulun, ürünün tedarikçisini profilinden tanıyın ve ürün üzerinden teklif isteyin.",
+  "lead": "Arama kutusuyla başlayın, filtrelerle sonuçları daraltın, tedarikçiyi profilinden tanıyın. Bunun için giriş yapmanız gerekmez.",
+  "facts": [
+    { "icon": "user", "label": "Giriş", "value": "Gerekmez" },
+    { "icon": "search", "label": "Nasıl", "value": "Arama ve filtreler" },
+    { "icon": "store", "label": "Sonuç", "value": "Doğru ürün ve tedarikçi" }
+  ],
+  "flow": {
+    "title": "Aradığınızı 5 adımda bulun",
+    "steps": [
+      { "target": "adim-1", "label": "Arama kutusuna yazın" },
+      { "target": "adim-2", "label": "Ürün kartını okuyun" },
+      { "target": "adim-3", "label": "Filtrelerle daraltın" },
+      { "target": "adim-4", "label": "Tedarikçileri inceleyin" },
+      { "target": "adim-5", "label": "Profili tanıyın" }
+    ],
+    "result": { "target": "sonra", "label": "Teklif isteyin" }
+  },
+  "sections": [
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Arama kutusuna yazın",
+      "blocks": [
+        { "type": "paragraph", "text": "Sayfanın üstündeki arama kutusuna aradığınız ürünü, firmayı ya da kategoriyi yazın. Yazmaya başladığınızda öneriler hemen açılır." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-1-arama.webp", "alt": "Arama kutusu ve açılan öneriler", "width": 1330, "height": 780 },
+          "fields": [
+            "**Arama kutusu** — Ürün, tedarikçi, bayilik ya da kategori yazabilirsiniz.",
+            "**Öneriler** — Ürünler, tedarikçiler, bayilikler ve kategoriler olarak dört grupta toplanır.",
+            "**Ürün önerisi** — Aradığınız ürün listede görünüyorsa üzerine tıklayıp doğrudan ürüne gidebilirsiniz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Ürünler sayfasında kartları okuyun",
+      "blocks": [
+        { "type": "paragraph", "text": "**Ürünler** sayfası tüm ürünleri listeler. Ürünleri açmadan karşılaştırabilmeniz için her kartta temel bilgiler yer alır." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-urunler.webp", "alt": "Ürün kartı, numaralı alanlarla", "width": 650, "height": 690 },
+          "fields": [
+            "**Kategori ve şehir** — Ürünün hangi kategoride olduğunu ve nereden geldiğini gösterir.",
+            "**Ürün adı ve tedarikçi** — Ürünü sunan firmanın adı kartta yazar.",
+            "**Birim fiyat ve minimum sipariş** — Fiyatı ve en az kaç birim sipariş verebileceğinizi görürsünüz.",
+            "[[İncele]] ürünün ayrıntılı sayfasını açar. [[Teklif Al]] ile tedarikçiye istediğiniz miktarı, fiyat beklentinizi ve teslimat bilgilerinizi iletirsiniz."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "Kartın köşesindeki **kalp** simgesiyle, giriş yaptıktan sonra ürünü favorilerinize ekleyebilirsiniz." }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "Filtrelerle sonuçları daraltın",
+      "blocks": [
+        { "type": "paragraph", "text": "Soldaki panelde kategori, şehir, fiyat aralığı, minimum sipariş miktarı ve doğrulanmış tedarikçi gibi filtreler vardır. Seçeneklerin yanındaki sayı, o seçenekteki ürün sayısıdır. Liste hemen güncellenir." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-filtre.webp", "alt": "Ürün filtreleri, seçili filtre etiketleri ve sıralama menüsü", "width": 1600, "height": 738 },
+          "fields": [
+            "**Filtre paneli** — Kategori, şehir, fiyat aralığı ve minimum sipariş miktarına göre daraltın.",
+            "**Seçili filtreler** — Seçtikleriniz üstte etiket olarak görünür; çarpıyla tek tek kaldırabilirsiniz.",
+            "**Doğrulanmış tedarikçi** — Yalnızca doğrulanmış tedarikçilerle çalışmak istiyorsanız **Evet**'i işaretleyin.",
+            "**Sıralama** — Sonuçları en yeni, en eski ya da fiyata göre sıralayın."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "Filtreler birlikte çalışır. Fiyat karşılaştırırken **düşükten yükseğe** sıralama işinizi kolaylaştırır." }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Tedarikçileri inceleyin",
+      "blocks": [
+        { "type": "paragraph", "text": "Firmayı tanımak için **Tedarikçiler** sayfasını açın. Burada listelenen tüm firmaların işletme onayı vardır." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-4-tedarikci.webp", "alt": "Tedarikçi filtreleri ve tedarikçi kartı", "width": 1360, "height": 1360 },
+          "fields": [
+            "**Filtreler** — İşletme türü, sektör, ürün kategorisi ve şehre göre daraltın.",
+            "**Sektör** — Örneğin **Gıda ve İçecek**'i işaretleyin; yalnızca bu sektördeki firmalar kalır.",
+            "**Tedarikçi kartı** — Şehir, kısa tanıtım, ürün sayısı ve kuruluş yılı görünür.",
+            "[[Firmayı incele]] tedarikçinin profil sayfasını açar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Tedarikçi profilini tanıyın",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-5-profil.webp", "alt": "Tedarikçi profilinin üst kısmı", "width": 1600, "height": 526 },
+          "fields": [
+            "**Firma başlığı** — Doğrulama rozeti, sektör ve konum burada yer alır.",
+            "[[Favoriye ekle]] ve [[Ürünlerden teklif al]] düğmeleri.",
+            "**Temel bilgiler** — Kuruluş yılı, yayındaki ürün sayısı ve çalışan sayısı.",
+            "**Sekmeler** — **Hakkında**, **Ürün vitrini**, **Doğrulama** ve **İletişim ve gizlilik**."
+          ]
+        },
+        { "type": "paragraph", "text": "**Hakkında** sekmesinde firmanın tanıtımı, **Doğrulama** sekmesinde platform doğrulaması yer alır. Telefon ve e-posta doğrudan gösterilmez; iletişim, teklif ya da mesajlaşmadan sonra karşılıklı onayla açılır." },
+        { "type": "paragraph", "text": "**Ürün vitrini** sekmesinde firmanın yayındaki ürünleri listelenir." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-6-vitrin.webp", "alt": "Ürün vitrini sekmesi ve ürün kartı", "width": 1600, "height": 635 },
+          "fields": [
+            "**Ürün vitrini** — Firmanın yayındaki ürünleri burada listelenir.",
+            "**Ürün kartı** — Ürün adı, fiyat ve minimum sipariş miktarı görünür.",
+            "[[Teklif isteyin]] — Teklifler ürün bazlıdır; ilgilendiğiniz ürünü seçip doğrudan o ürün için teklif isteyin.",
+            "**Tedarikçiyle iletişim** — [[Ürün vitrinine git]] ile vitrine dönün."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Aradığınız ürünü ve tedarikçiyi buldunuz. Şimdi ürün üzerinden teklifinizi isteyebilirsiniz. Adımları [teklif alma rehberinde](topic:teklif-alma) anlatıyoruz." }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "teklif-alma", "title": "Tedarikçiden teklif alın", "text": "Ürün üzerinden miktar ve teslimat bilgilerinizi iletin." },
+    { "topic": "bayilik-ve-franchise-basvurusu", "title": "Bayilik fırsatlarını bulun", "text": "Bayilik ve franchise ilanlarını inceleyip başvurun." },
+    { "topic": "alici-kaydi", "title": "Alıcı olarak kaydolun", "text": "Teklif istemek ve favorilere eklemek için hesabınızı açın." }
+  ],
+  "faq": [
+    { "question": "Arama yapmak için giriş yapmam gerekir mi?", "answer": "Hayır. Ürün ve tedarikçi aramak, filtrelemek ve profilleri incelemek için giriş yapmanız gerekmez." },
+    { "question": "Ürünleri nasıl favorilerime eklerim?", "answer": "Giriş yaptıktan sonra ürün kartının köşesindeki kalp simgesini kullanın." },
+    { "question": "Tedarikçinin telefonunu ve e-postasını görebilir miyim?", "answer": "Doğrudan gösterilmez. İletişim bilgileri, teklif ya da mesajlaşmadan sonra karşılıklı onayla açılır." },
+    { "question": "Tedarikçiler sayfasındaki firmalar güvenilir mi?", "answer": "Listelenen tüm firmaların işletme onayı vardır. Sertifikalar ayrıca incelenir." }
+  ],
+  "cta": {
+    "title": "Aradığınız ürünü bulun",
+    "text": "Ürünleri filtreleyin, tedarikçileri karşılaştırın.",
+    "label": "Ürünlere göz atın",
+    "href": "/urunler"
+  }
+}

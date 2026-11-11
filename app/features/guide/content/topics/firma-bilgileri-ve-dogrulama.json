@@ -1,0 +1,169 @@
+{
+  "slug": "firma-bilgileri-ve-dogrulama",
+  "summary": "Satıcı profilinizde firma bilgilerini doldurun, vergi levhanızı yükleyin, adımları incelemeye gönderin ve sözleşmeyi imzalayarak profilinizi doğrulatın.",
+  "lead": "Firma bilgilerinizi tek sayfada girin, vergi levhanızı PDF olarak yükleyin ve doğrulama adımlarını tamamlayın. Sonunda satıcı profiliniz Doğrulandı olarak görünür.",
+  "facts": [
+    { "icon": "file", "label": "Gerekli belge", "value": "Vergi levhası (PDF)" },
+    { "icon": "upload", "label": "Dosya", "value": "PDF, en fazla 10 MB" },
+    { "icon": "shield", "label": "Sonuç", "value": "Profil Doğrulandı" }
+  ],
+  "flow": {
+    "title": "Doğrulama 6 adımda tamamlanır",
+    "steps": [
+      { "target": "adim-1", "label": "İşletme detaylarını açın" },
+      { "target": "adim-2", "label": "Şirket bilgilerini girin" },
+      { "target": "adim-3", "label": "İletişimi girip kaydedin" },
+      { "target": "adim-4", "label": "Vergi levhasını yükleyin" },
+      { "target": "adim-5", "label": "İncelemeye gönderin" },
+      { "target": "adim-6", "label": "Sözleşmeyi imzalayın" }
+    ],
+    "result": { "target": "sonra", "label": "Profiliniz doğrulandı" }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce hazırlayın",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            { "title": "Vergi levhası.", "text": "PDF biçiminde ve 10 MB'tan küçük olmalı." },
+            { "title": "Vergi numarası ve vergi dairesi.", "text": "Levhada yazdığı gibi girin." },
+            { "title": "Ticaret sicil numarası.", "text": "Yalnızca rakamlarla yazılır." },
+            { "title": "İşletme adresi.", "text": "Açık adresinizi hazır bulundurun." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "İşletme detaylarını açın",
+      "blocks": [
+        { "type": "paragraph", "text": "Hesabınızda satıcı profil sayfasını açın ve [[İşletme detaylarını yönet]] düğmesine tıklayın. Firma bilgilerinizin tamamı bu sayfada düzenlenir." },
+        { "type": "image", "image": { "src": "adim-1-profil.webp", "alt": "Satıcı profilinde İşletme detaylarını yönet düğmesi işaretli", "width": 1600, "height": 954 } }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Şirket bilgilerini girin",
+      "blocks": [
+        { "type": "paragraph", "text": "Şirket adınız kayıt sırasında girdiğiniz bilgilerden otomatik gelir." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-firma.webp", "alt": "Şirket bilgileri formu, numaralı alanlarla", "width": 1600, "height": 656 },
+          "fields": [
+            "**Şirket adı, Şirket türü** — Limited ya da anonim şirketseniz Tüzel Kişilik, şahıs işletmesiyseniz Şahıs Şirketi seçin. Bu seçim, bir sonraki alana hangi numarayı yazacağınızı belirler.",
+            "**Vergi veya kimlik numarası, Vergi dairesi** — Tüzel kişilikte vergi levhanızdaki on haneli vergi numarasını, şahıs şirketinde on bir haneli T.C. kimlik numaranızı yazın. Vergi dairesini levhada yazdığı gibi girin.",
+            "**Ticaret sicil numarası, İşletme adresi** — Sicil numarasını yalnızca rakamlarla yazın; yanındaki alana işletmenizin açık adresini girin.",
+            "**Sektör, İl, İlçe** — Faaliyet alanınızı seçin. Ardından ili seçin; ilçe listesi seçtiğiniz ile göre açılır."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "Bilgilerin vergi levhanızla aynı olması, inceleme sırasında karışıklığı önler." }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "İletişim bilgilerini girin ve kaydedin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-iletisim.webp", "alt": "İletişim ve fırsat detayları, numaralı alanlarla", "width": 1600, "height": 589 },
+          "fields": [
+            "**Yetkili kişi** — Firmanız adına sizinle iletişim kurulacak kişiyi yazın. Bu alan zorunludur.",
+            "**İletişim telefonu** — Ulaşabileceğiniz bir numara girin. Bu alan da zorunludur."
+          ]
+        },
+        { "type": "paragraph", "text": "Sayfanın altındaki [[Profil bilgilerini kaydet]] düğmesine tıklayın. Üstte **İşletme detayları kaydedildi.** mesajı görünür." },
+        { "type": "image", "image": { "src": "adim-3-kayit.webp", "alt": "İşletme detayları kaydedildi mesajı işaretli", "width": 1600, "height": 717 } },
+        { "type": "fields", "items": ["**Kayıt mesajı** — Sayfanın üstünde görünür ve bilgilerinizin kaydedildiğini gösterir."] }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Vergi levhanızı yükleyin",
+      "blocks": [
+        { "type": "paragraph", "text": "Satıcı profil sayfanıza dönün. **Doğrulama adımları** listesinde, **Şirket belgeleri** altındaki [[Güvenli belge alanını aç]] bağlantısına tıklayın." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-4-belge.webp", "alt": "Güvenli belge alanı, dosya gereksinimleri ve Vergi Levhası satırı", "width": 1600, "height": 756 },
+          "fields": [
+            "**Dosya Gereksinimleri** — Yalnızca PDF (.pdf) kabul edilir; dosya en fazla 10 MB olmalıdır.",
+            "**Vergi Levhası** — [[Belge yükle]] düğmesiyle vergi levhanızı PDF olarak yükleyin."
+          ]
+        },
+        { "type": "paragraph", "text": "Zorunlu belgeleriniz yüklendiğinde bu alanda **Yönetim onayı bekleniyor** ekranını görürsünüz." }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Adımları incelemeye gönderin",
+      "blocks": [
+        { "type": "paragraph", "text": "Satıcı profil sayfanıza dönün ve **Doğrulama adımları** listesinden iki adımı da incelemeye gönderin." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-5-inceleme.webp", "alt": "Doğrulama adımları: Şirket profili ve Şirket belgeleri", "width": 992, "height": 880 },
+          "fields": [
+            "**Şirket profili** — [[İncelemeye gönder]] düğmesine tıklayın. Doğrulama adımı incelemeye gönderildi mesajı görünür.",
+            "**Şirket belgeleri** — Belgelerinizi güvenli alanda tamamladığınızı onaylayan kutuyu işaretleyin, sonra [[İncelemeye gönder]] düğmesine tıklayın."
+          ]
+        },
+        { "type": "paragraph", "text": "Yönetim ekibi incelemeyi tamamladığında adımlar **Onaylandı** olarak işaretlenir." }
+      ]
+    },
+    {
+      "id": "adim-6",
+      "step": 6,
+      "title": "Sözleşmeyi okuyun ve imzalayın",
+      "blocks": [
+        { "type": "paragraph", "text": "Belgeleriniz onaylanınca güvenli belge alanında **Sözleşme ve Şartlar** adımına geçersiniz." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-6-sozlesme.webp", "alt": "Sözleşme ve Şartlar adımı ve sözleşme listesi", "width": 1600, "height": 903 },
+          "fields": [
+            "**Adım adım ilerleme** — Belge Yükleme ve Yönetim Onayı adımlarından sonra sıra Sözleşme ve Şartlar'dadır.",
+            "**Sözleşmeler** — [[Sözleşmeyi Oku ve Onayla]] düğmesine tıklayın, açılan metni okuyun ve sonundaki [[Sözleşme İmzala]] düğmesine basın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Profiliniz doğrulandı. Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Sözleşmeniz imzalanıp tüm adımlar onaylandığında satıcı profilinizin durumu **Doğrulandı** olur." },
+        { "type": "image", "image": { "src": "sonra-dogrulandi.webp", "alt": "Satıcı profili Doğrulandı durumunda, adımlar Onaylandı", "width": 1600, "height": 870 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Doğrulandı** — Profilinizin doğrulandığını gösterir.",
+            "**Doğrulama adımları** — Şirket profili, Şirket belgeleri ve Sözleşme adımlarının her biri Onaylandı olarak görünür."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Bilgileriniz değişirse aynı sayfadan dilediğiniz zaman güncelleyebilirsiniz." }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "tedarikci-kaydi", "title": "Tedarikçi kaydı", "text": "Hesabınızı oluşturun ve satıcı profilinizi açın." },
+    { "topic": "firma-profili", "title": "Firma profilinizi düzenleyin", "text": "Firma profilinizi oluşturun ve güncelleyin." },
+    { "topic": "urun-yukleme", "title": "İlk ürününüzü yükleyin", "text": "Ürün taslağı oluşturmaya başlayın." }
+  ],
+  "faq": [
+    { "question": "Hangi belgeyi yüklemem gerekiyor?", "answer": "Vergi levhanızı yüklemeniz gerekir. Dosya PDF olmalı ve 10 MB'tan küçük olmalıdır." },
+    { "question": "Vergi numarası olarak ne yazmalıyım?", "answer": "Tüzel kişilikte vergi levhanızdaki on haneli vergi numarasını, şahıs şirketinde on bir haneli T.C. kimlik numaranızı yazın." },
+    { "question": "Belgelerimi yükledikten sonra ne olur?", "answer": "Yönetim ekibi belgelerinizi inceler. Onaylandığında güvenli belge alanında Sözleşme ve Şartlar adımına geçersiniz." },
+    { "question": "Firma bilgilerimi sonradan değiştirebilir miyim?", "answer": "Evet. Bilgilerinizi aynı sayfadan dilediğiniz zaman güncelleyebilirsiniz." }
+  ],
+  "cta": {
+    "title": "Firma bilgilerinizi girin",
+    "text": "Satıcı profilinizi açın ve doğrulama adımlarını tamamlayın.",
+    "label": "Satıcı profilime git",
+    "href": "/hesabim/profiller/seller"
+  }
+}

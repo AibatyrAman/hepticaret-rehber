@@ -1,0 +1,330 @@
+{
+  "slug": "urun-yukleme",
+  "summary": "Satıcı panelinden ürün ekleyin: temel bilgiler, özellikler, kademeli fiyat ve fotoğrafı girin, taslağı kaydedip önizleyin.",
+  "lead": "Satıcı panelinden ilk ürününüzü ekleyin. Ad, satış birimi, kademeli fiyat ve fotoğrafı girip taslağı kaydedin; ürün yalnızca size görünür, dilediğiniz zaman düzenleyebilirsiniz.",
+  "facts": [
+    {
+      "icon": "clock",
+      "label": "Başlangıç",
+      "value": "Ad ve satış birimi yeterli"
+    },
+    {
+      "icon": "wallet",
+      "label": "Ücret",
+      "value": "Taslak oluşturmak ücretsiz"
+    },
+    {
+      "icon": "building",
+      "label": "Sonuç",
+      "value": "Ürün taslağınız kayıtlı"
+    }
+  ],
+  "flow": {
+    "title": "Ürün ekleme 6 adımda tamamlanır",
+    "steps": [
+      {
+        "target": "adim-1",
+        "label": "Ürün ekle'yi açın"
+      },
+      {
+        "target": "adim-2",
+        "label": "Temel bilgileri girin"
+      },
+      {
+        "target": "adim-3",
+        "label": "Özellikleri ekleyin"
+      },
+      {
+        "target": "adim-4",
+        "label": "Fiyatı ve tedariki girin"
+      },
+      {
+        "target": "adim-5",
+        "label": "Fotoğraf yükleyin"
+      },
+      {
+        "target": "adim-6",
+        "label": "Kaydedip önizleyin"
+      }
+    ],
+    "result": {
+      "target": "sonra",
+      "label": "Taslağınız hazır"
+    }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce hazırlayın",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            {
+              "title": "Ürün adı ve açıklaması.",
+              "text": "Ürün tipi, öne çıkan özelliği ve rengi."
+            },
+            {
+              "title": "Satış birimi ve fiyatlar.",
+              "text": "Koli gibi bir birim, minimum sipariş ve miktara göre fiyatlar."
+            },
+            {
+              "title": "Net bir fotoğraf.",
+              "text": "Sade arka planlı bir görsel seçin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Ürün ekle düğmesini açın",
+      "blocks": [
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-1-ekle.webp",
+            "alt": "Satıcı paneli: Aktif profil ve Ürün ekle düğmesi işaretli",
+            "width": 1600,
+            "height": 209
+          }
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Aktif profil** — Sol menüden **Satıcı**'yı seçin; ürün araçları burada açılır.",
+            "[[Ürün ekle]] — Sağ üstteki düğmeye tıklayın."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "Çok sayıda ürününüz varsa toplu içe aktarımı kullanabilirsiniz. Bunu [toplu ürün yükleme rehberinde](topic:toplu-urun-yukleme) anlatıyoruz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ürün bilgileri 5 sekmede toplanır. Başlamak için ürün adı ve satış birimi yeterlidir."
+        }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Temel bilgileri girin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Ürün adı** alanına alıcının arayacağı net bir başlık yazın: ürün tipi, öne çıkan özelliği ve rengi."
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-2-temel.webp",
+            "alt": "Temel bilgiler: satış birimi, kategoriler, kısa açıklama ve açıklama",
+            "width": 1600,
+            "height": 1140
+          },
+          "fields": [
+            "**Satış birimi** — Fiyatın ve minimum siparişin hangi birimle hesaplanacağını belirler.",
+            "**Kategoriler** — Alıcıların sizi filtrelerde bulmasını sağlar. Arayın, işaretleyin ve [[Tamam]]'a basın; ilk seçtiğiniz **Ana kategori** olur.",
+            "**Kısa açıklama** — Ürün sayfasında başlığın altında görünür. En önemli özellikleri tek cümlede yazın.",
+            "**Açıklama** — Kumaş, ölçü, kullanım alanı ve paketleme gibi ayrıntıları maddeler halinde anlatın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "Ürün özelliklerini ekleyin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[[Ürün özellikleri]] sekmesini açın. Uygun bir ürün türü varsa seçin; yoksa daha sonra seçebilirsiniz."
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-3-ozellikler.webp",
+            "alt": "Ürün özellikleri: menşe ülke ve ek özellikler",
+            "width": 1600,
+            "height": 1129
+          },
+          "fields": [
+            "**Menşe ülke** — İki harfli ülke koduyla yazın. Türkiye için TR.",
+            "**Ek özellikler** — Kumaş, gramaj ve beden gibi teknik bilgileri girin. Ürün sayfasında tablo olarak görünür.",
+            "[[Özellik ekle]] — Yeni bir özellik satırı açar."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "**Ürün ailesi**, aynı modelin farklı renklerini birbirine bağlar. Stok kodu, barkod ve üretici parça numarası ürünü stokta, toplu aktarımda ve aramada tanımlar. Barkodunuz yoksa boş bırakın; markanız tanımlıysa seçin."
+        }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Fiyat ve tedarik bilgilerini girin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[[Fiyat ve tedarik]] sekmesindeki fiyatlar Türk lirası cinsindendir."
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-4-fiyat.webp",
+            "alt": "Fiyat ve tedarik: minimum sipariş ve fiyat kademeleri",
+            "width": 1600,
+            "height": 763
+          },
+          "fields": [
+            "**Minimum sipariş miktarı** ve **Satış birimi başına miktar** — Örneğin minimum 2 koli; kolide 50 adet.",
+            "**Fiyat kademeleri** — Miktar arttıkça düşen toptan fiyatlar tanımlayın. Son kademede bitiş miktarını boş bırakın.",
+            "[[Fiyat kademesi ekle]] — Yeni bir kademe satırı ekler."
+          ]
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-4-tedarik.webp",
+            "alt": "Tedarik bilgileri: ödeme, stok, teslim süresi, sevkiyat ve özelleştirme",
+            "width": 1600,
+            "height": 483
+          },
+          "fields": [
+            "**Ödeme yöntemleri** — Kabul ettiğiniz yöntemleri virgülle ayırarak yazın.",
+            "**Stok durumu** — Hazır stoğunuz varsa stokta, yoksa sipariş üzerine üretim seçin.",
+            "**Teslim süresi** — Gün olarak yazın.",
+            "**Sevkiyat yöntemleri** — Virgülle ayırarak yazın.",
+            "**Özelleştirme mümkün** — Logo baskı gibi özel üretim yapıyorsanız işaretleyin."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Teslim süresini gerçekçi yazın.** Alıcılar sizi bu süreyle karşılaştırır. Özelleştirme mümkünse minimum üretim miktarını ve notlarınızı da ekleyin."
+        }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Taslağı kaydedin, fotoğraf yükleyin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Önce [[Taslağı kaydet]]'e basın; ürün yalnızca size görünür. Fotoğraf eklemek için önce kaydetmek gerekir. Ardından [[Fotoğraf ve video]] sekmesini açın."
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-5-gorsel.webp",
+            "alt": "Yüklenen görsel Ana görsel olarak işaretli",
+            "width": 1600,
+            "height": 812
+          },
+          "fields": [
+            "**Fotoğraf veya video yükle** — Görsellerinizi buradan yükleyin. Tek seferde, her biri en fazla 5 MB olan 20 dosya yükleyebilirsiniz.",
+            "**Ana görsel** — İlk yüklediğiniz görsel ana görsel olur."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "**Diller** sekmesinde çeviri ekleyerek ürününüzü yabancı alıcılara da tanıtabilirsiniz."
+        }
+      ]
+    },
+    {
+      "id": "adim-6",
+      "step": 6,
+      "title": "Kaydedip önizleyin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Yayına hazırlanın** listesinde eksik kalmadığını kontrol edin, ardından [[Kaydet ve önizle]]'ye basın. Alıcının göreceği ürün sayfası açılır. Üstteki **ürün adının** alıcıya doğru göründüğünden emin olun."
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-6-onizleme.webp",
+            "alt": "Ürün önizlemesi: kısa açıklama, bilgiler, kademeli fiyat, birim fiyat ve minimum sipariş",
+            "width": 1600,
+            "height": 673
+          },
+          "fields": [
+            "**Kısa açıklama** — Başlığın altındaki özet.",
+            "**Stok, üretim süresi ve özelleştirme** — Fiyat ve tedarik sekmesinde girdiğiniz bilgiler.",
+            "**Toptan kademeli fiyat** — Girdiğiniz fiyat kademeleri.",
+            "**Birim fiyat** ve **Minimum Sipariş Miktarı** — Son kez kontrol edin."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Önizleme yalnızca size özeldir. Düzeltmek için [[Düzenleyiciye dön]]'e basın."
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Taslağınız tamam. Sırada ne var?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ürününüz taslak olarak kaydedildi; dilediğiniz zaman düzenleyebilirsiniz. Kayıtlı ürünlerinizi [ürün yönetimi rehberinden](topic:urun-yonetimi) takip edin."
+        }
+      ]
+    }
+  ],
+  "next": [
+    {
+      "topic": "toplu-urun-yukleme",
+      "title": "Toplu ürün yükleyin",
+      "text": "Çok sayıda ürünü tek seferde içe aktarın."
+    },
+    {
+      "topic": "urun-yonetimi",
+      "title": "Ürünlerinizi yönetin",
+      "text": "Yüklediğiniz ürünleri düzenleyin."
+    },
+    {
+      "topic": "firma-bilgileri-ve-dogrulama",
+      "title": "Firma bilgilerinizi doğrulayın",
+      "text": "Şirket profilinizi ve belgelerinizi tamamlayın."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ürün eklemek için hangi bilgiler zorunlu?",
+      "answer": "Başlamak için ürün adı ve satış birimi yeterlidir. Kalan bilgileri taslağı kaydettikten sonra da tamamlayabilirsiniz."
+    },
+    {
+      "question": "Taslak ürünü kimler görebilir?",
+      "answer": "Kaydedilen taslak ve önizleme yalnızca size görünür."
+    },
+    {
+      "question": "Fotoğrafı neden hemen yükleyemiyorum?",
+      "answer": "Fotoğraf eklemek için ürünü önce taslak olarak kaydetmeniz gerekir."
+    },
+    {
+      "question": "Birden fazla fiyat girebilir miyim?",
+      "answer": "Evet. Fiyat kademeleriyle miktar arttıkça düşen toptan fiyatlar tanımlayabilirsiniz."
+    },
+    {
+      "question": "Çok sayıda ürünü nasıl eklerim?",
+      "answer": "Toplu içe aktarımı kullanabilirsiniz. Ayrıntılar [toplu ürün yükleme rehberinde](topic:toplu-urun-yukleme)."
+    }
+  ],
+  "cta": {
+    "title": "İlk ürününüzü ekleyin",
+    "text": "Satıcı panelinden ürün taslağınızı oluşturun.",
+    "label": "Ürün ekle",
+    "href": "/dashboard/urunler/yeni"
+  }
+}

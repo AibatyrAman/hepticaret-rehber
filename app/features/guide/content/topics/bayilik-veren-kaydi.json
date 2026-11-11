@@ -1,0 +1,152 @@
+{
+  "slug": "bayilik-veren-kaydi",
+  "summary": "Bayilik veren olarak kayıt: hesabınızı oluşturun, e-postanızı doğrulayın ve markanız için bayilik veren profilini adım adım açın.",
+  "lead": "Hesabınızı oluşturun, e-posta adresinizi doğrulayın ve markanız için bayilik veren profilini açın. Bu rehberin sonunda marka bilgileriniz hesabınızda tanımlı olacak.",
+  "facts": [
+    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
+    { "icon": "user", "label": "Adımlar", "value": "Hesap, doğrulama, profil" },
+    { "icon": "building", "label": "Sonuç", "value": "Bayilik veren profiliniz açık" }
+  ],
+  "flow": {
+    "title": "Kayıt 5 adımda tamamlanır",
+    "steps": [
+      { "target": "adim-1", "label": "Rolü seçin" },
+      { "target": "adim-2", "label": "Hesap oluşturun" },
+      { "target": "adim-3", "label": "E-postayı doğrulayın" },
+      { "target": "adim-4", "label": "Profili etkinleştirin" },
+      { "target": "adim-5", "label": "Marka bilgilerini girin" }
+    ],
+    "result": { "target": "sonra", "label": "Panelinize geçin" }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce hazırlayın",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            { "title": "E-posta adresi.", "text": "Giriş bilginiz olur; doğrulama kodu da buraya gelir." },
+            { "title": "Cep telefonu.", "text": "Size ulaşılacak numara." },
+            { "title": "Şirket adı.", "text": "Vergi levhanızdaki resmî unvanıyla." },
+            { "title": "Marka adı ve kısa tanıtım.", "text": "Marka hikâyeniz ve bayilerinize sunduğunuz destek." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Bayilik veren rolünü seçin",
+      "blocks": [
+        { "type": "paragraph", "text": "Ana sayfadaki **Size En Uygun Rolü Seçin** alanında turuncu **Bayilik / franchise veren** kartındaki [[Bayilik veren olarak kaydol]] bağlantısına tıklayın." },
+        { "type": "image", "image": { "src": "adim-1-rol.webp", "alt": "Ana sayfada Bayilik / franchise veren rol kartı işaretli", "width": 1600, "height": 651 } },
+        { "type": "note", "tone": "tip", "text": "Bu yoldan başladığınızda, kayıt bitince **doğrudan bayilik veren profil sayfanıza** gelirsiniz." }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Hesabınızı oluşturun",
+      "blocks": [
+        { "type": "paragraph", "text": "Kayıt üç adımdır: hesap oluşturma, doğrulama, rol ve profil. Bu ilk adımda yalnızca temel iletişim bilgileriniz istenir; marka bilgilerinizi birazdan profilde gireceksiniz." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-hesap.webp", "alt": "Hesap oluşturma formu, numaralı alanlarla", "width": 1190, "height": 1322 },
+          "fields": [
+            "**Ad, Soyad** — Hesabınız bu isimle açılır; panelinizde de bu adı görürsünüz.",
+            "**Telefon, E-posta adresi** — E-posta adresiniz giriş bilginizdir ve doğrulama kodu buraya gelir. Düzenli kullandığınız bir adres seçin.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter; daha güçlü bir şifre için 12 veya daha fazla karakter önerilir. **Şifreler eşleşiyor** yazısı doğru yazdığınızı gösterir.",
+            "**Kullanım Şartları ve Gizlilik Politikası** — Okuyup onay kutusunu işaretleyin.",
+            "[[Hesabımı oluştur]] düğmesine tıklayın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "E-posta adresinizi doğrulayın",
+      "blocks": [
+        { "type": "paragraph", "text": "Bayilik veren profilini açmak için bu doğrulama gereklidir." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-kod.webp", "alt": "6 haneli doğrulama kodu ekranı", "width": 1248, "height": 1320 },
+          "fields": [
+            "**6 haneli doğrulama kodu** — E-postanıza gelen kodu yazın.",
+            "[[Doğrula]] düğmesine tıklayın.",
+            "**Kod gelmediyse** — [[Kodu yeniden gönder]] ile tekrar isteyin ya da [[Yöntemi değiştir]] seçeneğini kullanın."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Kod görünmüyorsa e-postanızın **istenmeyen (spam)** klasörüne de bakın." }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Bayilik veren profilini etkinleştirin",
+      "blocks": [
+        { "type": "paragraph", "text": "Doğrulamanın ardından bayilik veren profil sayfanız açılır. [[Profili etkinleştir]] düğmesine tıklayın." },
+        { "type": "image", "image": { "src": "adim-4-profil-ac.webp", "alt": "Bayilik veren profil sayfası, Profili etkinleştir düğmesi işaretli", "width": 1600, "height": 714 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Bayilik veren profili** — Bayilik ilan taslakları oluşturup doğrulama sonrası yayınlayacağınız profildir.",
+            "[[Profili etkinleştir]] — Aktif profiliniz **Bayilik veren** olur; sol menüye **Bayilik ilanları** ve **Başvurular** eklenir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Marka bilgilerinizi girin",
+      "blocks": [
+        { "type": "paragraph", "text": "Açılan **Profil bilgileri** formunu doldurup [[Profil bilgilerini kaydet]] düğmesine tıklayın. Kaydedince **Profil bilgileriniz kaydedildi** mesajı görünür." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-5-form.webp", "alt": "Bayilik veren profil bilgileri formu, numaralı alanlarla", "width": 1264, "height": 1418 },
+          "fields": [
+            "**Şirket adı, Marka adı** — Şirket adını vergi levhanızdaki resmî unvanıyla yazın. Marka adı, müşterilerinizin ve bayilik adaylarının tanıdığı isimdir; tabelanızda nasıl yazıyorsa öyle girin.",
+            "**Yetkili kişi, Yetkili telefonu** — Markanız adına iletişim kurulacak kişiyi gösterir; kolayca ulaşılabilecek bir numara yazın.",
+            "**Marka hakkında** — Hikâyenizi, kaç yıldır faaliyette olduğunuzu ve bayilerinize hangi desteği sunduğunuzu birkaç cümleyle anlatın.",
+            "[[Profil bilgilerini kaydet]] düğmesine tıklayın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Kaydınız tamam. Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Panelinizde aktif profil artık **Bayilik veren**. Marka bilgilerinizi istediğiniz zaman sol menüdeki **İşletme profili** sayfasından güncelleyebilirsiniz." },
+        { "type": "image", "image": { "src": "adim-6-panel.webp", "alt": "Bayilik veren paneli, aktif profil ve sol menü işaretli", "width": 1600, "height": 528 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Aktif profil** — Panelinizde **Bayilik veren** olarak görünür.",
+            "**Bayilik ilanları, Başvurular** — Bayilik ilanlarınızı ve gelen başvuruları buradan yönetirsiniz."
+          ]
+        }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "firma-bilgileri-ve-dogrulama", "title": "Firma bilgilerinizi doğrulayın", "text": "Şirket profilini ve belgelerinizi incelemeye gönderin." },
+    { "topic": "bayilik-ilani", "title": "Bayilik ilanı oluşturun", "text": "Bayilik modelinizi girişimcilere tanıtan ilan taslağı hazırlayın." },
+    { "topic": "basvuru-yonetimi", "title": "Başvuruları yönetin", "text": "Bayilik ilanlarınıza gelen başvuruları takip edin." }
+  ],
+  "faq": [
+    { "question": "Kayıtta marka bilgilerim de isteniyor mu?", "answer": "Hayır. Hesap oluştururken yalnızca ad, telefon, e-posta ve şifre istenir. Şirket ve marka bilgilerini profil sayfasında girersiniz." },
+    { "question": "Doğrulama kodu gelmezse ne yapmalıyım?", "answer": "Önce istenmeyen (spam) klasörünüze bakın. Ardından **Kodu yeniden gönder** bağlantısını kullanın ya da **Yöntemi değiştir** seçeneğine tıklayın." },
+    { "question": "Marka bilgilerimi sonradan değiştirebilir miyim?", "answer": "Evet. Sol menüdeki **İşletme profili** sayfasından istediğiniz zaman güncelleyebilirsiniz." },
+    { "question": "Aynı hesapla başka profiller de kullanabilir miyim?", "answer": "Evet. Panelde **Aktif profil** menüsünden profiller arasında geçiş yapabilir, **Profil yönet veya ekle** ile yeni profil ekleyebilirsiniz." }
+  ],
+  "cta": {
+    "title": "Bayilik veren hesabınızı açın",
+    "text": "Markanızı girişimcilere tanıtmaya bugün başlayın.",
+    "label": "Bayilik veren olarak kaydol",
+    "href": "/kayit?redirect=%2Fhesabim%2Fprofiller%2Ffranchisor"
+  }
+}

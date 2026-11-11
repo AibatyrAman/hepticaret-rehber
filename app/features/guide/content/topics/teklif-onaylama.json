@@ -1,0 +1,127 @@
+{
+  "slug": "teklif-onaylama",
+  "summary": "Pazarlıkta karşı tarafın son teklifini onaylayarak anlaşmaya varın; onayla birlikte iki firmanın iletişim bilgileri otomatik paylaşılır.",
+  "lead": "Platformda ayrı bir anlaşma düğmesi yoktur. Karşı tarafın son teklifini onayladığınız anda anlaşmaya varmış olursunuz ve iki firmanın iletişim bilgileri açılır.",
+  "facts": [
+    { "icon": "handshake", "label": "Anlaşma", "value": "Teklifi onaylayınca" },
+    { "icon": "user", "label": "Kim onaylar?", "value": "Son teklifi göndermeyen taraf" },
+    { "icon": "message", "label": "Sonuç", "value": "İletişim bilgileri paylaşılır" }
+  ],
+  "flow": {
+    "title": "Anlaşma 4 adımda tamamlanır",
+    "steps": [
+      { "target": "adim-1", "label": "Pazarlığı izleyin" },
+      { "target": "adim-2", "label": "Teklifi inceleyin" },
+      { "target": "adim-3", "label": "Teklifi onaylayın" },
+      { "target": "adim-4", "label": "İletişimi başlatın" }
+    ],
+    "result": { "target": "sonra", "label": "Doğrudan görüşün" }
+  },
+  "sections": [
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Teklifler sayfasında pazarlığı takip edin",
+      "blocks": [
+        { "type": "paragraph", "text": "Pazarlık, sol menüdeki [[Teklifler]] sayfasında yürür. Karşı taraftan yeni bir fiyat geldiğinde teklifin kartında durumunu görürsünüz." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-1-teklifler.webp", "alt": "Teklifler sayfasında karşı teklif gelmiş bir teklif kartı", "width": 1600, "height": 785 },
+          "fields": [
+            "**Yeni Teklif Sistemi** notu — Son teklifi gönderen taraf onaylayamaz. Onaylanan tekliflerde iletişim bilgileri otomatik paylaşılır.",
+            "**Karşı Teklif Var** rozeti — Pazarlığın sürdüğünü gösterir.",
+            "**Son Teklif** kutusu — Son fiyatı kimin verdiğini gösterir. Burada son teklif satıcıdan geldiği için yanıt sırası sizdedir.",
+            "[[Detay]] düğmesine basın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Detay ile karşı teklifi inceleyin",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-detay.webp", "alt": "Teklif Detayları penceresi, numaralı alanlarla", "width": 1344, "height": 1312 },
+          "fields": [
+            "**Miktar, Birim Fiyat** — Karşı tarafın önerdiği miktar ve birim fiyat.",
+            "**Toplam Fiyat** — Miktar ve birim fiyata göre toplam tutar.",
+            "**Son Teklifi Gönderen** — Burada karşı taraf (Satıcı) yazdığı için onaylama ya da yeni fiyat önerme sırası sizdedir.",
+            "**Teslimat yeri** — Teklifte yazan teslimat adresi."
+          ]
+        },
+        { "type": "paragraph", "text": "Pencerenin aşağısındaki **Notlar** kısmında karşı tarafın açıklamasını da okuyabilirsiniz." },
+        { "type": "note", "tone": "info", "text": "Son teklifi **siz** gönderdiyseniz teklifi onaylayamazsınız. Karşı tarafın yanıtını beklersiniz." }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "Teklifi onaylayın",
+      "blocks": [
+        { "type": "paragraph", "text": "Pencerenin altındaki **Pazarlık ve İletişim** alanında iki seçenek vardır." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-onayla.webp", "alt": "Pazarlık ve İletişim alanında iki düğme", "width": 1344, "height": 720 },
+          "fields": [
+            "[[Karşı Teklif Gönder]] — Fiyatta hâlâ uzlaşamadıysanız yeni bir fiyat önerin.",
+            "[[Teklifi Onayla]] — Miktar ve fiyat sizin için uygunsa basın. Anlaşma burada sağlanır."
+          ]
+        },
+        { "type": "note", "tone": "tip", "text": "Ayrı bir anlaşma düğmesi yoktur. **Teklifi Onayla** düğmesine bastığınız anda anlaşmaya varmış olursunuz." }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "İletişim bilgilerinizin açıldığını görün",
+      "blocks": [
+        { "type": "paragraph", "text": "Teklifin durumu **Onaylandı** olarak değişir ve fiyat sabitlenir. Karşı taraf da teklifinin onaylandığını bir bildirimle öğrenir." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-4-firma.webp", "alt": "Onaylanan teklifte Firma Bilgileri kutusu", "width": 1344, "height": 740 },
+          "fields": [
+            "**Onaylandı** — Teklifin durumu.",
+            "**Firma Bilgileri** — İki firmanın adı, e-posta adresi ve telefonu burada açılır."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Onaydan önce iletişim bilgileri gizli tutulur; teklif notlarına e-posta ya da telefon yazılmasına da izin verilmez." }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Onaylayan tarafın bilgileriyle **Pazarlık ve İletişim** alanına otomatik bir mesaj düşer. Aynı alandan yazışmaya devam edebilirsiniz." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-5-mesaj.webp", "alt": "Teklif onaylandı kaydı ve otomatik İletişim Bilgileri mesajı", "width": 1344, "height": 1100 },
+          "fields": [
+            "**Teklif onaylandı** — Onaylanan miktar, birim fiyat ve toplam tutar kayda geçer.",
+            "**İletişim Bilgileri** mesajı — Şirket adı, ad soyad, e-posta ve telefon otomatik gönderilir."
+          ]
+        },
+        { "type": "paragraph", "text": "Teslimat ve ödeme ayrıntılarını bu alandan ya da doğrudan firmayla konuşarak netleştirebilirsiniz. Platformda ödeme veya kargo takibi yoktur; koşullar teklifin içinde ve görüşmelerde belirlenir." }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "mesajlasma", "title": "Mesajlaşma ve iletişim", "text": "Anlaşma sonrası yazışmayı nasıl sürdüreceğinizi öğrenin." },
+    { "topic": "odeme-ve-teslimat-kosullari", "title": "Ödeme ve teslimat koşulları", "text": "Koşulların teklif içinde nasıl netleştiğini görün." },
+    { "topic": "teklif-yonetimi", "title": "Tekliflerinizi yönetin", "text": "Gelen ve giden teklifleri tek yerden takip edin." }
+  ],
+  "faq": [
+    { "question": "\"Anlaşmaya Vardık\" düğmesi nerede?", "answer": "Böyle bir düğme yoktur. Karşı tarafın son teklifini **Teklifi Onayla** ile onayladığınızda anlaşmaya varmış olursunuz." },
+    { "question": "Son teklifi ben gönderdim, onaylayabilir miyim?", "answer": "Hayır. Son teklifi gönderen taraf onaylayamaz; yanıt sırası karşı taraftadır." },
+    { "question": "İletişim bilgilerini ne zaman görürüm?", "answer": "Teklif onaylandıktan sonra. **Firma Bilgileri** kutusunda iki firmanın adı, e-posta adresi ve telefonu açılır." },
+    { "question": "Fiyatta uzlaşamadıysam ne yapmalıyım?", "answer": "**Karşı Teklif Gönder** ile yeni bir fiyat önerebilirsiniz." }
+  ],
+  "cta": {
+    "title": "Tekliflerinize göz atın",
+    "text": "Karşı teklifi inceleyin, uygunsa onaylayıp anlaşmaya varın.",
+    "label": "Tekliflerime git",
+    "href": "/dashboard/teklifler"
+  }
+}

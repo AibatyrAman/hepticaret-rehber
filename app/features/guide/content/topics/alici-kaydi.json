@@ -1,0 +1,136 @@
+{
+  "slug": "alici-kaydi",
+  "summary": "HepTicaret'e alıcı olarak kayıt olun: hesabınızı oluşturun, e-postanızı doğrulayın ve alıcı profilinizi şirket bilgilerinizle tamamlayın.",
+  "lead": "Hesabınızı oluşturun, e-posta adresinizi doğrulayın ve alıcı profilinizi şirket bilgilerinizle tamamlayın. Bu rehberin sonunda alıcı araçlarınız sol menüde hazır olacak.",
+  "facts": [
+    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
+    { "icon": "user", "label": "Hesap", "value": "Hesap, doğrulama, profil" },
+    { "icon": "building", "label": "Sonuç", "value": "Alıcı profiliniz açık" }
+  ],
+  "flow": {
+    "title": "Kayıt 4 adımda tamamlanır",
+    "steps": [
+      { "target": "adim-1", "label": "Rolü seçin" },
+      { "target": "adim-2", "label": "Hesap oluşturun" },
+      { "target": "adim-3", "label": "E-postayı doğrulayın" },
+      { "target": "adim-4", "label": "Profili tamamlayın" }
+    ],
+    "result": { "target": "sonra", "label": "Alıcı araçlarınızı kullanın" }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce hazırlayın",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            { "title": "E-posta adresi.", "text": "Giriş bilginiz olur, doğrulama kodu da buraya gelir." },
+            { "title": "Cep telefonu.", "text": "Size ulaşılacak numara." },
+            { "title": "Şirket adı.", "text": "Resmî unvanıyla ve varsa web sitenizle." },
+            { "title": "Kısa şirket açıklaması.", "text": "Ne iş yaptığınız ve neler tedarik etmek istediğiniz." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "Alıcı rolünü seçin",
+      "blocks": [
+        { "type": "paragraph", "text": "Ana sayfadaki **Size En Uygun Rolü Seçin** alanında **Kurumsal alıcı** kartındaki [[Alıcı olarak kaydol]] bağlantısına tıklayın." },
+        { "type": "image", "image": { "src": "adim-1-rol.webp", "alt": "Ana sayfada Kurumsal alıcı rol kartı işaretli", "width": 1600, "height": 662 } },
+        { "type": "note", "tone": "tip", "text": "Bu yoldan başladığınızda, kayıt bitince **doğrudan alıcı profil sayfanıza** gelirsiniz." }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Hesabınızı oluşturun",
+      "blocks": [
+        { "type": "paragraph", "text": "Kayıt üç adımdır: hesap oluşturma, doğrulama, rol ve profil. İlk adımda yalnızca temel iletişim bilgileriniz istenir; şirket bilgilerinizi birazdan profilde gireceksiniz." },
+        {
+          "type": "figure",
+          "image": { "src": "adim-2-hesap.webp", "alt": "Hesap oluşturma formu, numaralı alanlarla", "width": 1200, "height": 1336 },
+          "fields": [
+            "**Ad, Soyad** — Hesabınız bu isimle açılır; panelinizde de bu adı görürsünüz.",
+            "**Telefon, E-posta adresi** — E-posta adresiniz giriş bilginizdir ve doğrulama kodu buraya gelir. Düzenli kullandığınız bir adres seçin.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter. Şifre uzadıkça güç çubuğu dolar; 12 ve üzeri karakter önerilir. Şifreler aynıysa \"Şifreler eşleşiyor\" yazısı görünür.",
+            "**Kullanım Şartları ve Gizlilik Politikası** — Okuyup onay kutusunu işaretleyin.",
+            "[[Hesabımı oluştur]] düğmesine basın."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "E-posta adresinizi doğrulayın",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": { "src": "adim-3-kod.webp", "alt": "6 haneli doğrulama kodu ekranı", "width": 1240, "height": 1246 },
+          "fields": [
+            "**6 haneli doğrulama kodu** — E-posta adresinize gelen kodu yazın.",
+            "[[Doğrula]] düğmesine basın.",
+            "**Kod gelmediyse** — [[Kodu yeniden gönder]] ile tekrar isteyin ya da [[Yöntemi değiştir]] ile başka bir yöntem seçin."
+          ]
+        },
+        { "type": "note", "tone": "info", "text": "Kod görünmüyorsa e-postanızın **istenmeyen e-posta (spam)** klasörüne de bakın." }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Alıcı profilinizi tamamlayın",
+      "blocks": [
+        { "type": "paragraph", "text": "Doğrulamanın ardından alıcı profil sayfanız kendiliğinden açılır. Şirket adınızı resmî unvanıyla, varsa web sitenizi tam adresiyle yazın; **Şirket açıklaması** alanında firmanızın ne iş yaptığını ve hangi ürünleri tedarik etmek istediğinizi birkaç cümleyle anlatın. Ardından [[Profil bilgilerini kaydet]] düğmesine basın." },
+        { "type": "image", "image": { "src": "adim-4-profil.webp", "alt": "Alıcı profili: profil bilgileri kaydedildi", "width": 1600, "height": 892 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Onay mesajı** — Kaydın tamamlandığını gösterir.",
+            "**Profil bilgileri** — Şirket adı, web sitesi ve şirket açıklaması. Daha sonra güncelleyebilirsiniz.",
+            "**Doğrulama adımları** — Alıcı profili için ek bir doğrulama adımı yoktur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Kaydınız tamam. Sırada ne var?",
+      "blocks": [
+        { "type": "paragraph", "text": "Aktif profiliniz artık **Alıcı**; sol menüde alıcı araçlarınız görünür. Daha ayrıntılı bilgiler için profil sayfasındaki [[İşletme detaylarını yönet]] düğmesini kullanın: **Firma** sekmesinde sektör, şirket türü, vergi numarası ve vergi dairesi gibi isteğe bağlı alanlar bulunur." },
+        { "type": "image", "image": { "src": "adim-5-sonra.webp", "alt": "Alıcı paneli: sol menü ve Adres sayfası", "width": 1600, "height": 733 } },
+        {
+          "type": "fields",
+          "items": [
+            "**Teklifler, Siparişler, Favoriler** — Alıcı araçlarınız.",
+            "**Adresler** — Ülke, şehir, ilçe ve açık adresinizi girip kaydedin.",
+            "**Belgeler ve sözleşmeler** — Ürünlere teklif gönderebilmek için belgelerinizin onaylanması ve sözleşmenizin imzalanması gerekir; ikisini de buradan tamamlarsınız.",
+            "**Firma ve İşletme detayları** — Şirket bilgilerinizi istediğiniz zaman güncelleyebilirsiniz."
+          ]
+        }
+      ]
+    }
+  ],
+  "next": [
+    { "topic": "firma-bilgileri-ve-dogrulama", "title": "Firma bilgilerinizi doldurun", "text": "Şirket bilgilerinizi ve belgelerinizi tamamlayın." },
+    { "topic": "urun-ve-tedarikci-arama", "title": "Ürün ve tedarikçi arayın", "text": "Aradığınız ürünü ve tedarikçiyi bulun." },
+    { "topic": "teklif-alma", "title": "Teklif alın", "text": "Tedarikçilerden teklif isteyin." }
+  ],
+  "faq": [
+    { "question": "Doğrulama kodu gelmezse ne yapmalıyım?", "answer": "Önce istenmeyen e-posta klasörünüze bakın. Ardından **Kodu yeniden gönder** bağlantısını kullanın ya da **Yöntemi değiştir** ile başka bir yöntem seçin." },
+    { "question": "Şifrem kaç karakter olmalı?", "answer": "En az 8 karakter. Şifre uzadıkça güç çubuğu dolar; 12 ve üzeri karakter önerilir." },
+    { "question": "Şirket bilgilerimi sonra değiştirebilir miyim?", "answer": "Evet. Bilgilerinizi istediğiniz zaman profil sayfanızdan güncelleyebilirsiniz." },
+    { "question": "Vergi numarası ve vergi dairesi zorunlu mu?", "answer": "Hayır. Firma sekmesindeki sektör, şirket türü, vergi numarası ve vergi dairesi alanları isteğe bağlıdır; hazır olduğunuzda tamamlayabilirsiniz." },
+    { "question": "Ürünlere teklif göndermek için ne gerekir?", "answer": "Belgelerinizin onaylanması ve sözleşmenizin imzalanması gerekir. İkisini de sol menüdeki **Belgeler ve sözleşmeler** sayfasından tamamlarsınız." }
+  ],
+  "cta": {
+    "title": "Alıcı hesabınızı açın",
+    "text": "Hesabınızı oluşturun ve alıcı profilinizi tamamlayın.",
+    "label": "Alıcı olarak kaydol",
+    "href": "/kayit?redirect=%2Fhesabim%2Fprofiller%2Fbuyer"
+  }
+}

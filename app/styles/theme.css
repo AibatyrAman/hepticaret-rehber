@@ -1,0 +1,62 @@
+/* One shared token and animation definition for every utility entry. */
+@import "tailwindcss/theme.css" layer(theme) theme(static);
+
+@theme static {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "Noto Color Emoji";
+
+  /* Storefront design language. Keep legacy green utilities aligned with the
+     homepage palette while new work can use the semantic brand tokens. */
+  --color-brand-50: #eff9f4;
+  --color-brand-100: #dff3e8;
+  --color-brand-200: #bfe7d1;
+  --color-brand-300: #92d4ae;
+  --color-brand-400: #6ac28f;
+  --color-brand-500: #52b480;
+  --color-brand-600: #2f9d68;
+  --color-brand-700: #267e56;
+  --color-brand-800: #206547;
+  --color-brand-900: #1b533c;
+  --color-ink: #141e2c;
+  --color-canvas: #f7f9fa;
+  --color-line: #dde5e9;
+
+  --color-green-50: #eff9f4;
+  --color-green-100: #dff3e8;
+  --color-green-200: #bfe7d1;
+  --color-green-300: #92d4ae;
+  --color-green-400: #6ac28f;
+  --color-green-500: #52b480;
+  --color-green-600: #2f9d68;
+  --color-green-700: #267e56;
+  --color-green-800: #206547;
+  --color-green-900: #1b533c;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes route-progress {
+  0% {
+    transform: translateX(-100%);
+  }
+  55% {
+    transform: translateX(-22%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes storefront-shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}

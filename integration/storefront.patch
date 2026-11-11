@@ -1,0 +1,284 @@
+diff --git a/.github/workflows/dokku-prod-deploy.yml b/.github/workflows/dokku-prod-deploy.yml
+index e885136..2592d63 100644
+--- a/.github/workflows/dokku-prod-deploy.yml
++++ b/.github/workflows/dokku-prod-deploy.yml
+@@ -40,6 +40,7 @@ jobs:
+         run: |
+           npm run test:analytics
+           npm run test:analytics:operations
++          npm run test:guide
+           npm run test:security
+           npm run test:performance
+           npm run test:seo-schema
+diff --git a/.github/workflows/dokku-test-deploy.yml b/.github/workflows/dokku-test-deploy.yml
+index ba242eb..1943d54 100644
+--- a/.github/workflows/dokku-test-deploy.yml
++++ b/.github/workflows/dokku-test-deploy.yml
+@@ -40,6 +40,7 @@ jobs:
+         run: |
+           npm run test:analytics
+           npm run test:analytics:operations
++          npm run test:guide
+           npm run test:security
+           npm run test:performance
+           npm run test:seo-schema
+diff --git a/.github/workflows/storefront-quality.yml b/.github/workflows/storefront-quality.yml
+index f4bb79e..011ab90 100644
+--- a/.github/workflows/storefront-quality.yml
++++ b/.github/workflows/storefront-quality.yml
+@@ -38,6 +38,7 @@ jobs:
+         run: |
+           npm run test:analytics
+           npm run test:analytics:operations
++          npm run test:guide
+ 
+       - name: Build production storefront
+         run: npm run build
+diff --git a/app/features/content/pages/guide-page.tsx b/app/features/content/pages/guide-page.tsx
+index a9b9ad9..44d0817 100644
+--- a/app/features/content/pages/guide-page.tsx
++++ b/app/features/content/pages/guide-page.tsx
+@@ -1,4 +1,5 @@
+ import "../../../styles/content.css";
++import "../../../styles/guide.css";
+ 
+ import { Link } from "~/components/shared/navigation/LocalizedLink";
+ import { ArrowRight, BriefcaseBusiness, Factory, Handshake, Lightbulb, ShoppingBasket } from "lucide-react";
+@@ -8,6 +9,7 @@ import SiteFooter from "~/components/shared/layout/SiteFooter";
+ import StorefrontHeader from "~/components/shared/layout/StorefrontHeader";
+ import { composePageMeta, getMetaLocale } from "~/services/seo";
+ import { translateForLocale } from "~/i18n/translate";
++import { GuideTopicList } from "~/features/guide/components/guide-topic-list";
+ import type { Route } from "./+types/guide-page";
+ 
+ const roles = [
+@@ -101,6 +103,7 @@ export default function GuidePage() {
+             </article>
+           ))}
+         </section>
++        <GuideTopicList />
+         <section className="mt-10 max-w-4xl" aria-labelledby="guide-questions-heading">
+           <h2 id="guide-questions-heading" className="text-2xl font-semibold text-[#141e2c]">{t("common:business.guide.questionsHeading")}</h2>
+           <dl className="mt-5 space-y-5">
+diff --git a/app/i18n/resources.d.ts b/app/i18n/resources.d.ts
+index d87d713..fa6a823 100644
+--- a/app/i18n/resources.d.ts
++++ b/app/i18n/resources.d.ts
+@@ -331,7 +331,29 @@ export default interface Resources {
+         "suppliersLink": "Tedarikçi profillerini keşfedin",
+         "termsAnswer": "Ürün ilanındaki satış birimi, minimum sipariş, fiyat ve varsa üretim ya da ödeme bilgilerini inceleyin. Bu koşullar ürüne ve işletmeye göre değişebilir. Ticari görüşmede güncel toplam tutarı ve teslimat koşullarını ilgili tedarikçiyle teyit edin.",
+         "termsQuestion": "Fiyat, minimum sipariş ve teslimat koşullarını nereden öğrenebilirim?",
+-        "title": "B2B Pazaryeri Rehberi: Toptan Alım ve Satış | HepTicaret"
++        "title": "B2B Pazaryeri Rehberi: Toptan Alım ve Satış | HepTicaret",
++        "topic": {
++          "breadcrumbLabel": "Sayfa konumu",
++          "faqHeading": "Sık sorulan sorular",
++          "home": "Kullanım Rehberi",
++          "indexDescription": "Kayıttan teklif yönetimine kadar HepTicaret'teki işlemleri ekran görüntüleriyle adım adım anlatan rehberler.",
++          "indexHeading": "Adım adım kullanım rehberleri",
++          "metaTitle": "{{title}} | HepTicaret Kullanım Rehberi",
++          "nextGuide": "Sonraki rehber",
++          "nextStep": "Sonraki adım",
++          "onThisPage": "Bu sayfada",
++          "openGuide": "Rehberi aç",
++          "pagerLabel": "Rehberler arasında gezinme",
++          "previousGuide": "Önceki rehber",
++          "readTime": "{{minutes}} dk okuma",
++          "supportLink": "Destek ekibine yazın",
++          "supportPrompt": "Sorunuz mu var?",
++          "tagline": "HepTicaret'i adım adım öğrenin",
++          "topicsHeading": "Konular",
++          "topicsLabel": "Rehber konuları",
++          "videoLength": "{{duration}} video",
++          "watchVideo": "Videolu anlatım: {{title}}"
++        }
+       },
+       "name": "HepTicaret"
+     },
+diff --git a/app/locales/ar-EG/common.json b/app/locales/ar-EG/common.json
+index 4ebeaa0..6878fe8 100644
+--- a/app/locales/ar-EG/common.json
++++ b/app/locales/ar-EG/common.json
+@@ -199,7 +199,29 @@
+       "suppliersLink": "استكشف ملفات الموردين",
+       "termsAnswer": "راجع وحدة البيع والحد الأدنى للطلب والسعر وأي معلومات عن الإنتاج أو الدفع في الإعلان. قد تختلف الشروط باختلاف المنتج والشركة. أكد إجمالي المبلغ الحالي وشروط التسليم مع المورد أثناء المناقشة التجارية.",
+       "termsQuestion": "أين أجد الأسعار والحد الأدنى للطلب وشروط التسليم؟",
+-      "title": "دليل سوق B2B: الشراء والبيع بالجملة في تركيا | HepTicaret"
++      "title": "دليل سوق B2B: الشراء والبيع بالجملة في تركيا | HepTicaret",
++      "topic": {
++        "breadcrumbLabel": "مسار التنقل",
++        "faqHeading": "الأسئلة الشائعة",
++        "home": "دليل الاستخدام",
++        "indexDescription": "أدلة تشرح عمليات HepTicaret خطوة بخطوة بالصور، من التسجيل إلى إدارة العروض.",
++        "indexHeading": "أدلة الاستخدام خطوة بخطوة",
++        "metaTitle": "{{title}} | دليل استخدام HepTicaret",
++        "nextGuide": "الدليل التالي",
++        "nextStep": "الخطوة التالية",
++        "onThisPage": "في هذه الصفحة",
++        "openGuide": "افتح الدليل",
++        "pagerLabel": "التنقل بين الأدلة",
++        "previousGuide": "الدليل السابق",
++        "readTime": "قراءة {{minutes}} دقيقة",
++        "supportLink": "تواصل مع فريق الدعم",
++        "supportPrompt": "هل لديك سؤال؟",
++        "tagline": "تعلّم HepTicaret خطوة بخطوة",
++        "topicsHeading": "المواضيع",
++        "topicsLabel": "مواضيع الدليل",
++        "videoLength": "فيديو {{duration}}",
++        "watchVideo": "شرح بالفيديو: {{title}}"
++      }
+     },
+     "name": "HepTicaret"
+   },
+diff --git a/app/locales/en-US/common.json b/app/locales/en-US/common.json
+index c6902cc..be446c3 100644
+--- a/app/locales/en-US/common.json
++++ b/app/locales/en-US/common.json
+@@ -183,7 +183,29 @@
+       "suppliersLink": "Explore supplier profiles",
+       "termsAnswer": "Review the listing’s sales unit, minimum order, price and any production or payment information. Terms can vary by product and business. Confirm the current total amount and delivery conditions with the supplier during your commercial discussion.",
+       "termsQuestion": "Where can I find prices, minimum orders and delivery terms?",
+-      "title": "B2B Marketplace Guide: Wholesale Buying and Selling in Türkiye | HepTicaret"
++      "title": "B2B Marketplace Guide: Wholesale Buying and Selling in Türkiye | HepTicaret",
++      "topic": {
++        "breadcrumbLabel": "Breadcrumb",
++        "faqHeading": "Frequently asked questions",
++        "home": "User Guide",
++        "indexDescription": "Guides that walk you through HepTicaret tasks step by step with screenshots, from registration to managing offers.",
++        "indexHeading": "Step-by-step user guides",
++        "metaTitle": "{{title}} | HepTicaret User Guide",
++        "nextGuide": "Next guide",
++        "nextStep": "Next step",
++        "onThisPage": "On this page",
++        "openGuide": "Open guide",
++        "pagerLabel": "Guide navigation",
++        "previousGuide": "Previous guide",
++        "readTime": "{{minutes}} min read",
++        "supportLink": "Contact our support team",
++        "supportPrompt": "Have a question?",
++        "tagline": "Learn HepTicaret step by step",
++        "topicsHeading": "Topics",
++        "topicsLabel": "Guide topics",
++        "videoLength": "{{duration}} video",
++        "watchVideo": "Video walkthrough: {{title}}"
++      }
+     },
+     "name": "HepTicaret"
+   },
+diff --git a/app/locales/tr-TR/common.json b/app/locales/tr-TR/common.json
+index 088457a..d76f503 100644
+--- a/app/locales/tr-TR/common.json
++++ b/app/locales/tr-TR/common.json
+@@ -183,7 +183,29 @@
+       "suppliersLink": "Tedarikçi profillerini keşfedin",
+       "termsAnswer": "Ürün ilanındaki satış birimi, minimum sipariş, fiyat ve varsa üretim ya da ödeme bilgilerini inceleyin. Bu koşullar ürüne ve işletmeye göre değişebilir. Ticari görüşmede güncel toplam tutarı ve teslimat koşullarını ilgili tedarikçiyle teyit edin.",
+       "termsQuestion": "Fiyat, minimum sipariş ve teslimat koşullarını nereden öğrenebilirim?",
+-      "title": "B2B Pazaryeri Rehberi: Toptan Alım ve Satış | HepTicaret"
++      "title": "B2B Pazaryeri Rehberi: Toptan Alım ve Satış | HepTicaret",
++      "topic": {
++        "breadcrumbLabel": "Sayfa konumu",
++        "faqHeading": "Sık sorulan sorular",
++        "home": "Kullanım Rehberi",
++        "indexDescription": "Kayıttan teklif yönetimine kadar HepTicaret'teki işlemleri ekran görüntüleriyle adım adım anlatan rehberler.",
++        "indexHeading": "Adım adım kullanım rehberleri",
++        "metaTitle": "{{title}} | HepTicaret Kullanım Rehberi",
++        "nextGuide": "Sonraki rehber",
++        "nextStep": "Sonraki adım",
++        "onThisPage": "Bu sayfada",
++        "openGuide": "Rehberi aç",
++        "pagerLabel": "Rehberler arasında gezinme",
++        "previousGuide": "Önceki rehber",
++        "readTime": "{{minutes}} dk okuma",
++        "supportLink": "Destek ekibine yazın",
++        "supportPrompt": "Sorunuz mu var?",
++        "tagline": "HepTicaret'i adım adım öğrenin",
++        "topicsHeading": "Konular",
++        "topicsLabel": "Rehber konuları",
++        "videoLength": "{{duration}} video",
++        "watchVideo": "Videolu anlatım: {{title}}"
++      }
+     },
+     "name": "HepTicaret"
+   },
+diff --git a/app/routes.ts b/app/routes.ts
+index 702d07e..a777d3a 100644
+--- a/app/routes.ts
++++ b/app/routes.ts
+@@ -162,6 +162,7 @@ const baseRoutes = [
+   route("blog/:slug", "features/blog/pages/blog-detail-page.tsx"),
+   route("hakkimizda", "features/content/pages/about-page.tsx"),
+   route("rehber", "features/content/pages/guide-page.tsx"),
++  route("rehber/:slug", "features/guide/pages/guide-topic-page.tsx"),
+   route("iletisim", "features/content/pages/contact-page.tsx"),
+   route("kvkk", "features/content/pages/data-protection-page.tsx"),
+   route(
+diff --git a/app/services/sitemap.ts b/app/services/sitemap.ts
+index bba43be..8db9068 100644
+--- a/app/services/sitemap.ts
++++ b/app/services/sitemap.ts
+@@ -3,6 +3,8 @@ import { PUBLIC_LOCALES, localizedPublicPath, type PublicAlternate } from "../..
+ import { getCurrentMarketPreferences } from "./market-preferences";
+ import { blogService } from "~/features/blog/services/blog.service";
+ import type { BlogSitemapPost } from "~/features/blog/services/blog.types";
++import { publishedGuideTopics } from "~/features/guide/services/guide-content.server";
++import { guideTopicPath } from "~/features/guide/services/guide-registry";
+ import { buildCategoryUrlFromInfo, flattenCategoryInfos } from "./category";
+ import { franchiseService } from "./franchise.service";
+ import { createProductUrl } from "./format";
+@@ -417,7 +419,9 @@ export async function getStaticSitemapEntries(siteOrigin: string): Promise<Sitem
+     const alternates = availableLocales.map(locale => ({locale, loc: buildCanonicalUrl(localizedPublicPath(path, locale), siteOrigin)}));
+     return alternates.map(alternate => ({loc: alternate.loc, alternates: alternates.length > 1 ? alternates : undefined}));
+   }));
+-  return entries.flat();
++  // Guide topics are published in Turkish only, so they carry no language alternates.
++  const guideEntries = publishedGuideTopics().map(topic => ({loc: buildCanonicalUrl(guideTopicPath(topic.slug), siteOrigin)}));
++  return [...entries.flat(), ...guideEntries];
+ }
+ 
+ async function getCategoryLocaleEntries(
+diff --git a/package.json b/package.json
+index 7e8fa2a..72f1e9b 100644
+--- a/package.json
++++ b/package.json
+@@ -22,6 +22,7 @@
+     "images:check": "node scripts/check-image-transforms.mjs",
+     "start": "node ./server.mjs",
+     "test:security": "node --experimental-strip-types --test app/utils/*.test.mjs server/*.test.mjs",
++    "test:guide": "tsx --test app/features/guide/*.test.ts",
+     "test:i18n-delivery": "node --test scripts/i18n-delivery.test.mjs",
+     "test:localized-seo": "node --test server/localized-paths.test.mjs server/seo.test.mjs scripts/localized-seo-delivery.test.mjs",
+     "test:seo-schema": "tsx --test server/public-detail-schema.test.ts",
+diff --git a/server/discovery-observations.mjs b/server/discovery-observations.mjs
+index 2f410c4..598e497 100644
+--- a/server/discovery-observations.mjs
++++ b/server/discovery-observations.mjs
+@@ -59,6 +59,7 @@ const TEMPLATE_RULES = [
+   [/^\/tedarikci-profil\/[^/]+$/, "/tedarikci-profil/:id"],
+   [/^\/bayilik-detay\/[^/]+$/, "/bayilik-detay/:id"],
+   [/^\/blog\/[^/]+$/, "/blog/:slug"],
++  [/^\/rehber\/[^/]+$/, "/rehber/:slug"],
+   [/^\/sitemaps\/[^/]+\.xml$/, "/sitemaps/:resource.xml"],
+   [/^\/assets(?:\/|$)/, "/assets/*"],
+   [/^\/dashboard(?:\/|$)/, "/dashboard/*"],
+diff --git a/shared/public-locales.mjs b/shared/public-locales.mjs
+index 6304fd2..664ed24 100644
+--- a/shared/public-locales.mjs
++++ b/shared/public-locales.mjs
+@@ -18,7 +18,7 @@ export function isPublicPath(value) {
+   if (!input.startsWith("/") || input.startsWith("//") || /[\\\u0000-\u001f]/.test(input)) return false;
+   const { pathname } = splitPublicLocalePath(value);
+   if (PUBLIC_STATIC_PATHS.includes(pathname)) return true;
+-  return /^\/(?:kategori\/[^?#]+|urun-detay\/[^/]+\/[^/]+|tedarikci-profil\/[^/]+|bayilik-detay\/[^/]+|blog\/[^/]+)$/.test(pathname);
++  return /^\/(?:kategori\/[^?#]+|urun-detay\/[^/]+\/[^/]+|tedarikci-profil\/[^/]+|bayilik-detay\/[^/]+|blog\/[^/]+|rehber\/[^/]+)$/.test(pathname);
+ }
+ 
+ export function publicLocaleForPath(value) {
+@@ -56,6 +56,8 @@ export function localeSwitchPath(value, locale, alternates = []) {
+   // Keep the category even when untranslated description text prevents a
+   // verified SEO alternate; changing the UI language must retain the selection.
+   if (pathname.startsWith("/kategori/")) return localizedPublicPath(value, locale);
++  // Guide topics are Turkish-only: Turkish keeps the topic, other languages land on their guide overview.
++  if (pathname.startsWith("/rehber/")) return locale === "tr-TR" ? localizedPublicPath(value, locale) : localizedPublicPath("/rehber", locale);
+   const collection = pathname.startsWith("/urun-detay/") ? "/urunler" : "/blog";
+   return localizedPublicPath(collection, locale);
+ }

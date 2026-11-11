@@ -1,0 +1,11 @@
+/* Global styles for the standalone preview. The storefront has its own equivalents. */
+@layer theme, base, components, utilities;
+@import "./styles/theme.css";
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "./components";
+@source "./routes";
+
+body {
+  font-family: var(--font-sans);
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "firma-profili",
+  "summary": "Firma profilinizi doldurun: tanıtım yazısı, yetkinlikler, logo ve tesis fotoğrafları ekleyin, alıcıların gördüğü sayfayı kontrol edin.",
+  "lead": "Firma profiliniz, alıcıların sizi tanıdığı vitrindir. İşletme detaylarınızı doldurun, logonuzu ve tesis fotoğraflarınızı ekleyin, sonra alıcıların gördüğü sayfaya bakın.",
+  "facts": [
+    {
+      "icon": "user",
+      "label": "Kimler için",
+      "value": "Satıcı profili olan tedarikçiler"
+    },
+    {
+      "icon": "building",
+      "label": "Neler eklenir",
+      "value": "Tanıtım, yetkinlikler, logo, tesis"
+    },
+    {
+      "icon": "check",
+      "label": "Sonuç",
+      "value": "Alıcıların gördüğü tedarikçi profili"
+    }
+  ],
+  "flow": {
+    "title": "Firma profili 5 adımda hazırlanır",
+    "steps": [
+      {
+        "target": "adim-1",
+        "label": "İşletme detaylarını açın"
+      },
+      {
+        "target": "adim-2",
+        "label": "Firmanızı tanıtın"
+      },
+      {
+        "target": "adim-3",
+        "label": "Yetkinlikleri girin"
+      },
+      {
+        "target": "adim-4",
+        "label": "Logo ve tesis ekleyin"
+      },
+      {
+        "target": "adim-5",
+        "label": "Profilinizi kontrol edin"
+      }
+    ],
+    "result": {
+      "target": "sonra",
+      "label": "Güncel tutun"
+    }
+  },
+  "sections": [
+    {
+      "id": "once",
+      "title": "Başlamadan önce hazırlayın",
+      "blocks": [
+        {
+          "type": "checklist",
+          "items": [
+            {
+              "title": "Kısa tanıtım yazısı.",
+              "text": "Ne ürettiğiniz, kimlere ve nerelere sattığınız."
+            },
+            {
+              "title": "Kuruluş yılı, web sitesi ve faaliyet merkezi.",
+              "text": "Alıcıya firmanızı tanıtan temel bilgiler."
+            },
+            {
+              "title": "Yetkinlik ve ticaret bilgileri.",
+              "text": "Sertifikalar, lojistik seçenekleri, ödeme yöntemleri, çalışan sayısı, üretim alanı, ihracat ve ithalat ülkeleri."
+            },
+            {
+              "title": "Logo ve tesis fotoğrafları.",
+              "text": "Atölyenizin ve üretim hattınızın görselleri."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-1",
+      "step": 1,
+      "title": "İşletme detaylarını açın",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sol menüdeki **Profiller**'den satıcı profilinizi açın ve [[İşletme detaylarını yönet]] düğmesine tıklayın."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-1-acma.webp",
+            "alt": "Satıcı profili sayfasında İşletme detaylarını yönet düğmesi işaretli",
+            "width": 1600,
+            "height": 946
+          }
+        }
+      ]
+    },
+    {
+      "id": "adim-2",
+      "step": 2,
+      "title": "Firmanızı tanıtın",
+      "blocks": [
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-2-tanitim.webp",
+            "alt": "İletişim ve fırsat detayları alanı, numaralı alanlarla",
+            "width": 1600,
+            "height": 608
+          },
+          "fields": [
+            "**Web sitesi** — Firmanızın web adresi.",
+            "**Faaliyet merkezi** — Alıcıya nerede çalıştığınızı gösterir.",
+            "**Kuruluş yılı** — Profilinizin üst kısmında öne çıkar.",
+            "**İşletme açıklaması** — Ne ürettiğinizi, kimlere ve nerelere sattığınızı birkaç cümleyle yazın. Bu metin herkese açık profilinizde tanıtım yazısı olarak görünür."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Açıklamayı özenle yazın.** Alıcılar sizi ilk olarak bu metinden tanır."
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "Yetkinliklerinizi ve ticaret bilgilerinizi girin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Yetkinlikler ve ticaret** alanında sertifikalar, lojistik seçenekleri, ödeme yöntemleri ve ülkeler gibi birden fazla bilgiyi virgülle ayırarak yazın. Profilinizde her biri ayrı bir etiket olarak görünür."
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-3-yetkinlik.webp",
+            "alt": "Sertifikalar ve lojistik seçenekleri alanları, numaralı",
+            "width": 1600,
+            "height": 517
+          },
+          "fields": [
+            "**Sertifikalar** — Sahip olduğunuz sertifikalar.",
+            "**Lojistik seçenekleri** — Sevkiyat yöntemleriniz."
+          ]
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-3-ticaret.webp",
+            "alt": "Ödeme yöntemleri, çalışan sayısı, üretim alanı, ihracat alanları ve kaydet düğmesi, numaralı",
+            "width": 1600,
+            "height": 797
+          },
+          "fields": [
+            "**Ödeme yöntemleri** — Kabul ettiğiniz ödeme yöntemleri.",
+            "**Çalışan sayısı** — Firmanızdaki çalışan sayısı.",
+            "**Üretim alanı büyüklüğü** — Metrekare olarak yazın.",
+            "**İhracat yapılan ülkeler** — Aynı şekilde **İthalat yapılan ülkeler** alanını da doldurun.",
+            "[[Profil bilgilerini kaydet]] düğmesine basın. Sayfanın üstünde **İşletme detayları kaydedildi.** mesajını görürsünüz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-4",
+      "step": 4,
+      "title": "Logo ve tesis fotoğraflarını ekleyin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Şirket medyası** panelinde logonuzu ve tesis görsellerinizi yükleyin. Dosyayı seçtiğiniz anda yüklenir."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-4-medya.webp",
+            "alt": "Şirket medyası paneli: logo ve tesis fotoğrafları, numaralı",
+            "width": 1600,
+            "height": 500
+          }
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Şirket logosu** — Yüklediğiniz logo burada görünür.",
+            "[[Logo yükle]] — Logonuz profilinizde, tedarikçi listelerinde ve ürün sayfalarındaki tedarikçi kartında yer alır.",
+            "**Tesis fotoğrafları ve videoları** — Yüklenen görseller burada listelenir.",
+            "[[Tesis medyası ekle]] — Atölyenizin ve üretim hattınızın fotoğraflarını ya da videolarını yükleyin. Yükleme başına en fazla 10 dosya seçebilirsiniz; her biri en fazla 5 MB olmalı."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Alıcıların gördüğü profili kontrol edin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Alıcılar tedarikçi profilinizi bu şekilde görür. En üstte logonuz, firma adınız, sektörünüz ve konumunuz yer alır."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-5-profil.webp",
+            "alt": "Tedarikçi profili üst kısmı, numaralı",
+            "width": 1600,
+            "height": 393
+          }
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Logo** — Yüklediğiniz logo.",
+            "**Firma adı, sektör ve konum** — Kuruluş yılınız da burada yazar.",
+            "**Öne çıkan bilgiler** — Kuruluş yılı, ihracat ülkeleri, çalışan sayısı ve üretim alanı."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Hakkında** sekmesinde tanıtım yazınızın altında bilgileriniz etiketler halinde listelenir."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-5-hakkinda.webp",
+            "alt": "Tedarikçi profilinde Hakkında sekmesi, numaralı",
+            "width": 1600,
+            "height": 1259
+          }
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Firma kurumsal anlatımı** — İşletme açıklamanız.",
+            "**Etiketler** — Faaliyet alanı, ödeme yöntemleri, lojistik, ihracat ve ithalat ülkeleri.",
+            "**Tesis / ofis görselleri** — Yüklediğiniz tesis fotoğrafları."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "**Doğrulama** sekmesinde platform doğrulaması ve paylaştığınız sertifikalar yer alır. Belgelerinizin içerikleri herkese açık gösterilmez."
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Sırada ne var?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bilgilerinizi **İşletme detayları** sayfasından istediğiniz zaman güncelleyebilirsiniz. Güncel bir profil, alıcıların size güvenmesini kolaylaştırır. Hesabınızı doğrulamak için [firma bilgileri ve doğrulama rehberine](topic:firma-bilgileri-ve-dogrulama) bakın."
+        }
+      ]
+    }
+  ],
+  "next": [
+    {
+      "topic": "firma-bilgileri-ve-dogrulama",
+      "title": "Firma bilgilerinizi doğrulayın",
+      "text": "Şirket profilini ve belgelerinizi gönderin."
+    },
+    {
+      "topic": "panel-kullanimi",
+      "title": "Panelinizi tanıyın",
+      "text": "Satıcı panelindeki menüleri ve araçları keşfedin."
+    },
+    {
+      "topic": "urun-yukleme",
+      "title": "İlk ürününüzü yükleyin",
+      "text": "Ürün taslağı oluşturun."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Firma profilimi nereden düzenlerim?",
+      "answer": "**Profiller** sayfasında satıcı profilinizi açıp **İşletme detaylarını yönet** düğmesine tıklayın. Değişikliklerden sonra **Profil bilgilerini kaydet** düğmesine basın."
+    },
+    {
+      "question": "Sertifika ve ülke gibi birden fazla bilgiyi nasıl yazarım?",
+      "answer": "Her birini virgülle ayırın. Profilinizde her biri ayrı bir etiket olarak görünür."
+    },
+    {
+      "question": "Tesis fotoğrafları için dosya sınırı var mı?",
+      "answer": "Tesis medyasında yükleme başına en fazla 10 dosya seçebilirsiniz; her biri en fazla 5 MB olmalı."
+    },
+    {
+      "question": "Belgelerim ve sertifikalarım herkese açık mı?",
+      "answer": "Doğrulama sekmesinde platform doğrulaması ve paylaştığınız sertifikalar yer alır. Belgelerinizin içerikleri herkese açık gösterilmez."
+    }
+  ],
+  "cta": {
+    "title": "Firma profilinizi güncelleyin",
+    "text": "Satıcı profilinizi açın ve işletme detaylarınızı yönetin.",
+    "label": "Satıcı profilini aç",
+    "href": "/hesabim/profiller/seller"
+  }
+}

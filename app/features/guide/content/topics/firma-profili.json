@@ -4,19 +4,19 @@
   "lead": "Firma profiliniz, alıcıların sizi tanıdığı vitrindir. İşletme detaylarınızı doldurun, logonuzu ve tesis fotoğraflarınızı ekleyin, sonra alıcıların gördüğü sayfaya bakın.",
   "facts": [
     {
-      "icon": "user",
-      "label": "Kimler için",
-      "value": "Satıcı profili olan tedarikçiler"
+      "icon": "building",
+      "label": "Nerede",
+      "value": "İşletme detayları sayfası"
     },
     {
-      "icon": "building",
-      "label": "Neler eklenir",
-      "value": "Tanıtım, yetkinlikler, logo, tesis"
+      "icon": "upload",
+      "label": "Gerekenler",
+      "value": "Tanıtım yazısı, logo, tesis fotoğrafları"
     },
     {
       "icon": "check",
       "label": "Sonuç",
-      "value": "Alıcıların gördüğü tedarikçi profili"
+      "value": "Alıcıların gördüğü profiliniz hazır"
     }
   ],
   "flow": {
@@ -158,7 +158,7 @@
             "**Çalışan sayısı** — Firmanızdaki çalışan sayısı.",
             "**Üretim alanı büyüklüğü** — Metrekare olarak yazın.",
             "**İhracat yapılan ülkeler** — Aynı şekilde **İthalat yapılan ülkeler** alanını da doldurun.",
-            "[[Profil bilgilerini kaydet]] düğmesine basın. Sayfanın üstünde **İşletme detayları kaydedildi.** mesajını görürsünüz."
+            "[[Profil bilgilerini kaydet]] düğmesine tıklayın. Sayfanın üstünde **İşletme detayları kaydedildi.** mesajını görürsünüz."
           ]
         }
       ]
@@ -278,7 +278,7 @@
   "faq": [
     {
       "question": "Firma profilimi nereden düzenlerim?",
-      "answer": "**Profiller** sayfasında satıcı profilinizi açıp **İşletme detaylarını yönet** düğmesine tıklayın. Değişikliklerden sonra **Profil bilgilerini kaydet** düğmesine basın."
+      "answer": "**Profiller** sayfasında satıcı profilinizi açıp **İşletme detaylarını yönet** düğmesine tıklayın. Değişikliklerden sonra **Profil bilgilerini kaydet** düğmesine tıklayın."
     },
     {
       "question": "Sertifika ve ülke gibi birden fazla bilgiyi nasıl yazarım?",

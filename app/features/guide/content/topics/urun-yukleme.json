@@ -4,8 +4,8 @@
   "lead": "Satıcı panelinden ilk ürününüzü ekleyin. Ad, satış birimi, kademeli fiyat ve fotoğrafı girip taslağı kaydedin; ürün yalnızca size görünür, dilediğiniz zaman düzenleyebilirsiniz.",
   "facts": [
     {
-      "icon": "clock",
-      "label": "Başlangıç",
+      "icon": "file",
+      "label": "Gerekenler",
       "value": "Ad ve satış birimi yeterli"
     },
     {
@@ -14,7 +14,7 @@
       "value": "Taslak oluşturmak ücretsiz"
     },
     {
-      "icon": "building",
+      "icon": "package",
       "label": "Sonuç",
       "value": "Ürün taslağınız kayıtlı"
     }
@@ -127,7 +127,7 @@
           },
           "fields": [
             "**Satış birimi** — Fiyatın ve minimum siparişin hangi birimle hesaplanacağını belirler.",
-            "**Kategoriler** — Alıcıların sizi filtrelerde bulmasını sağlar. Arayın, işaretleyin ve [[Tamam]]'a basın; ilk seçtiğiniz **Ana kategori** olur.",
+            "**Kategoriler** — Alıcıların sizi filtrelerde bulmasını sağlar. Arayın, işaretleyin ve [[Tamam]]'a tıklayın; ilk seçtiğiniz **Ana kategori** olur.",
             "**Kısa açıklama** — Ürün sayfasında başlığın altında görünür. En önemli özellikleri tek cümlede yazın.",
             "**Açıklama** — Kumaş, ölçü, kullanım alanı ve paketleme gibi ayrıntıları maddeler halinde anlatın."
           ]
@@ -217,7 +217,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Önce [[Taslağı kaydet]]'e basın; ürün yalnızca size görünür. Fotoğraf eklemek için önce kaydetmek gerekir. Ardından [[Fotoğraf ve video]] sekmesini açın."
+          "text": "Önce [[Taslağı kaydet]]'e tıklayın; ürün yalnızca size görünür. Fotoğraf eklemek için önce kaydetmek gerekir. Ardından [[Fotoğraf ve video]] sekmesini açın."
         },
         {
           "type": "figure",
@@ -246,7 +246,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "**Yayına hazırlanın** listesinde eksik kalmadığını kontrol edin, ardından [[Kaydet ve önizle]]'ye basın. Alıcının göreceği ürün sayfası açılır. Üstteki **ürün adının** alıcıya doğru göründüğünden emin olun."
+          "text": "**Yayına hazırlanın** listesinde eksik kalmadığını kontrol edin, ardından [[Kaydet ve önizle]]'ye tıklayın. Alıcının göreceği ürün sayfası açılır. Üstteki **ürün adının** alıcıya doğru göründüğünden emin olun."
         },
         {
           "type": "figure",
@@ -266,7 +266,7 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "Önizleme yalnızca size özeldir. Düzeltmek için [[Düzenleyiciye dön]]'e basın."
+          "text": "Önizleme yalnızca size özeldir. Düzeltmek için [[Düzenleyiciye dön]]'e tıklayın."
         }
       ]
     },

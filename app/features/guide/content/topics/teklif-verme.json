@@ -3,19 +3,46 @@
   "summary": "Alıcıdan gelen teklif talebini inceleyin, miktar, birim fiyat ve notlarınızı belirleyip karşı teklifinizi alıcıya iletin.",
   "lead": "Alıcıdan gelen teklif talebini inceleyin, kendi koşullarınızı belirleyin ve karşı teklifinizi gönderin. Bu rehberin sonunda teklifiniz alıcıya iletilmiş olacak.",
   "facts": [
-    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
-    { "icon": "file", "label": "Gerekenler", "value": "Miktar ve birim fiyat" },
-    { "icon": "check", "label": "Sonuç", "value": "Karşı teklifiniz alıcıda" }
+    {
+      "icon": "clock",
+      "label": "Süre",
+      "value": "Birkaç dakika"
+    },
+    {
+      "icon": "file",
+      "label": "Gerekenler",
+      "value": "Miktar ve birim fiyat"
+    },
+    {
+      "icon": "check",
+      "label": "Sonuç",
+      "value": "Karşı teklifiniz alıcıda"
+    }
   ],
   "flow": {
     "title": "Karşı teklif 4 adımda gönderilir",
     "steps": [
-      { "target": "adim-1", "label": "Talebi bulun" },
-      { "target": "adim-2", "label": "Detayı inceleyin" },
-      { "target": "adim-3", "label": "Koşullarınızı yazın" },
-      { "target": "adim-4", "label": "Gönderin" }
+      {
+        "target": "adim-1",
+        "label": "Talebi bulun"
+      },
+      {
+        "target": "adim-2",
+        "label": "Detayı inceleyin"
+      },
+      {
+        "target": "adim-3",
+        "label": "Koşullarınızı yazın"
+      },
+      {
+        "target": "adim-4",
+        "label": "Gönderin"
+      }
     ],
-    "result": { "target": "sonra", "label": "Alıcının yanıtını bekleyin" }
+    "result": {
+      "target": "sonra",
+      "label": "Alıcının yanıtını bekleyin"
+    }
   },
   "sections": [
     {
@@ -25,9 +52,18 @@
         {
           "type": "checklist",
           "items": [
-            { "title": "Karşılayabileceğiniz miktar.", "text": "Alıcının istediği adetle aynı olmak zorunda değil." },
-            { "title": "Birim fiyatınız.", "text": "Bir adet için Türk lirası cinsinden önereceğiniz fiyat." },
-            { "title": "Teslim süresi ve ödeme vadesi.", "text": "Notlar alanında alıcıya açıklayacaksınız." }
+            {
+              "title": "Karşılayabileceğiniz miktar.",
+              "text": "Alıcının istediği adetle aynı olmak zorunda değil."
+            },
+            {
+              "title": "Birim fiyatınız.",
+              "text": "Bir adet için Türk lirası cinsinden önereceğiniz fiyat."
+            },
+            {
+              "title": "Teslim süresi ve ödeme vadesi.",
+              "text": "Notlar alanında alıcıya açıklayacaksınız."
+            }
           ]
         }
       ]
@@ -37,10 +73,18 @@
       "step": 1,
       "title": "Gelen teklifi bulun",
       "blocks": [
-        { "type": "paragraph", "text": "Alıcıların ürünlerinize gönderdiği teklifler, panelinizde sol menüdeki [[Teklifler]] sayfasında toplanır. Her teklif ayrı bir kart olarak görünür." },
+        {
+          "type": "paragraph",
+          "text": "Alıcıların ürünlerinize gönderdiği teklifler, panelinizde sol menüdeki [[Teklifler]] sayfasında toplanır. Her teklif ayrı bir kart olarak görünür."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-1-kart.webp", "alt": "Teklifler sayfasında numaralı teklif kartı", "width": 1600, "height": 631 },
+          "image": {
+            "src": "adim-1-kart.webp",
+            "alt": "Teklifler sayfasında numaralı teklif kartı",
+            "width": 1600,
+            "height": 631
+          },
           "fields": [
             "**Ürün, not ve teslimat yeri** — Ürünün adı, alıcının notu ve teslimat yeri.",
             "**Miktar, Tarih, Son teklif** — İstenen adet, tarih ve son teklifi kimin verdiği.",
@@ -55,17 +99,29 @@
       "step": 2,
       "title": "Detayı inceleyin",
       "blocks": [
-        { "type": "paragraph", "text": "[[Detay]] düğmesi teklifin tamamını bir pencerede açar. Karar vermeden önce bilgileri gözden geçirin." },
+        {
+          "type": "paragraph",
+          "text": "[[Detay]] düğmesi teklifin tamamını bir pencerede açar. Karar vermeden önce bilgileri gözden geçirin."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-2-detay.webp", "alt": "Teklif Detayları penceresi, numaralı alanlarla", "width": 1400, "height": 1500 },
+          "image": {
+            "src": "adim-2-detay.webp",
+            "alt": "Teklif Detayları penceresi, numaralı alanlarla",
+            "width": 1400,
+            "height": 1500
+          },
           "fields": [
             "**Ürün Bilgileri** — Teklifin verildiği ürün.",
             "**Teklif Detayları** — Miktar, birim fiyat, toplam fiyat, son teklifi gönderen ve oluşturulma tarihi.",
             "**Teslimat yeri** — Alıcının belirttiği yer. Altında alıcının notlarını görürsünüz."
           ]
         },
-        { "type": "note", "tone": "info", "text": "Pencereyi [[Kapat]] ile kapatıp karta dönün. [[Mesajlar]] düğmesi, karşı teklif gönderildiğinde ya da teklif onaylandığında etkinleşir. Telefon ve e-posta bilgileri ise ancak iki taraf da teklifi kabul ettikten sonra paylaşılır." }
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Pencereyi [[Kapat]] ile kapatıp karta dönün. [[Mesajlar]] düğmesi, karşı teklif gönderildiğinde ya da teklif onaylandığında etkinleşir. Telefon ve e-posta bilgileri ise ancak iki taraf da teklifi kabul ettikten sonra paylaşılır."
+        }
       ]
     },
     {
@@ -73,19 +129,31 @@
       "step": 3,
       "title": "Karşı teklifinizi hazırlayın",
       "blocks": [
-        { "type": "paragraph", "text": "Alıcının fiyatı sizin için uygun değilse ya da farklı koşullar önermek istiyorsanız kartta [[Karşı Teklif]] düğmesine tıklayın." },
+        {
+          "type": "paragraph",
+          "text": "Alıcının fiyatı sizin için uygun değilse ya da farklı koşullar önermek istiyorsanız kartta [[Karşı Teklif]] düğmesine tıklayın."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-3-form.webp", "alt": "Karşı Teklif Gönder penceresi, numaralı alanlarla", "width": 1080, "height": 1480 },
+          "image": {
+            "src": "adim-3-form.webp",
+            "alt": "Karşı Teklif Gönder penceresi, numaralı alanlarla",
+            "width": 1080,
+            "height": 1480
+          },
           "fields": [
             "**Mevcut Teklif** — Alıcının teklifinin özeti. Kendi teklifinizi bununla karşılaştırabilirsiniz.",
             "**Miktar** — Alıcının istediği adetle dolu gelir. Karşılayabileceğiniz miktar farklıysa değiştirin.",
             "**Birim Fiyat** — Bir adet için önerdiğiniz fiyat. Altındaki **Toplam** tutar otomatik hesaplanır.",
             "**Notlar** — İsteğe bağlı. Teslim süresi ve ödeme vadesi gibi şartlarınızı yazın; alıcı teklifinizi bu notla görür.",
-            "[[Karşı Teklif Gönder]] düğmesine basın."
+            "[[Karşı Teklif Gönder]] düğmesine tıklayın."
           ]
         },
-        { "type": "note", "tone": "tip", "text": "**Fiyatınızı notla açıklayın.** Teslim süresi ve ödeme vadesini yazmak, alıcının teklifinizi değerlendirmesini kolaylaştırır." }
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Fiyatınızı notla açıklayın.** Teslim süresi ve ödeme vadesini yazmak, alıcının teklifinizi değerlendirmesini kolaylaştırır."
+        }
       ]
     },
     {
@@ -93,10 +161,18 @@
       "step": 4,
       "title": "Teklifiniz alıcıya iletildi",
       "blocks": [
-        { "type": "paragraph", "text": "Gönderdikten sonra teklif detayında yeni durumu görürsünüz." },
+        {
+          "type": "paragraph",
+          "text": "Gönderdikten sonra teklif detayında yeni durumu görürsünüz."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-4-iletildi.webp", "alt": "Karşı teklif sonrası Teklif Detayları penceresi", "width": 1400, "height": 1500 },
+          "image": {
+            "src": "adim-4-iletildi.webp",
+            "alt": "Karşı teklif sonrası Teklif Detayları penceresi",
+            "width": 1400,
+            "height": 1500
+          },
           "fields": [
             "**Karşı Teklif Yapıldı** rozeti, teklifinizin gönderildiğini gösterir.",
             "**Teklif Detayları** — Yeni birim fiyatınız ve toplam tutar. **Son Teklifi Gönderen** artık **Siz**'siniz."
@@ -109,20 +185,47 @@
       "done": true,
       "title": "Teklifiniz gönderildi. Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "Sıra alıcıda: teklifinizi onaylayabilir ya da yeni bir karşı teklifle yanıt verebilir. Yanıtı [[Teklifler]] sayfasından takip edin, [[Mesajlar]] düğmesiyle görüşmeye devam edin." }
+        {
+          "type": "paragraph",
+          "text": "Sıra alıcıda: teklifinizi onaylayabilir ya da yeni bir karşı teklifle yanıt verebilir. Yanıtı [[Teklifler]] sayfasından takip edin, [[Mesajlar]] düğmesiyle görüşmeye devam edin."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "teklif-yonetimi", "title": "Teklifleri yönetin", "text": "Gelen ve gönderilen tekliflerinizi takip edin." },
-    { "topic": "teklif-onaylama", "title": "Teklifi onaylayın", "text": "Koşullarda uzlaşınca anlaşmaya varın." },
-    { "topic": "teklif-alma", "title": "Teklif almayı öğrenin", "text": "Alıcı tarafında teklif talebinin nasıl oluştuğunu görün." }
+    {
+      "topic": "teklif-yonetimi",
+      "title": "Teklifleri yönetin",
+      "text": "Gelen ve gönderilen tekliflerinizi takip edin."
+    },
+    {
+      "topic": "teklif-onaylama",
+      "title": "Teklifi onaylayın",
+      "text": "Koşullarda uzlaşınca anlaşmaya varın."
+    },
+    {
+      "topic": "teklif-alma",
+      "title": "Teklif almayı öğrenin",
+      "text": "Alıcı tarafında teklif talebinin nasıl oluştuğunu görün."
+    }
   ],
   "faq": [
-    { "question": "Karşı teklifte hangi alanları değiştirebilirim?", "answer": "Miktarı, birim fiyatı ve notları belirlersiniz. Miktar alıcının istediği adetle dolu gelir." },
-    { "question": "Notlar alanı zorunlu mu?", "answer": "Hayır, isteğe bağlıdır. Ancak teslim süresi ve ödeme vadesi gibi şartlarınızı yazmanız önerilir." },
-    { "question": "Alıcıyla ne zaman yazışabilirim?", "answer": "Mesajlaşma, karşı teklif gönderildiğinde ya da teklif onaylandığında etkinleşir." },
-    { "question": "Telefon ve e-posta bilgileri ne zaman paylaşılır?", "answer": "İki taraf da teklifi kabul ettikten sonra paylaşılır." }
+    {
+      "question": "Karşı teklifte hangi alanları değiştirebilirim?",
+      "answer": "Miktarı, birim fiyatı ve notları belirlersiniz. Miktar alıcının istediği adetle dolu gelir."
+    },
+    {
+      "question": "Notlar alanı zorunlu mu?",
+      "answer": "Hayır, isteğe bağlıdır. Ancak teslim süresi ve ödeme vadesi gibi şartlarınızı yazmanız önerilir."
+    },
+    {
+      "question": "Alıcıyla ne zaman yazışabilirim?",
+      "answer": "Mesajlaşma, karşı teklif gönderildiğinde ya da teklif onaylandığında etkinleşir."
+    },
+    {
+      "question": "Telefon ve e-posta bilgileri ne zaman paylaşılır?",
+      "answer": "İki taraf da teklifi kabul ettikten sonra paylaşılır."
+    }
   ],
   "cta": {
     "title": "Gelen tekliflerinize yanıt verin",

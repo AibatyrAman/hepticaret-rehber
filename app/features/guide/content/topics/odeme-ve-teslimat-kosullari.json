@@ -3,20 +3,50 @@
   "summary": "Ödeme ve teslimat koşullarını ürün sayfasında görün, teklif notunuzda netleştirin ve onaydan sonra tedarikçiyle doğrudan ilerleyin.",
   "lead": "Ödeme ve teslimat koşulları teklifle birlikte netleşir. Ürün sayfasında tedarikçinin sunduğu koşulları görür, teklif notunuzda beklentinizi yazar, onaydan sonra firmalar arasında doğrudan ilerlersiniz.",
   "facts": [
-    { "icon": "file", "label": "Koşullar", "value": "Teklif notunda yazılır" },
-    { "icon": "handshake", "label": "Onaydan sonra", "value": "Firma bilgileri açılır" },
-    { "icon": "package", "label": "Kayıt", "value": "Siparişler sayfasında" }
+    {
+      "icon": "file",
+      "label": "Nerede",
+      "value": "Ürün sayfası ve teklif notu"
+    },
+    {
+      "icon": "shield",
+      "label": "Gizlilik",
+      "value": "İletişim bilgileri onaydan sonra açılır"
+    },
+    {
+      "icon": "package",
+      "label": "Sonuç",
+      "value": "Onaylı teklif Siparişler sayfasında"
+    }
   ],
   "flow": {
     "title": "Koşullar 5 adımda netleşir",
     "steps": [
-      { "target": "adim-1", "label": "Ürün koşullarını görün" },
-      { "target": "adim-2", "label": "Teklif notunu yazın" },
-      { "target": "adim-3", "label": "Şartlarınızı kontrol edin" },
-      { "target": "adim-4", "label": "Firma bilgilerini görün" },
-      { "target": "adim-5", "label": "Siparişleri bulun" }
+      {
+        "target": "adim-1",
+        "label": "Ürün koşullarını görün"
+      },
+      {
+        "target": "adim-2",
+        "label": "Teklif notunu yazın"
+      },
+      {
+        "target": "adim-3",
+        "label": "Şartlarınızı kontrol edin"
+      },
+      {
+        "target": "adim-4",
+        "label": "Firma bilgilerini görün"
+      },
+      {
+        "target": "adim-5",
+        "label": "Siparişleri bulun"
+      }
     ],
-    "result": { "target": "sonra", "label": "Tedarikçiyle ilerleyin" }
+    "result": {
+      "target": "sonra",
+      "label": "Tedarikçiyle ilerleyin"
+    }
   },
   "sections": [
     {
@@ -24,8 +54,19 @@
       "step": 1,
       "title": "Ürün sayfasında koşulları görün",
       "blocks": [
-        { "type": "paragraph", "text": "Ürün sayfasında **Ödeme ve teslimat** sekmesini açın. Tedarikçinin sunduğu teslimat yöntemlerini ve kabul ettiği ödeme koşullarını burada görürsünüz." },
-        { "type": "image", "image": { "src": "adim-1-urun.webp", "alt": "Ürün sayfasında Ödeme ve teslimat sekmesi", "width": 1600, "height": 402 } },
+        {
+          "type": "paragraph",
+          "text": "Ürün sayfasında **Ödeme ve teslimat** sekmesini açın. Tedarikçinin sunduğu teslimat yöntemlerini ve kabul ettiği ödeme koşullarını burada görürsünüz."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-1-urun.webp",
+            "alt": "Ürün sayfasında Ödeme ve teslimat sekmesi",
+            "width": 1600,
+            "height": 402
+          }
+        },
         {
           "type": "fields",
           "items": [
@@ -34,7 +75,16 @@
             "**Ödeme Koşulları** — Bu üründe Havale/EFT ve Kredi kartı tanımlı."
           ]
         },
-        { "type": "note", "tone": "tip", "text": "Ürün bilgilerinde **Üretim süresi** de yer alır. Teslim tarihini planlarken bu süreyi de hesaba katın." }
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "Ürün bilgilerinde **Üretim süresi** de yer alır. Teslim tarihini planlarken bu süreyi de hesaba katın."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "**Tedarikçiyseniz** bu sekmedeki ödeme ve teslimat bilgilerini ürünü eklerken **Fiyat ve tedarik** sekmesinde girersiniz. Ayrıntılar [ürün yükleme rehberinde](topic:urun-yukleme)."
+        }
       ]
     },
     {
@@ -44,14 +94,26 @@
       "blocks": [
         {
           "type": "figure",
-          "image": { "src": "adim-2-teklif.webp", "alt": "Teklif formunda teslimat yeri ve teklif notu alanları", "width": 700, "height": 1040 },
+          "image": {
+            "src": "adim-2-teklif.webp",
+            "alt": "Teklif formunda teslimat yeri ve teklif notu alanları",
+            "width": 700,
+            "height": 1040
+          },
           "fields": [
             "**Teslimat ili / ülkesi** — Zorunlu alandır. Malın nereye gideceğini yazın; tedarikçi teklifinizi bu teslimat yerine göre değerlendirir.",
             "**Teklif notu ve şartlarınız** — Beklediğiniz teslim süresini ve ödeme vadesini yazın. Örneğin: \"Teslimat 10 iş günü içinde kargo ile olsun. Ödeme havale/EFT ile 30 gün vadeli tercih ederiz.\""
           ]
         },
-        { "type": "note", "tone": "info", "text": "Notunuza telefon ya da e-posta eklemeyin. Bu bilgiler iki taraf da teklifi kabul ettikten sonra paylaşılır." },
-        { "type": "paragraph", "text": "Teklifin tamamını nasıl hazırlayacağınızı [teklif alma rehberinde](topic:teklif-alma) anlatıyoruz." }
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Notunuza telefon ya da e-posta eklemeyin. Bu bilgiler iki taraf da teklifi kabul ettikten sonra paylaşılır."
+        },
+        {
+          "type": "paragraph",
+          "text": "Teklifin tamamını nasıl hazırlayacağınızı [teklif alma rehberinde](topic:teklif-alma) anlatıyoruz."
+        }
       ]
     },
     {
@@ -59,8 +121,19 @@
       "step": 3,
       "title": "Şartlarınızı Teklifler sayfasında kontrol edin",
       "blocks": [
-        { "type": "paragraph", "text": "Gönderdiğiniz teklif panelinizdeki **Teklifler** sayfasında notunuz, teslimat yeri, miktar ve toplam tutarla birlikte durur." },
-        { "type": "image", "image": { "src": "adim-3-teklifler.webp", "alt": "Teklifler sayfasında şartları kayıtlı teklif kartı", "width": 1600, "height": 715 } },
+        {
+          "type": "paragraph",
+          "text": "Gönderdiğiniz teklif panelinizdeki **Teklifler** sayfasında notunuz, teslimat yeri, miktar ve toplam tutarla birlikte durur."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-3-teklifler.webp",
+            "alt": "Teklifler sayfasında şartları kayıtlı teklif kartı",
+            "width": 1600,
+            "height": 715
+          }
+        },
         {
           "type": "fields",
           "items": [
@@ -71,7 +144,10 @@
             "[[Detay]] — Teklif geçmişini açar."
           ]
         },
-        { "type": "paragraph", "text": "**Detay** penceresindeki teklif geçmişinde miktar, birim fiyat, toplam ve yazdığınız şartlar kayıtlıdır. Hangi koşullarda anlaştığınız her zaman elinizin altındadır." }
+        {
+          "type": "paragraph",
+          "text": "**Detay** penceresindeki teklif geçmişinde miktar, birim fiyat, toplam ve yazdığınız şartlar kayıtlıdır. Hangi koşullarda anlaştığınız her zaman elinizin altındadır."
+        }
       ]
     },
     {
@@ -79,15 +155,27 @@
       "step": 4,
       "title": "Onaydan sonra firma bilgilerini görün",
       "blocks": [
-        { "type": "paragraph", "text": "Teklif onaylanınca **Firma Bilgileri** alanında iki tarafın firma adı, e-postası ve telefonu açılır." },
+        {
+          "type": "paragraph",
+          "text": "Teklif onaylanınca **Firma Bilgileri** alanında iki tarafın firma adı, e-postası ve telefonu açılır."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-4-firma.webp", "alt": "Teklif Detayları penceresinde Firma Bilgileri alanı", "width": 1344, "height": 958 },
+          "image": {
+            "src": "adim-4-firma.webp",
+            "alt": "Teklif Detayları penceresinde Firma Bilgileri alanı",
+            "width": 1344,
+            "height": 958
+          },
           "fields": [
             "**Firma Bilgileri** — Teklif veren ve ürün sahibi firmanın adı ile iletişim bilgileri."
           ]
         },
-        { "type": "note", "tone": "info", "text": "Ödeme, vade ve sevkiyatın ayrıntılarını bundan sonra tedarikçiyle **doğrudan** kararlaştırırsınız. Platform ödeme almaz, kargoyu takip etmez; koşullar teklifte ve firmalar arası görüşmede netleşir." }
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Ödeme, vade ve sevkiyatın ayrıntılarını bundan sonra tedarikçiyle **doğrudan** kararlaştırırsınız. Platform ödeme almaz, kargoyu takip etmez; koşullar teklifte ve firmalar arası görüşmede netleşir."
+        }
       ]
     },
     {
@@ -95,8 +183,19 @@
       "step": 5,
       "title": "Onaylanan teklifleri Siparişler sayfasında bulun",
       "blocks": [
-        { "type": "paragraph", "text": "Onaylanan teklifleriniz panelinizdeki **Siparişler** sayfasında listelenir." },
-        { "type": "image", "image": { "src": "adim-5-siparisler.webp", "alt": "Siparişler sayfasında onaylanan teklif satırı", "width": 1600, "height": 399 } },
+        {
+          "type": "paragraph",
+          "text": "Onaylanan teklifleriniz panelinizdeki **Siparişler** sayfasında listelenir."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-5-siparisler.webp",
+            "alt": "Siparişler sayfasında onaylanan teklif satırı",
+            "width": 1600,
+            "height": 399
+          }
+        },
         {
           "type": "fields",
           "items": [
@@ -111,21 +210,51 @@
       "done": true,
       "title": "Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "Koşulları ürün sayfasında gördünüz, teklifinizde netleştirdiniz. Şimdi onaylanan tekliften sonra [mesajlaşma](topic:mesajlasma) ile tedarikçiyle ayrıntıları konuşabilirsiniz." }
+        {
+          "type": "paragraph",
+          "text": "Koşulları ürün sayfasında gördünüz, teklifinizde netleştirdiniz. Şimdi onaylanan tekliften sonra [mesajlaşma](topic:mesajlasma) ile tedarikçiyle ayrıntıları konuşabilirsiniz."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "teklif-onaylama", "title": "Teklifi onaylama", "text": "Teklifin nasıl onaylanıp anlaşmaya dönüştüğünü görün." },
-    { "topic": "mesajlasma", "title": "Mesajlaşma", "text": "Anlaşmadan sonra tedarikçiyle nasıl iletişim kuracağınızı öğrenin." },
-    { "topic": "teklif-alma", "title": "Teklif alma", "text": "Ürün sayfasından teklif formunu doldurmayı öğrenin." }
+    {
+      "topic": "teklif-onaylama",
+      "title": "Teklifi onaylama",
+      "text": "Teklifin nasıl onaylanıp anlaşmaya dönüştüğünü görün."
+    },
+    {
+      "topic": "mesajlasma",
+      "title": "Mesajlaşma",
+      "text": "Anlaşmadan sonra tedarikçiyle nasıl iletişim kuracağınızı öğrenin."
+    },
+    {
+      "topic": "teklif-alma",
+      "title": "Teklif alma",
+      "text": "Ürün sayfasından teklif formunu doldurmayı öğrenin."
+    }
   ],
   "faq": [
-    { "question": "Ödeme platform üzerinden mi yapılır?", "answer": "Hayır. Platform ödeme almaz. Ödeme koşullarını teklif notunuzda yazar, ayrıntıları onaydan sonra tedarikçiyle doğrudan kararlaştırırsınız." },
-    { "question": "Kargo platformda takip edilir mi?", "answer": "Hayır. Teslimat yeri ve beklediğiniz teslim süresi teklifte yer alır; sevkiyatın ayrıntılarını tedarikçiyle doğrudan netleştirirsiniz." },
-    { "question": "Tedarikçinin firma bilgilerini ne zaman görürüm?", "answer": "Teklif onaylandıktan sonra. Teklif Detayları penceresindeki **Firma Bilgileri** alanında firma adı, e-posta ve telefon açılır." },
-    { "question": "Teklif notuna telefon veya e-posta yazabilir miyim?", "answer": "Yazmayın. Bu bilgiler iki taraf da teklifi kabul ettikten sonra paylaşılır." },
-    { "question": "Onaylanan teklifimi nerede bulurum?", "answer": "Panelinizdeki **Siparişler** sayfasında. **Teklifleri gör** düğmesi sizi ilgili teklife götürür." }
+    {
+      "question": "Ödeme platform üzerinden mi yapılır?",
+      "answer": "Hayır. Platform ödeme almaz. Ödeme koşullarını teklif notunuzda yazar, ayrıntıları onaydan sonra tedarikçiyle doğrudan kararlaştırırsınız."
+    },
+    {
+      "question": "Kargo platformda takip edilir mi?",
+      "answer": "Hayır. Teslimat yeri ve beklediğiniz teslim süresi teklifte yer alır; sevkiyatın ayrıntılarını tedarikçiyle doğrudan netleştirirsiniz."
+    },
+    {
+      "question": "Tedarikçinin firma bilgilerini ne zaman görürüm?",
+      "answer": "Teklif onaylandıktan sonra. Teklif Detayları penceresindeki **Firma Bilgileri** alanında firma adı, e-posta ve telefon açılır."
+    },
+    {
+      "question": "Teklif notuna telefon veya e-posta yazabilir miyim?",
+      "answer": "Yazmayın. Bu bilgiler iki taraf da teklifi kabul ettikten sonra paylaşılır."
+    },
+    {
+      "question": "Onaylanan teklifimi nerede bulurum?",
+      "answer": "Panelinizdeki **Siparişler** sayfasında. **Teklifleri gör** düğmesi sizi ilgili teklife götürür."
+    }
   ],
   "cta": {
     "title": "Koşulları teklifle netleştirin",

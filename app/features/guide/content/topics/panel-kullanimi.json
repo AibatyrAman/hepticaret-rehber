@@ -3,19 +3,46 @@
   "summary": "Satıcı panelinizin genel bakış sayfasını, sol menüsünü, profil seçimini ve bildirimlerini kısa bir turla tanıyın.",
   "lead": "Paneliniz işletmenizin ana ekranıdır. Bu rehberde genel bakış sayfasını, sol menüyü, aktif profil seçimini ve bildirimleri birlikte geziyoruz.",
   "facts": [
-    { "icon": "clock", "label": "Süre", "value": "Kısa bir tur" },
-    { "icon": "wallet", "label": "Ücret", "value": "Ek ücret yok" },
-    { "icon": "building", "label": "Sonuç", "value": "Her aracın yerini bilirsiniz" }
+    {
+      "icon": "clock",
+      "label": "Süre",
+      "value": "Kısa bir tur"
+    },
+    {
+      "icon": "building",
+      "label": "Nerede",
+      "value": "Panelime Git düğmesi"
+    },
+    {
+      "icon": "check",
+      "label": "Sonuç",
+      "value": "Her aracın yerini bilirsiniz"
+    }
   ],
   "flow": {
     "title": "Panel turu 4 adımda",
     "steps": [
-      { "target": "adim-1", "label": "Genel bakış" },
-      { "target": "adim-2", "label": "Sol menü" },
-      { "target": "adim-3", "label": "Aktif profil" },
-      { "target": "adim-4", "label": "Bildirimler" }
+      {
+        "target": "adim-1",
+        "label": "Genel bakış"
+      },
+      {
+        "target": "adim-2",
+        "label": "Sol menü"
+      },
+      {
+        "target": "adim-3",
+        "label": "Aktif profil"
+      },
+      {
+        "target": "adim-4",
+        "label": "Bildirimler"
+      }
     ],
-    "result": { "target": "sonra", "label": "Panelinize hâkim olun" }
+    "result": {
+      "target": "sonra",
+      "label": "Panelinize hâkim olun"
+    }
   },
   "sections": [
     {
@@ -23,10 +50,18 @@
       "step": 1,
       "title": "Genel bakış ile başlayın",
       "blocks": [
-        { "type": "paragraph", "text": "Panelinizi açtığınızda **Genel bakış** sayfası karşınıza çıkar. Burası ana ekranınızdır. Sayfanın üstündeki [[Panelime Git]] düğmesi sizi her zaman buraya getirir." },
+        {
+          "type": "paragraph",
+          "text": "Panelinizi açtığınızda **Genel bakış** sayfası karşınıza çıkar. Burası ana ekranınızdır. Sayfanın üstündeki [[Panelime Git]] düğmesi sizi her zaman buraya getirir."
+        },
         {
           "type": "figure",
-          "image": { "src": "genel-bakis.webp", "alt": "Satıcı paneli genel bakış sayfası, numaralı alanlarla", "width": 1600, "height": 642 },
+          "image": {
+            "src": "genel-bakis.webp",
+            "alt": "Satıcı paneli genel bakış sayfası, numaralı alanlarla",
+            "width": 1600,
+            "height": 642
+          },
           "fields": [
             "[[Ürün ekle]] tek bir ürün oluşturur. Çok sayıda ürününüz varsa [[Toplu içe aktarım]] ile hepsini bir tablodan tek seferde yüklersiniz.",
             "**Sonraki adımlarınız** — Yayına hazır olmak için yapmanız gerekenleri sıralar. Tamamlanan adımların yanında yeşil bir onay işareti görünür.",
@@ -40,17 +75,30 @@
       "step": 2,
       "title": "Sol menüyü tanıyın",
       "blocks": [
-        { "type": "paragraph", "text": "Sol menü gruplara ayrılır. Önce günlük işlerinizi toplayan **İşletme** grubuna bakalım." },
+        {
+          "type": "paragraph",
+          "text": "Sol menü gruplara ayrılır. Önce günlük işlerinizi toplayan **İşletme** grubuna bakalım."
+        },
         {
           "type": "figure",
-          "image": { "src": "menu-isletme.webp", "alt": "Sol menüde İşletme grubu işaretli", "width": 500, "height": 1020 },
+          "image": {
+            "src": "menu-isletme.webp",
+            "alt": "Sol menüde İşletme grubu işaretli",
+            "width": 500,
+            "height": 1020
+          },
           "fields": [
             "**İşletme** — **Ürünler**'de ürünlerinizi oluşturup düzenlersiniz. **Pazar ilanları**'nda her ürünü, satış yapacağınız pazara göre fiyat, teslimat ve dil açısından uyarlarsınız. **İçe aktarım geçmişi**, tabloyla yaptığınız yüklemelerin sonuçlarını gösterir. **Konumlar ve stok**'ta depolarınızı ve stok miktarlarınızı yönetirsiniz. **Teklifler**'de teklif görüşmelerinizi, **Siparişler**'de kabul edilen teklifleri takip edersiniz. **Favoriler**'de beğendiğiniz ürünleri ve firmaları saklarsınız. **Raporlar** ürünlerinize ait güncel sayıları gösterir."
           ]
         },
         {
           "type": "figure",
-          "image": { "src": "menu-yapilandirma.webp", "alt": "Sol menüde Yapılandırma ve Hesap grupları işaretli", "width": 500, "height": 1476 },
+          "image": {
+            "src": "menu-yapilandirma.webp",
+            "alt": "Sol menüde Yapılandırma ve Hesap grupları işaretli",
+            "width": 500,
+            "height": 1476
+          },
           "fields": [
             "**Yapılandırma** — **Tedarikçi yapılandırması** ile işletme türlerinizi, sertifikalarınızı, sektörlerinizi ve ticaret yaptığınız ülkeleri belirlersiniz. Aboneliğinizi, işletme profilinizi, belgelerinizi ve sözleşmelerinizi de buradan yönetirsiniz.",
             "**Hesap** — Profillerinizi, giriş bilgilerinizi ve şifrenizi yönetirsiniz. **Destek**'te talep oluşturup görüşmenizi takip edersiniz."
@@ -65,7 +113,12 @@
       "blocks": [
         {
           "type": "figure",
-          "image": { "src": "aktif-profil.webp", "alt": "Menünün üstünde Aktif profil alanı ve Profil yönet veya ekle bağlantısı", "width": 500, "height": 436 },
+          "image": {
+            "src": "aktif-profil.webp",
+            "alt": "Menünün üstünde Aktif profil alanı ve Profil yönet veya ekle bağlantısı",
+            "width": 500,
+            "height": 436
+          },
           "fields": [
             "**Aktif profil** — Hangi profille çalıştığınızı gösterir. Hem alıcı hem satıcı profiliniz varsa buradan geçiş yaparsınız; menü de seçiminize göre değişir.",
             "[[Profil yönet veya ekle]] bağlantısıyla yeni bir profil ekler ya da mevcut profillerinizi yönetirsiniz."
@@ -78,10 +131,18 @@
       "step": 4,
       "title": "Bildirimlerinizi izleyin",
       "blocks": [
-        { "type": "paragraph", "text": "Soldaki **Hesap** grubundan **Bildirimler**'i açın. Belge onayı gibi hesabınızla ilgili gelişmeler burada listelenir." },
+        {
+          "type": "paragraph",
+          "text": "Soldaki **Hesap** grubundan **Bildirimler**'i açın. Belge onayı gibi hesabınızla ilgili gelişmeler burada listelenir."
+        },
         {
           "type": "figure",
-          "image": { "src": "bildirimler.webp", "alt": "Bildirimler sayfası, numaralı alanlarla", "width": 1600, "height": 710 },
+          "image": {
+            "src": "bildirimler.webp",
+            "alt": "Bildirimler sayfası, numaralı alanlarla",
+            "width": 1600,
+            "height": 710
+          },
           "fields": [
             "**Sekmeler** — [[Tümü]], [[Okunmamış]] ve [[Okunmuş]] arasında geçiş yaparsınız.",
             "**Arama ve tür filtresi** — [[Bildirim ara...]] kutusu ve **Tüm Türler** listesiyle aradığınızı hızla bulursunuz.",
@@ -95,20 +156,47 @@
       "done": true,
       "title": "Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "Artık panelinizde her aracın yerini biliyorsunuz. Takıldığınız bir konuda soldaki **Destek** menüsünden bize yazabilirsiniz." }
+        {
+          "type": "paragraph",
+          "text": "Artık panelinizde her aracın yerini biliyorsunuz. Takıldığınız bir konuda soldaki **Destek** menüsünden bize yazabilirsiniz."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "firma-bilgileri-ve-dogrulama", "title": "Firma bilgilerinizi doğrulayın", "text": "Şirket profilini ve belgelerinizi inceleme için hazırlayın." },
-    { "topic": "firma-profili", "title": "Firma profilinizi düzenleyin", "text": "Alıcıların göreceği profilinizi oluşturun." },
-    { "topic": "urun-yukleme", "title": "İlk ürününüzü yükleyin", "text": "Ürün ekle ile taslağınızı oluşturun." }
+    {
+      "topic": "firma-bilgileri-ve-dogrulama",
+      "title": "Firma bilgilerinizi doğrulayın",
+      "text": "Şirket profilini ve belgelerinizi inceleme için hazırlayın."
+    },
+    {
+      "topic": "firma-profili",
+      "title": "Firma profilinizi düzenleyin",
+      "text": "Alıcıların göreceği profilinizi oluşturun."
+    },
+    {
+      "topic": "urun-yukleme",
+      "title": "İlk ürününüzü yükleyin",
+      "text": "Ürün ekle ile taslağınızı oluşturun."
+    }
   ],
   "faq": [
-    { "question": "Panelime nereden ulaşırım?", "answer": "Sayfanın üstündeki **Panelime Git** düğmesi sizi her zaman Genel bakış sayfasına getirir." },
-    { "question": "Birden fazla ürünü nasıl yüklerim?", "answer": "**Toplu içe aktarım** ile ürünlerinizi bir tablodan tek seferde yüklersiniz. Sonuçları **İçe aktarım geçmişi**'nde görürsünüz." },
-    { "question": "Hem alıcı hem satıcı olarak çalışabilir miyim?", "answer": "Evet. Hem alıcı hem satıcı profiliniz varsa menünün üstündeki **Aktif profil** alanından geçiş yaparsınız." },
-    { "question": "Bildirimlerde bir şey ararken nasıl hızlanırım?", "answer": "Sekmeleri, arama kutusunu ve tür filtresini kullanabilirsiniz." }
+    {
+      "question": "Panelime nereden ulaşırım?",
+      "answer": "Sayfanın üstündeki **Panelime Git** düğmesi sizi her zaman Genel bakış sayfasına getirir."
+    },
+    {
+      "question": "Birden fazla ürünü nasıl yüklerim?",
+      "answer": "**Toplu içe aktarım** ile ürünlerinizi bir tablodan tek seferde yüklersiniz. Sonuçları **İçe aktarım geçmişi**'nde görürsünüz."
+    },
+    {
+      "question": "Hem alıcı hem satıcı olarak çalışabilir miyim?",
+      "answer": "Evet. Hem alıcı hem satıcı profiliniz varsa menünün üstündeki **Aktif profil** alanından geçiş yaparsınız."
+    },
+    {
+      "question": "Bildirimlerde bir şey ararken nasıl hızlanırım?",
+      "answer": "Sekmeleri, arama kutusunu ve tür filtresini kullanabilirsiniz."
+    }
   ],
   "cta": {
     "title": "Panelinize göz atın",

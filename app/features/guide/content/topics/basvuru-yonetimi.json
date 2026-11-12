@@ -3,18 +3,42 @@
   "summary": "Bayilik ve franchise ilanınıza gelen başvuruları inceleyin, uygun adayı onaylayın ve adayın iletişim bilgilerine ulaşın.",
   "lead": "İlanınıza gelen başvurular tek sayfada listelenir. Adayı inceleyin, uygun bulduğunuzu onaylayın ve açılan iletişim bilgileriyle görüşmeyi başlatın.",
   "facts": [
-    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
-    { "icon": "building", "label": "Profil", "value": "Bayilik veren" },
-    { "icon": "check", "label": "Sonuç", "value": "Aday onaylanır, iletişim açılır" }
+    {
+      "icon": "building",
+      "label": "Nerede",
+      "value": "Bayilik işlemleri › Başvurular"
+    },
+    {
+      "icon": "file",
+      "label": "Gerekenler",
+      "value": "Yayında bir ilan"
+    },
+    {
+      "icon": "check",
+      "label": "Sonuç",
+      "value": "Aday onaylanır, iletişim açılır"
+    }
   ],
   "flow": {
     "title": "Başvuru yönetimi 3 adımda tamamlanır",
     "steps": [
-      { "target": "adim-1", "label": "Başvurular sekmesini açın" },
-      { "target": "adim-2", "label": "Başvuruyu inceleyin" },
-      { "target": "adim-3", "label": "Onaylayın" }
+      {
+        "target": "adim-1",
+        "label": "Başvurular sekmesini açın"
+      },
+      {
+        "target": "adim-2",
+        "label": "Başvuruyu inceleyin"
+      },
+      {
+        "target": "adim-3",
+        "label": "Onaylayın"
+      }
     ],
-    "result": { "target": "sonra", "label": "Adayla iletişime geçin" }
+    "result": {
+      "target": "sonra",
+      "label": "Adayla iletişime geçin"
+    }
   },
   "sections": [
     {
@@ -24,8 +48,14 @@
         {
           "type": "checklist",
           "items": [
-            { "title": "Yayındaki bir ilan.", "text": "Adaylar başvuruyu ilan sayfasından gönderir. İlan oluşturmayı [franchise ilanı rehberinde](topic:franchise-ilani) anlatıyoruz." },
-            { "title": "Bayilik veren profili.", "text": "Başvurular bu profilin panelinde görünür." }
+            {
+              "title": "Yayındaki bir ilan.",
+              "text": "Adaylar başvuruyu ilan sayfasından gönderir. İlan oluşturmayı [bayilik ilanı](topic:bayilik-ilani) ve [franchise ilanı](topic:franchise-ilani) rehberlerinde anlatıyoruz."
+            },
+            {
+              "title": "Bayilik veren profili.",
+              "text": "Başvurular bu profilin panelinde görünür."
+            }
           ]
         }
       ]
@@ -35,8 +65,19 @@
       "step": 1,
       "title": "Başvurular sekmesini açın",
       "blocks": [
-        { "type": "paragraph", "text": "Bayilik veren profilinizle panelde soldaki menüden **Başvurular**'a tıklayın. **Bayilik işlemleri** sayfası açılır." },
-        { "type": "image", "image": { "src": "adim-1-sekme.webp", "alt": "Bayilik işlemleri sayfası, Başvurular menü bağlantısı ve sekmesi işaretli", "width": 1600, "height": 450 } },
+        {
+          "type": "paragraph",
+          "text": "Bayilik veren profilinizle panelde soldaki menüden **Başvurular**'a tıklayın. **Bayilik işlemleri** sayfası açılır."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-1-sekme.webp",
+            "alt": "Bayilik işlemleri sayfası, Başvurular menü bağlantısı ve sekmesi işaretli",
+            "width": 1600,
+            "height": 450
+          }
+        },
         {
           "type": "fields",
           "items": [
@@ -53,7 +94,12 @@
       "blocks": [
         {
           "type": "figure",
-          "image": { "src": "adim-2-kart.webp", "alt": "Başvuru kartı, numaralı alanlarla", "width": 1600, "height": 481 },
+          "image": {
+            "src": "adim-2-kart.webp",
+            "alt": "Başvuru kartı, numaralı alanlarla",
+            "width": 1600,
+            "height": 481
+          },
           "fields": [
             "**Aday ve tarih** — Kartın üstünde adayın adı soyadı, altında başvuru tarihi yer alır.",
             "**Hedef bölge** — Adayın bayiliği nerede açmak istediğini gösterir. Bölgenin size uygun olup olmadığını ilk bakışta değerlendirebilirsiniz.",
@@ -61,7 +107,11 @@
             "**Bekliyor** — Başvurunun henüz kararınızı beklediğini gösterir."
           ]
         },
-        { "type": "note", "tone": "tip", "text": "**Notu dikkatle okuyun.** Adayın deneyimi ve planı markanıza uygunsa onaya geçin." }
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Notu dikkatle okuyun.** Adayın deneyimi ve planı markanıza uygunsa onaya geçin."
+        }
       ]
     },
     {
@@ -69,12 +119,31 @@
       "step": 3,
       "title": "Uygun adayı onaylayın",
       "blocks": [
-        { "type": "paragraph", "text": "Adayı uygun bulduysanız kartın altındaki [[Onayla]] düğmesine tıklayın." },
-        { "type": "image", "image": { "src": "adim-3-onay.webp", "alt": "Başvuru kartında Onayla düğmesi işaretli", "width": 1600, "height": 353 } },
-        { "type": "paragraph", "text": "İşlem birkaç saniye içinde tamamlanır ve sayfanın üstünde **Başvuru onaylandı.** mesajı görünür." },
+        {
+          "type": "paragraph",
+          "text": "Adayı uygun bulduysanız kartın altındaki [[Onayla]] düğmesine tıklayın."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-3-onay.webp",
+            "alt": "Başvuru kartında Onayla düğmesi işaretli",
+            "width": 1600,
+            "height": 353
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "İşlem birkaç saniye içinde tamamlanır ve sayfanın üstünde **Başvuru onaylandı.** mesajı görünür."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-4-sonuc.webp", "alt": "Onay mesajı, Onaylandı durumu ve açılan iletişim bilgileri", "width": 1600, "height": 542 },
+          "image": {
+            "src": "adim-4-sonuc.webp",
+            "alt": "Onay mesajı, Onaylandı durumu ve açılan iletişim bilgileri",
+            "width": 1600,
+            "height": 542
+          },
           "fields": [
             "**Başvuru onaylandı.** — Onayın tamamlandığını gösteren mesaj.",
             "**Onaylandı** — Durum etiketi Bekliyor yerine Onaylandı olur ve [[Onayla]] düğmesi karttan kalkar. Aday da hesabında başvurusunun onaylandığına dair bir bildirim alır.",
@@ -88,20 +157,47 @@
       "done": true,
       "title": "Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "Adayın e-posta adresi ve telefon numarası **yalnızca onayladığınız başvurularda** açılır. E-posta adresine tıklayarak e-posta programınızdan yazabilir, telefon numarasına dokunarak destekleyen cihazlarda doğrudan arama başlatabilirsiniz." },
-        { "type": "note", "tone": "tip", "text": "**Başvuruları düzenli kontrol edin.** Uygun adayları onaylayıp açılan bilgilerle görüşmeleri başlatın." }
+        {
+          "type": "paragraph",
+          "text": "Adayın e-posta adresi ve telefon numarası **yalnızca onayladığınız başvurularda** açılır. E-posta adresine tıklayarak e-posta programınızdan yazabilir, telefon numarasına dokunarak destekleyen cihazlarda doğrudan arama başlatabilirsiniz."
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Başvuruları düzenli kontrol edin.** Uygun adayları onaylayıp açılan bilgilerle görüşmeleri başlatın."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "franchise-ilani", "title": "Franchise ilanınızı yönetin", "text": "İlanınızı oluşturun ve yayın durumunu takip edin." },
-    { "topic": "bayilik-ve-franchise-basvurusu", "title": "Adayın bakış açısı", "text": "Adayların fırsatları nasıl bulup başvuru yaptığını görün." }
+    {
+      "topic": "franchise-ilani",
+      "title": "Franchise ilanınızı yönetin",
+      "text": "İlanınızı oluşturun ve yayın durumunu takip edin."
+    },
+    {
+      "topic": "bayilik-ve-franchise-basvurusu",
+      "title": "Adayın bakış açısı",
+      "text": "Adayların fırsatları nasıl bulup başvuru yaptığını görün."
+    }
   ],
   "faq": [
-    { "question": "Başvurular nerede görünür?", "answer": "Bayilik veren profilinizle panelde **Başvurular** bağlantısına tıklayın. **Bayilik işlemleri** sayfasındaki **Başvurular** sekmesinde bütün başvurular alt alta listelenir." },
-    { "question": "Başvuru kartında hangi bilgiler yer alır?", "answer": "Adayın adı soyadı, başvuru tarihi, hedef bölge, adayın notu ve başvurunun durumu." },
-    { "question": "Adayın e-posta ve telefonunu ne zaman görürüm?", "answer": "Başvuruyu onayladığınızda. Bu bilgiler yalnızca onayladığınız başvurularda açılır." },
-    { "question": "Onayladığımda aday haberdar olur mu?", "answer": "Evet. Aday hesabında başvurusunun onaylandığına dair bir bildirim alır." }
+    {
+      "question": "Başvurular nerede görünür?",
+      "answer": "Bayilik veren profilinizle panelde **Başvurular** bağlantısına tıklayın. **Bayilik işlemleri** sayfasındaki **Başvurular** sekmesinde bütün başvurular alt alta listelenir."
+    },
+    {
+      "question": "Başvuru kartında hangi bilgiler yer alır?",
+      "answer": "Adayın adı soyadı, başvuru tarihi, hedef bölge, adayın notu ve başvurunun durumu."
+    },
+    {
+      "question": "Adayın e-posta ve telefonunu ne zaman görürüm?",
+      "answer": "Başvuruyu onayladığınızda. Bu bilgiler yalnızca onayladığınız başvurularda açılır."
+    },
+    {
+      "question": "Onayladığımda aday haberdar olur mu?",
+      "answer": "Evet. Aday hesabında başvurusunun onaylandığına dair bir bildirim alır."
+    }
   ],
   "cta": {
     "title": "Başvurularınızı inceleyin",

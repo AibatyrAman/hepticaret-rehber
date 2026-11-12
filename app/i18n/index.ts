@@ -15,6 +15,10 @@ if (!i18n.isInitialized) {
     interpolation: { escapeValue: false },
     initAsync: false,
   });
+} else {
+  // The dev server keeps the i18next singleton across edits; reload the strings so the server
+  // does not render stale text that the browser then replaces (a visible flicker on reload).
+  i18n.addResourceBundle(LOCALE, "common", common, true, true);
 }
 
 export default i18n;

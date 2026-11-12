@@ -1,5 +1,5 @@
-import { findGuideTopic, guideNavigation, guideRegistry } from "./guide-registry";
-import type { GuideBlock, GuideTopicContent, GuideTopicLoaderData } from "./guide.types";
+import { findGuideTopic, guideAudience, guideNavigation, guideRegistry } from "./guide-registry";
+import type { GuideBlock, GuideTopic, GuideTopicContent, GuideTopicLoaderData } from "./guide.types";
 
 // Server-only: topic bodies stay out of the client bundle and arrive as loader data.
 const files = import.meta.glob<GuideTopicContent>("../content/topics/*.json", { eager: true, import: "default" });
@@ -39,15 +39,18 @@ export function getGuideTopicData(slug: string): GuideTopicLoaderData | null {
   if (!topic || !content || !group) return null;
   const published = publishedGuideTopics();
   const index = published.findIndex((item) => item.slug === slug);
-  const pick = (item: (typeof published)[number] | undefined) => (item ? { slug: item.slug, title: item.title } : null);
+  const pick = (item: GuideTopic | undefined) => (item ? { slug: item.slug, title: item.title } : null);
+  // Previous/next follow the reader's role: a supplier moves from supplier sign-up to verification, not to franchisor sign-up.
+  const sharesRole = (item: GuideTopic) => item.roles.some((role) => topic.roles.includes(role));
   const publishedSlugs = new Set(published.map((item) => item.slug));
   const nav = guideNavigation()
     .map((navGroup) => ({ ...navGroup, topics: navGroup.topics.filter((item) => publishedSlugs.has(item.slug)) }))
     .filter((navGroup) => navGroup.topics.length > 0);
   return {
     topic, group, content, nav,
-    previous: pick(published[index - 1]),
-    following: pick(published[index + 1]),
+    audience: guideAudience(topic),
+    previous: pick(published.slice(0, index).reverse().find(sharesRole)),
+    following: pick(published.slice(index + 1).find(sharesRole)),
     readMinutes: readMinutes(content),
   };
 }

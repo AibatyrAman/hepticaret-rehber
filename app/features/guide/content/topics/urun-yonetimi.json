@@ -3,19 +3,46 @@
   "summary": "Ürünlerinizi bulun, düzenleyin, kopyalayın; pazar ilanını yayına alın ve satışa ara vermek istediğinizde duraklatın.",
   "lead": "Ürünler sayfasından ürünlerinizi bulun, bilgilerini güncelleyin ve pazar ilanlarını yönetin. Yayını istediğiniz zaman duraklatıp yeniden açabilirsiniz.",
   "facts": [
-    { "icon": "search", "label": "Bulma", "value": "Arama kutusuyla" },
-    { "icon": "file", "label": "Taslaklar", "value": "Ücretsiz düzenlenir" },
-    { "icon": "store", "label": "Yayın", "value": "Pazar ilanından yönetilir" }
+    {
+      "icon": "building",
+      "label": "Nerede",
+      "value": "Panel › Ürünler"
+    },
+    {
+      "icon": "wallet",
+      "label": "Ücret",
+      "value": "Taslaklar ücretsiz"
+    },
+    {
+      "icon": "store",
+      "label": "Sonuç",
+      "value": "İlanlarınız kontrolünüzde"
+    }
   ],
   "flow": {
     "title": "Ürün yönetimi 4 adımda",
     "steps": [
-      { "target": "adim-1", "label": "Ürünü bulun" },
-      { "target": "adim-2", "label": "Düzenleyin" },
-      { "target": "adim-3", "label": "Pazar ilanına geçin" },
-      { "target": "adim-4", "label": "Yayını yönetin" }
+      {
+        "target": "adim-1",
+        "label": "Ürünü bulun"
+      },
+      {
+        "target": "adim-2",
+        "label": "Düzenleyin"
+      },
+      {
+        "target": "adim-3",
+        "label": "Pazar ilanına geçin"
+      },
+      {
+        "target": "adim-4",
+        "label": "Yayını yönetin"
+      }
     ],
-    "result": { "target": "sonra", "label": "Ürünleriniz kontrol altında" }
+    "result": {
+      "target": "sonra",
+      "label": "Ürünleriniz kontrol altında"
+    }
   },
   "sections": [
     {
@@ -23,10 +50,18 @@
       "step": 1,
       "title": "Ürününüzü bulun",
       "blocks": [
-        { "type": "paragraph", "text": "Sol menüdeki **Ürünler** sayfası tüm kataloğunuzu gösterir. Her satırda ürünün görseli, adı, kategorisi ve durumu yer alır." },
+        {
+          "type": "paragraph",
+          "text": "Sol menüdeki **Ürünler** sayfası tüm kataloğunuzu gösterir. Her satırda ürünün görseli, adı, kategorisi ve durumu yer alır."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-1-liste.webp", "alt": "Ürünler listesi: arama kutusu, hızlı taslak girişi, durum rozeti ve satır düğmeleri", "width": 1600, "height": 666 },
+          "image": {
+            "src": "adim-1-liste.webp",
+            "alt": "Ürünler listesi: arama kutusu, hızlı taslak girişi, durum rozeti ve satır düğmeleri",
+            "width": 1600,
+            "height": 666
+          },
           "fields": [
             "**Ürünlerinizde arayın** — Adından bir kelime, örneğin rengini yazıp Enter'a basın; liste eşleşen ürünlere iner.",
             "[[Hızlı taslak girişi]] — En fazla yirmi ürünün adını ve satış birimini yazıp hepsini birden taslak olarak kaydedin; ayrıntıları sonra eklersiniz.",
@@ -34,8 +69,16 @@
             "[[Önizle]], [[Kopyala]], [[Düzenle]] — Önizle, kaydedilmiş ürün sayfasını yayınlamadan yalnızca size gösterir. Kopyala; ad, açıklama, kategori ve özellikleri yeni bir taslağa aktarır. Düzenle ürünü açar."
           ]
         },
-        { "type": "note", "tone": "tip", "text": "Kopyalanan taslağın **fotoğrafını ve fiyatlarını ayrıca ekleyin**." },
-        { "type": "note", "tone": "info", "text": "Taslakları ücretsiz oluşturup dilediğiniz kadar düzenleyebilirsiniz." }
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "Kopyalanan taslağın **fotoğrafını ve fiyatlarını ayrıca ekleyin**."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Taslakları ücretsiz oluşturup dilediğiniz kadar düzenleyebilirsiniz."
+        }
       ]
     },
     {
@@ -43,17 +86,29 @@
       "step": 2,
       "title": "Ürün bilgilerini düzenleyin",
       "blocks": [
-        { "type": "paragraph", "text": "Bir ürünü değiştirmek için satırdaki [[Düzenle]] düğmesine tıklayın. Bilgiler beş sekmede toplanır. Yalnızca değiştirmek istediğiniz alanı güncelleyin." },
+        {
+          "type": "paragraph",
+          "text": "Bir ürünü değiştirmek için satırdaki [[Düzenle]] düğmesine tıklayın. Bilgiler beş sekmede toplanır. Yalnızca değiştirmek istediğiniz alanı güncelleyin."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-2-sekmeler.webp", "alt": "Ürünü düzenle sayfası: sekmeler, Taslağı kaydet ve Yayını yönet düğmeleri", "width": 1600, "height": 942 },
+          "image": {
+            "src": "adim-2-sekmeler.webp",
+            "alt": "Ürünü düzenle sayfası: sekmeler, Taslağı kaydet ve Yayını yönet düğmeleri",
+            "width": 1600,
+            "height": 942
+          },
           "fields": [
             "**Sekmeler** — Temel bilgiler, Ürün özellikleri, Fiyat ve tedarik, Fotoğraf ve video, Diller.",
             "[[Taslağı kaydet]] — Değişikliğinizi kaydedin; düzenlemeye istediğiniz zaman devam edebilirsiniz.",
             "[[Yayını yönet]] — Sizi ürünün pazar ilanlarına götürür."
           ]
         },
-        { "type": "note", "tone": "info", "text": "Yayındaki bir ürünün içeriğini değiştirirseniz ilanları yeniden incelemeye gider." }
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Yayındaki bir ürünün içeriğini değiştirirseniz ilanları yeniden incelemeye gider."
+        }
       ]
     },
     {
@@ -61,10 +116,18 @@
       "step": 3,
       "title": "Pazar ilanına geçin",
       "blocks": [
-        { "type": "paragraph", "text": "Ürünün alıcılara görünmesi için pazar ilanı gerekir. [[Yayını yönet]] bağlantısı sizi **Pazar ilanları** sayfasına götürür." },
+        {
+          "type": "paragraph",
+          "text": "Ürünün alıcılara görünmesi için pazar ilanı gerekir. [[Yayını yönet]] bağlantısı sizi **Pazar ilanları** sayfasına götürür."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-3-ilan.webp", "alt": "Pazar ilanları sayfası: Pazar ilanı ekle düğmesi ve Türkiye ilanı", "width": 1600, "height": 474 },
+          "image": {
+            "src": "adim-3-ilan.webp",
+            "alt": "Pazar ilanları sayfası: Pazar ilanı ekle düğmesi ve Türkiye ilanı",
+            "width": 1600,
+            "height": 474
+          },
           "fields": [
             "[[Pazar ilanı ekle]] — Başka pazarlar için yeni ilan oluşturun.",
             "**Türkiye ilanı** — Türkiye ilanı ürünle birlikte hazırlanır. Ayrıntılarını görmek için ilanı seçin."
@@ -77,19 +140,35 @@
       "step": 4,
       "title": "Yayını yönetin",
       "blocks": [
-        { "type": "paragraph", "text": "İlanı seçince üç yayın koşulu görünür: doğrulanmış profil, uygun abonelik ve ilan onayı. Yeni ve düzenlenen ilanlar yayından önce incelenir. Üç koşul tamamlanınca ilan yayında olur ve alıcılar onu görür." },
+        {
+          "type": "paragraph",
+          "text": "İlanı seçince üç yayın koşulu görünür: doğrulanmış profil, uygun abonelik ve ilan onayı. Yeni ve düzenlenen ilanlar yayından önce incelenir. Üç koşul tamamlanınca ilan yayında olur ve alıcılar onu görür."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-4-kosullar.webp", "alt": "İlan ayrıntısı: yayın koşulları ve ilan düğmeleri", "width": 1600, "height": 438 },
+          "image": {
+            "src": "adim-4-kosullar.webp",
+            "alt": "İlan ayrıntısı: yayın koşulları ve ilan düğmeleri",
+            "width": 1600,
+            "height": 438
+          },
           "fields": [
             "**Yayın koşulları** — Doğrulanmış profil, uygun abonelik, ilan onayı.",
             "**İlan düğmeleri** — [[İlanı yayınla]], [[Duraklat]], [[Arşivle]], [[Ürünü düzenle]]."
           ]
         },
-        { "type": "paragraph", "text": "Satışa ara vermek isterseniz, örneğin stok bittiğinde, [[Duraklat]]'a basın. İlan *Duraklatıldı* durumuna geçer; bilgileri ve onayı korunur. Hazır olduğunuzda [[İlanı yayınla]] düğmesine basın; ilan alıcılara yeniden açılır." },
+        {
+          "type": "paragraph",
+          "text": "Satışa ara vermek isterseniz, örneğin stok bittiğinde, [[Duraklat]]'a tıklayın. İlan *Duraklatıldı* durumuna geçer; bilgileri ve onayı korunur. Hazır olduğunuzda [[İlanı yayınla]] düğmesine tıklayın; ilan alıcılara yeniden açılır."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-4-duraklatildi.webp", "alt": "Duraklatılan ilan: durum rozeti ve İlanı yayınla düğmesi", "width": 1600, "height": 331 },
+          "image": {
+            "src": "adim-4-duraklatildi.webp",
+            "alt": "Duraklatılan ilan: durum rozeti ve İlanı yayınla düğmesi",
+            "width": 1600,
+            "height": 331
+          },
           "fields": [
             "**Durum** — *Duraklatıldı* ve *Onaylandı* rozetleri.",
             "[[İlanı yayınla]] — İlanı yeniden yayına alır."
@@ -102,20 +181,47 @@
       "done": true,
       "title": "Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "Ürünlerinizi bulabilir, düzenleyebilir ve kopyalayabilir; ilanlarınızı yayına alıp gerektiğinde duraklatabilirsiniz. Yeni ürün eklemek için [ürün yükleme rehberine](topic:urun-yukleme), çok sayıda ürün için [toplu ürün yükleme rehberine](topic:toplu-urun-yukleme) bakın." }
+        {
+          "type": "paragraph",
+          "text": "Ürünlerinizi bulabilir, düzenleyebilir ve kopyalayabilir; ilanlarınızı yayına alıp gerektiğinde duraklatabilirsiniz. Yeni ürün eklemek için [ürün yükleme rehberine](topic:urun-yukleme), çok sayıda ürün için [toplu ürün yükleme rehberine](topic:toplu-urun-yukleme) bakın."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "urun-yukleme", "title": "Ürün yükleme", "text": "Fotoğraf, fiyat ve teslimat bilgileriyle yeni ürün oluşturun." },
-    { "topic": "toplu-urun-yukleme", "title": "Toplu ürün yükleme", "text": "Çok sayıda ürünü tek seferde içe aktarın." },
-    { "topic": "uyelik-ve-abonelik", "title": "Üyelik ve abonelik", "text": "Ürünlerinizin yayına çıkması için uygun aboneliği seçin." }
+    {
+      "topic": "urun-yukleme",
+      "title": "Ürün yükleme",
+      "text": "Fotoğraf, fiyat ve teslimat bilgileriyle yeni ürün oluşturun."
+    },
+    {
+      "topic": "toplu-urun-yukleme",
+      "title": "Toplu ürün yükleme",
+      "text": "Çok sayıda ürünü tek seferde içe aktarın."
+    },
+    {
+      "topic": "uyelik-ve-abonelik",
+      "title": "Üyelik ve abonelik",
+      "text": "Ürünlerinizin yayına çıkması için uygun aboneliği seçin."
+    }
   ],
   "faq": [
-    { "question": "Taslak düzenlemek ücretli mi?", "answer": "Hayır. Taslaklarınızı ücretsiz oluşturup dilediğiniz kadar düzenleyebilirsiniz." },
-    { "question": "Yayındaki ürünü değiştirirsem ne olur?", "answer": "Yayındaki bir ürünün içeriğini değiştirirseniz ilanları yeniden incelemeye gider." },
-    { "question": "Kopyala neyi aktarır?", "answer": "Ad, açıklama, kategori ve özellikleri yeni bir taslağa aktarır. Kopyanın fotoğrafını ve fiyatlarını ayrıca eklemeniz gerekir." },
-    { "question": "Satışa nasıl ara veririm?", "answer": "Pazar ilanları sayfasında ilanı seçip **Duraklat**'a basın. İlanın bilgileri ve onayı korunur; hazır olduğunuzda **İlanı yayınla** ile yeniden açarsınız." }
+    {
+      "question": "Taslak düzenlemek ücretli mi?",
+      "answer": "Hayır. Taslaklarınızı ücretsiz oluşturup dilediğiniz kadar düzenleyebilirsiniz."
+    },
+    {
+      "question": "Yayındaki ürünü değiştirirsem ne olur?",
+      "answer": "Yayındaki bir ürünün içeriğini değiştirirseniz ilanları yeniden incelemeye gider."
+    },
+    {
+      "question": "Kopyala neyi aktarır?",
+      "answer": "Ad, açıklama, kategori ve özellikleri yeni bir taslağa aktarır. Kopyanın fotoğrafını ve fiyatlarını ayrıca eklemeniz gerekir."
+    },
+    {
+      "question": "Satışa nasıl ara veririm?",
+      "answer": "Pazar ilanları sayfasında ilanı seçip **Duraklat**'a tıklayın. İlanın bilgileri ve onayı korunur; hazır olduğunuzda **İlanı yayınla** ile yeniden açarsınız."
+    }
   ],
   "cta": {
     "title": "Ürünlerinizi yönetin",

@@ -3,19 +3,46 @@
   "summary": "Destek ekibine panelinizden talep oluşturun, İletişim sayfasından e-posta veya form ile ulaşın. Adım adım anlatım.",
   "lead": "Bir sorunuz olduğunda panelinizdeki Destek sayfasından talep hazırlayabilir, İletişim sayfasındaki diğer kanallardan da bize ulaşabilirsiniz.",
   "facts": [
-    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
-    { "icon": "building", "label": "Nerede", "value": "Panel ve İletişim sayfası" },
-    { "icon": "wallet", "label": "Sonuç", "value": "Talebiniz ekibe hazır" }
+    {
+      "icon": "clock",
+      "label": "Süre",
+      "value": "Birkaç dakika"
+    },
+    {
+      "icon": "building",
+      "label": "Nerede",
+      "value": "Panel › Destek"
+    },
+    {
+      "icon": "check",
+      "label": "Sonuç",
+      "value": "Talebiniz destek ekibinde"
+    }
   ],
   "flow": {
     "title": "Destek 4 adımda",
     "steps": [
-      { "target": "adim-1", "label": "Destek sayfasını açın" },
-      { "target": "adim-2", "label": "Yeni talep başlatın" },
-      { "target": "adim-3", "label": "Formu doldurun" },
-      { "target": "adim-4", "label": "Diğer kanallar" }
+      {
+        "target": "adim-1",
+        "label": "Destek sayfasını açın"
+      },
+      {
+        "target": "adim-2",
+        "label": "Yeni talep başlatın"
+      },
+      {
+        "target": "adim-3",
+        "label": "Formu doldurun"
+      },
+      {
+        "target": "adim-4",
+        "label": "Diğer kanallar"
+      }
     ],
-    "result": { "target": "sonra", "label": "Sırada ne var?" }
+    "result": {
+      "target": "sonra",
+      "label": "Yanıtı takip edin"
+    }
   },
   "sections": [
     {
@@ -23,8 +50,19 @@
       "step": 1,
       "title": "Destek sayfasını açın",
       "blocks": [
-        { "type": "paragraph", "text": "Hesabınıza giriş yaptıktan sonra panelinizin sol menüsünde, **Hesap** başlığının altındaki [[Destek]] öğesine tıklayın. Aynı sayfayı **Tüm araçlarınız** altındaki [[Destek]] kartından da açabilirsiniz." },
-        { "type": "image", "image": { "src": "adim-1-menu.webp", "alt": "Panelde sol menüdeki Destek ve Tüm araçlarınız altındaki Destek kartı işaretli", "width": 1600, "height": 544 } },
+        {
+          "type": "paragraph",
+          "text": "Hesabınıza giriş yaptıktan sonra panelinizin sol menüsünde, **Hesap** başlığının altındaki [[Destek]] öğesine tıklayın. Aynı sayfayı **Tüm araçlarınız** altındaki [[Destek]] kartından da açabilirsiniz."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-1-menu.webp",
+            "alt": "Panelde sol menüdeki Destek ve Tüm araçlarınız altındaki Destek kartı işaretli",
+            "width": 1600,
+            "height": 544
+          }
+        },
         {
           "type": "fields",
           "items": [
@@ -39,10 +77,18 @@
       "step": 2,
       "title": "Yeni destek talebi başlatın",
       "blocks": [
-        { "type": "paragraph", "text": "Destek sayfasında solda talepleriniz, sağda seçtiğiniz talebin görüşmesi yer alır. Yeni bir konu için sağ üstteki [[Yeni destek talebi]] düğmesine tıklayın." },
+        {
+          "type": "paragraph",
+          "text": "Destek sayfasında solda talepleriniz, sağda seçtiğiniz talebin görüşmesi yer alır. Yeni bir konu için sağ üstteki [[Yeni destek talebi]] düğmesine tıklayın."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-2-yeni.webp", "alt": "Destek sayfasında Yeni destek talebi düğmesi ve açılan form", "width": 1600, "height": 903 },
+          "image": {
+            "src": "adim-2-yeni.webp",
+            "alt": "Destek sayfasında Yeni destek talebi düğmesi ve açılan form",
+            "width": 1600,
+            "height": 903
+          },
           "fields": [
             "[[Yeni destek talebi]] düğmesine tıklayın.",
             "**Form** — Sağ tarafta açılır; konuyu, açıklamayı ve isteğe bağlı ekleri buraya girersiniz."
@@ -57,7 +103,12 @@
       "blocks": [
         {
           "type": "figure",
-          "image": { "src": "adim-3-form.webp", "alt": "Doldurulmuş destek talebi formu, numaralı alanlarla", "width": 1600, "height": 1038 },
+          "image": {
+            "src": "adim-3-form.webp",
+            "alt": "Doldurulmuş destek talebi formu, numaralı alanlarla",
+            "width": 1600,
+            "height": 1038
+          },
           "fields": [
             "**Konu** — Sorunuzu birkaç kelimeyle özetleyin. Bu başlık talep listenizde görünür; talebi kolayca ayırt edersiniz.",
             "**Nasıl yardımcı olabiliriz?** — Ne yapmak istediğinizi, hangi sayfada olduğunuzu ve nerede takıldığınızı yazın. Gereken bilgiyi baştan verirseniz ekibimiz size ek soru sormadan yanıt verebilir.",
@@ -65,7 +116,11 @@
             "Bilgileri kontrol edip [[Talebi gönder]] düğmesine tıklayın."
           ]
         },
-        { "type": "note", "tone": "tip", "text": "Konuyu kısa, açıklamayı ayrıntılı yazın. Hangi işlemi yapmak istediğinizi açıkça belirtin." }
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "Konuyu kısa, açıklamayı ayrıntılı yazın. Hangi işlemi yapmak istediğinizi açıkça belirtin."
+        }
       ]
     },
     {
@@ -73,18 +128,34 @@
       "step": 4,
       "title": "İletişim sayfasındaki diğer kanallar",
       "blocks": [
-        { "type": "paragraph", "text": "Hesabınıza giriş yapamadığınızda da bize ulaşabilirsiniz. Sitenin en altındaki **İletişim ve Destek** bağlantısı İletişim sayfasını açar. Burada e-posta adreslerimiz ve ofis adresimiz yer alır; destek konuları için **destek@hepticaret.com** adresine yazabilirsiniz." },
+        {
+          "type": "paragraph",
+          "text": "Hesabınıza giriş yapamadığınızda da bize ulaşabilirsiniz. Sitenin en altındaki **İletişim ve Destek** bağlantısı İletişim sayfasını açar. Burada e-posta adreslerimiz ve ofis adresimiz yer alır; destek konuları için **destek@hepticaret.com** adresine yazabilirsiniz."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-4-iletisim.webp", "alt": "İletişim sayfasında e-posta kartı işaretli", "width": 860, "height": 720 },
+          "image": {
+            "src": "adim-4-iletisim.webp",
+            "alt": "İletişim sayfasında e-posta kartı işaretli",
+            "width": 860,
+            "height": 720
+          },
           "fields": [
             "**E-posta** — Genel sorular ve destek konuları için e-posta adreslerimiz."
           ]
         },
-        { "type": "paragraph", "text": "Yanındaki **Bizimle İletişime Geçin** formunu da kullanabilirsiniz." },
+        {
+          "type": "paragraph",
+          "text": "Yanındaki **Bizimle İletişime Geçin** formunu da kullanabilirsiniz."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-5-form.webp", "alt": "Bizimle İletişime Geçin formu, numaralı alanlarla", "width": 1600, "height": 1242 },
+          "image": {
+            "src": "adim-5-form.webp",
+            "alt": "Bizimle İletişime Geçin formu, numaralı alanlarla",
+            "width": 1600,
+            "height": 1242
+          },
           "fields": [
             "**Ad Soyad, E-posta** — Zorunludur. Size dönebilmemiz için e-posta adresinizi doğru yazın.",
             "**Telefon** — İsteğe bağlıdır.",
@@ -100,19 +171,42 @@
       "done": true,
       "title": "Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "Taleplerinizi ve görüşmelerinizi panelinizdeki **Destek** sayfasından dilediğiniz zaman takip edebilirsiniz. Giriş yapamadığınızda İletişim sayfasından bize yazabilirsiniz." }
+        {
+          "type": "paragraph",
+          "text": "Taleplerinizi ve görüşmelerinizi panelinizdeki **Destek** sayfasından dilediğiniz zaman takip edebilirsiniz. Giriş yapamadığınızda İletişim sayfasından bize yazabilirsiniz."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "hesap-ve-guvenlik", "title": "Hesap ve güvenlik", "text": "Şifrenizi ve güvenlik ayarlarınızı yönetin." },
-    { "topic": "uyelik-ve-abonelik", "title": "Üyelik ve abonelik", "text": "Abonelik ücretlerini ve yönetimini öğrenin." }
+    {
+      "topic": "hesap-ve-guvenlik",
+      "title": "Hesap ve güvenlik",
+      "text": "Şifrenizi ve güvenlik ayarlarınızı yönetin."
+    },
+    {
+      "topic": "uyelik-ve-abonelik",
+      "title": "Üyelik ve abonelik",
+      "text": "Abonelik ücretlerini ve yönetimini öğrenin."
+    }
   ],
   "faq": [
-    { "question": "Destek sayfasına nereden ulaşırım?", "answer": "Panelinizin sol menüsünde **Hesap** başlığı altındaki **Destek**'ten ya da **Tüm araçlarınız** altındaki **Destek** kartından." },
-    { "question": "Talebime dosya ekleyebilir miyim?", "answer": "Evet. **Ekler** alanı isteğe bağlıdır; ekran görüntüsü veya belge ekleyebilir, birden fazla dosya seçebilirsiniz." },
-    { "question": "Giriş yapamıyorum, nasıl ulaşırım?", "answer": "İletişim sayfasındaki **Bizimle İletişime Geçin** formunu kullanın ya da destek@hepticaret.com adresine yazın." },
-    { "question": "İletişim formunda hangi alanlar zorunlu?", "answer": "Ad Soyad, E-posta, Konu ve Mesajınız zorunludur; Telefon isteğe bağlıdır." }
+    {
+      "question": "Destek sayfasına nereden ulaşırım?",
+      "answer": "Panelinizin sol menüsünde **Hesap** başlığı altındaki **Destek**'ten ya da **Tüm araçlarınız** altındaki **Destek** kartından."
+    },
+    {
+      "question": "Talebime dosya ekleyebilir miyim?",
+      "answer": "Evet. **Ekler** alanı isteğe bağlıdır; ekran görüntüsü veya belge ekleyebilir, birden fazla dosya seçebilirsiniz."
+    },
+    {
+      "question": "Giriş yapamıyorum, nasıl ulaşırım?",
+      "answer": "İletişim sayfasındaki **Bizimle İletişime Geçin** formunu kullanın ya da destek@hepticaret.com adresine yazın."
+    },
+    {
+      "question": "İletişim formunda hangi alanlar zorunlu?",
+      "answer": "Ad Soyad, E-posta, Konu ve Mesajınız zorunludur; Telefon isteğe bağlıdır."
+    }
   ],
   "cta": {
     "title": "Destek ekibine ulaşın",

@@ -2,7 +2,7 @@ import "./app.css";
 import "./i18n";
 
 import type { ReactNode } from "react";
-import { isRouteErrorResponse, Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
+import { isRouteErrorResponse, Link, Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
 import type { Route } from "./+types/root";
 
 export const links: Route.LinksFunction = () => [
@@ -37,9 +37,9 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
   const notFound = isRouteErrorResponse(error) && error.status === 404;
   return (
     <main className="mx-auto max-w-xl px-6 py-24 text-center">
-      <h1 className="text-3xl font-black text-[#0F172A]">{notFound ? "Sayfa bulunamadı" : "Bir şeyler ters gitti"}</h1>
-      <p className="mt-3 text-[#64748B]">
-        <a href="/rehber" className="font-bold text-[#0F172A]">Kullanım Rehberi'ne dön</a>
+      <h1 className="text-3xl font-black text-ink">{notFound ? "Sayfa bulunamadı" : "Bir şeyler ters gitti"}</h1>
+      <p className="mt-3 text-slate-600">
+        <Link to="/rehber" className="font-bold text-ink">Kullanım Rehberi'ne dön</Link>
       </p>
     </main>
   );

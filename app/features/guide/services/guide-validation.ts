@@ -9,6 +9,15 @@ const MIN_FAQ = 3;
 const FACT_COUNT = 3;
 /** DOM ids the page already uses (FAQ, flow heading, main landmark). */
 const RESERVED_IDS = ["sss", "guide-flow-heading", "guide-main"];
+/** Fact card labels (see content/YAZIM-KILAVUZU.md); the last card is always the outcome. */
+export const GUIDE_FACT_LABELS = ["Süre", "Nerede", "Gerekenler", "Ücret", "Gizlilik", "Sonuç"];
+const OUTCOME_LABEL = "Sonuç";
+/** Wording the style guide replaces: pattern → what to write instead. */
+const WORDING_RULES: [RegExp, string][] = [
+  [/bölüm/i, 'do not mention "bölüm"'],
+  [/(düğmesine|düğmeye|simgesine|\]\]'?\p{L}*|\*\*'?\p{L}*) (basın|bastığınız)/u, 'buttons and links are clicked: write "tıklayın"'],
+  [/(gereksiz|istenmeyen) \(spam\)|istenmeyen e-posta klasör/iu, 'write "istenmeyen e-posta (spam)"'],
+];
 
 /** Every customer-visible string of a topic, for link and wording checks. */
 function texts(content: GuideTopicContent): string[] {
@@ -53,6 +62,11 @@ export function validateGuideTopic(
   if (!content.lead.trim()) problems.push("lead is empty");
   if (content.facts.length !== FACT_COUNT) problems.push(`facts must have ${FACT_COUNT} items`);
   content.facts.filter((fact) => !GUIDE_FACT_ICONS.includes(fact.icon)).forEach((fact) => problems.push(`unknown fact icon ${fact.icon}`));
+  content.facts.filter((fact) => !GUIDE_FACT_LABELS.includes(fact.label)).forEach((fact) => problems.push(`fact label must be one of ${GUIDE_FACT_LABELS.join(", ")}: ${fact.label}`));
+  if (content.facts.length > 0 && content.facts.at(-1)?.label !== OUTCOME_LABEL) problems.push(`last fact must be ${OUTCOME_LABEL}`);
+  if (new Set(content.facts.map((fact) => fact.label)).size !== content.facts.length) problems.push("duplicate fact label");
+  if (content.flow.result && /sırada ne var/i.test(content.flow.result.label)) problems.push("flow result must name an outcome, not \"Sırada ne var?\"");
+  content.faq.filter((item) => /\[\[/.test(item.answer)).forEach((item) => problems.push(`faq answers use **bold** for buttons, not [[ ]]: ${item.question}`));
 
   const ids = content.sections.map((section) => section.id);
   if (new Set(ids).size !== ids.length) problems.push("duplicate section id");
@@ -85,7 +99,9 @@ export function validateGuideTopic(
   if (!content.cta.href.startsWith("/") || content.cta.href.startsWith("//")) problems.push("cta href must be an internal path");
 
   for (const text of texts(content)) {
-    if (/bölüm/i.test(text)) problems.push(`customer text mentions "bölüm": ${text.slice(0, 60)}`);
+    for (const [pattern, advice] of WORDING_RULES) {
+      if (pattern.test(text)) problems.push(`wording (${advice}): ${text.slice(0, 60)}`);
+    }
     for (const [, , href] of text.matchAll(LINK)) {
       const topic = href.startsWith("topic:") ? href.slice("topic:".length) : null;
       if (topic !== null ? !slugs.has(topic) : !href.startsWith("/") || href.startsWith("//")) problems.push(`bad link ${href}`);

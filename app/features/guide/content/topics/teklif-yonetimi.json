@@ -3,20 +3,50 @@
   "summary": "Gelen ve gönderdiğiniz teklifleri Teklifler sayfasından takip edin; filtreleyin, arayın ve her teklifin geçmişini inceleyin.",
   "lead": "Ürünlerinize gelen teklifleri ve sizin gönderdiğiniz karşı teklifleri tek listeden izleyin. Sıranın kimde olduğunu görün, listeyi daraltın ve her görüşmenin geçmişini inceleyin.",
   "facts": [
-    { "icon": "file", "label": "Neredeyim?", "value": "Panel, Teklifler sayfası" },
-    { "icon": "search", "label": "Araçlar", "value": "Tür, durum filtresi ve arama" },
-    { "icon": "check", "label": "Sonuç", "value": "Her teklif takibinizde" }
+    {
+      "icon": "building",
+      "label": "Nerede",
+      "value": "Panel › Teklifler"
+    },
+    {
+      "icon": "search",
+      "label": "Gerekenler",
+      "value": "Gelen ya da gönderilmiş bir teklif"
+    },
+    {
+      "icon": "check",
+      "label": "Sonuç",
+      "value": "Her teklif takibinizde"
+    }
   ],
   "flow": {
     "title": "Teklif yönetimi 5 adımda",
     "steps": [
-      { "target": "adim-1", "label": "Teklifler sayfasını açın" },
-      { "target": "adim-2", "label": "Gelen teklifi inceleyin" },
-      { "target": "adim-3", "label": "Gönderdiğiniz teklifi izleyin" },
-      { "target": "adim-4", "label": "Filtreleyin ve arayın" },
-      { "target": "adim-5", "label": "Detay ve geçmişe bakın" }
+      {
+        "target": "adim-1",
+        "label": "Teklifler sayfasını açın"
+      },
+      {
+        "target": "adim-2",
+        "label": "Gelen teklifi inceleyin"
+      },
+      {
+        "target": "adim-3",
+        "label": "Gönderdiğiniz teklifi izleyin"
+      },
+      {
+        "target": "adim-4",
+        "label": "Filtreleyin ve arayın"
+      },
+      {
+        "target": "adim-5",
+        "label": "Detay ve geçmişe bakın"
+      }
     ],
-    "result": { "target": "sonra", "label": "Görüşmeyi sürdürün" }
+    "result": {
+      "target": "sonra",
+      "label": "Görüşmeyi sürdürün"
+    }
   },
   "sections": [
     {
@@ -24,10 +54,18 @@
       "step": 1,
       "title": "Teklifler sayfasını açın",
       "blocks": [
-        { "type": "paragraph", "text": "Satıcı profiliyken panelin sol menüsünden **Teklifler**'e tıklayın. Ürünlerinize gelen teklifler ve sizin gönderdiğiniz karşı teklifler **Tekliflerim** sayfasında tek listede toplanır." },
+        {
+          "type": "paragraph",
+          "text": "Satıcı profiliyken panelin sol menüsünden **Teklifler**'e tıklayın. Ürünlerinize gelen teklifler ve sizin gönderdiğiniz karşı teklifler **Tekliflerim** sayfasında tek listede toplanır."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-1-liste.webp", "alt": "Tekliflerim sayfası: filtre çubuğu, bilgi kutusu ve teklif kartı", "width": 1600, "height": 578 },
+          "image": {
+            "src": "adim-1-liste.webp",
+            "alt": "Tekliflerim sayfası: filtre çubuğu, bilgi kutusu ve teklif kartı",
+            "width": 1600,
+            "height": 578
+          },
           "fields": [
             "**Teklifler** — Sol menüdeki bağlantı.",
             "**Arama ve filtreler** — Arama kutusu, tür ve durum seçimleri ve [[Yenile]] düğmesi.",
@@ -41,10 +79,18 @@
       "step": 2,
       "title": "Gelen teklifi inceleyin",
       "blocks": [
-        { "type": "paragraph", "text": "Alıcıdan gelen teklifte **Son Teklif** alanında **Alıcı** yazar; yani sıra sizdedir." },
+        {
+          "type": "paragraph",
+          "text": "Alıcıdan gelen teklifte **Son Teklif** alanında **Alıcı** yazar; yani sıra sizdedir."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-2-gelen.webp", "alt": "Alıcıdan gelen teklif kartı, numaralı alanlarla", "width": 1600, "height": 631 },
+          "image": {
+            "src": "adim-2-gelen.webp",
+            "alt": "Alıcıdan gelen teklif kartı, numaralı alanlarla",
+            "width": 1600,
+            "height": 631
+          },
           "fields": [
             "**Birim fiyat ve toplam** — Alıcının önerdiği fiyat ve toplam tutar.",
             "**Alıcının notu ve teslimat yeri** — Alıcının yazdığı not ile istediği teslimat yeri.",
@@ -52,7 +98,11 @@
             "[[Karşı Teklif]] — Koşullar uygun değilse kendi koşullarınızı gönderin."
           ]
         },
-        { "type": "note", "tone": "info", "text": "Kartta miktar ve teklif tarihi de yer alır. Mesajlaşma, karşı teklif gönderildiğinde açılır." }
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Kartta miktar ve teklif tarihi de yer alır. Mesajlaşma, karşı teklif gönderildiğinde açılır."
+        }
       ]
     },
     {
@@ -60,10 +110,18 @@
       "step": 3,
       "title": "Gönderdiğiniz teklifi izleyin",
       "blocks": [
-        { "type": "paragraph", "text": "Karşı teklif gönderdiğiniz kartta **Son Teklif** alanında **Siz** yazar. Bu durumda alıcının cevabını beklersiniz." },
+        {
+          "type": "paragraph",
+          "text": "Karşı teklif gönderdiğiniz kartta **Son Teklif** alanında **Siz** yazar. Bu durumda alıcının cevabını beklersiniz."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-3-gonderilen.webp", "alt": "Karşı teklif gönderilmiş kart, numaralı alanlarla", "width": 1600, "height": 631 },
+          "image": {
+            "src": "adim-3-gonderilen.webp",
+            "alt": "Karşı teklif gönderilmiş kart, numaralı alanlarla",
+            "width": 1600,
+            "height": 631
+          },
           "fields": [
             "**Rozetler** — [[Teklif Verin]] teklifin türünü, [[Karşı Teklif Var]] pazarlığın başladığını, [[Cevap Bekleniyor]] sıranın alıcıda olduğunu gösterir.",
             "**Son Teklif** — Burada Siz yazıyorsa son teklifi siz gönderdiniz.",
@@ -79,7 +137,12 @@
       "blocks": [
         {
           "type": "figure",
-          "image": { "src": "adim-4-filtre.webp", "alt": "Arama kutusu, tür ve durum filtreleri, Yenile ve Filtreleri Temizle düğmeleri", "width": 1600, "height": 338 },
+          "image": {
+            "src": "adim-4-filtre.webp",
+            "alt": "Arama kutusu, tür ve durum filtreleri, Yenile ve Filtreleri Temizle düğmeleri",
+            "width": 1600,
+            "height": 338
+          },
           "fields": [
             "**Arama** — Ürün adında, firma adında, teklif notlarında, teslimat yerinde ve teklif numarasında arar. Siz yazdıkça liste daralır.",
             "**Tür filtresi** — Teklifleri başlangıç şekline göre ayırır. [[Teklif Verin]] alıcının kendi fiyatını önerdiği teklifleri, [[Teklif Alın]] alıcının sizden fiyat istediği talepleri listeler.",
@@ -95,10 +158,18 @@
       "step": 5,
       "title": "Detay ve teklif geçmişine bakın",
       "blocks": [
-        { "type": "paragraph", "text": "Bir teklifin ayrıntıları için kartın altındaki [[Detay]] düğmesine tıklayın." },
+        {
+          "type": "paragraph",
+          "text": "Bir teklifin ayrıntıları için kartın altındaki [[Detay]] düğmesine tıklayın."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-5-detay.webp", "alt": "Teklif Detayları penceresi, numaralı alanlarla", "width": 1360, "height": 1480 },
+          "image": {
+            "src": "adim-5-detay.webp",
+            "alt": "Teklif Detayları penceresi, numaralı alanlarla",
+            "width": 1360,
+            "height": 1480
+          },
           "fields": [
             "**Rozetler** — Teklifin türü, durumu ve karşı teklif yapılıp yapılmadığı.",
             "**Ürün Bilgileri** — Teklifin ait olduğu ürün.",
@@ -106,16 +177,28 @@
             "**Teslimat yeri** — Teklifte belirtilen teslimat yeri."
           ]
         },
-        { "type": "paragraph", "text": "Pencereyi aşağı kaydırın. **Teklif Geçmişi**, görüşmenin her adımını sırayla gösterir." },
+        {
+          "type": "paragraph",
+          "text": "Pencereyi aşağı kaydırın. **Teklif Geçmişi**, görüşmenin her adımını sırayla gösterir."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-6-gecmis.webp", "alt": "Teklif Geçmişi: ilk teklif ve karşı teklif", "width": 1300, "height": 670 },
+          "image": {
+            "src": "adim-6-gecmis.webp",
+            "alt": "Teklif Geçmişi: ilk teklif ve karşı teklif",
+            "width": 1300,
+            "height": 670
+          },
           "fields": [
             "**Teklif oluşturuldu** — Alıcının ilk teklifi: firma adı, miktar, birim fiyat, toplam tutar ve not.",
             "**Karşı teklif gönderildi** — Sizin karşı teklifiniz; aynı bilgilerle listelenir."
           ]
         },
-        { "type": "note", "tone": "tip", "text": "Karşı teklif gönderdiğinizde alıcı da aynı teklifi kendi Teklifler sayfasında **Karşı Teklif Var** rozetiyle görür. **Son Teklif** alanında Satıcı yazar ve yanıt sırası alıcıdadır." }
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "Karşı teklif gönderdiğinizde alıcı da aynı teklifi kendi Teklifler sayfasında **Karşı Teklif Var** rozetiyle görür. **Son Teklif** alanında Satıcı yazar ve yanıt sırası alıcıdadır."
+        }
       ]
     },
     {
@@ -123,20 +206,56 @@
       "done": true,
       "title": "Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "Teklifleriniz artık tek sayfada. **Son Teklif** alanına bakarak sıranın kimde olduğunu hemen görür, görüşmenin geçmişine istediğiniz an ulaşırsınız. Koşullarda anlaştığınızda süreci [teklifi onaylama rehberinden](topic:teklif-onaylama) takip edebilirsiniz." }
+        {
+          "type": "paragraph",
+          "text": "Teklifleriniz artık tek sayfada. **Son Teklif** alanına bakarak sıranın kimde olduğunu hemen görür, görüşmenin geçmişine istediğiniz an ulaşırsınız. Koşullarda anlaştığınızda süreci [teklifi onaylama rehberinden](topic:teklif-onaylama) takip edebilirsiniz."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "**Alıcıysanız** aynı **Teklifler** sayfasını kullanırsınız. **Son Teklif** alanında **Satıcı** yazıyorsa yanıt sırası sizdedir: teklifi onaylayabilir ya da karşı teklif gönderebilirsiniz."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "teklif-alma", "title": "Tedarikçiden teklif alın", "text": "Alıcı profilinizle ürün sayfasından teklif isteyin." },
-    { "topic": "teklif-verme", "title": "Alıcıya teklif verin", "text": "Gelen talebe kendi koşullarınızla karşı teklif gönderin." },
-    { "topic": "teklif-onaylama", "title": "Teklifi onaylayın", "text": "Teklifi onaylayarak anlaşmaya varın." }
+    {
+      "topic": "teklif-alma",
+      "title": "Tedarikçiden teklif alın",
+      "text": "Alıcı profilinizle ürün sayfasından teklif isteyin."
+    },
+    {
+      "topic": "teklif-verme",
+      "title": "Alıcıya teklif verin",
+      "text": "Gelen talebe kendi koşullarınızla karşı teklif gönderin."
+    },
+    {
+      "topic": "teklif-onaylama",
+      "title": "Teklifi onaylayın",
+      "text": "Teklifi onaylayarak anlaşmaya varın."
+    }
   ],
   "faq": [
-    { "question": "Son Teklif alanında Alıcı yazıyorsa ne yapmalıyım?", "answer": "Sıra sizdedir. Teklifi inceleyin; uygun değilse **Karşı Teklif** düğmesiyle kendi koşullarınızı gönderin." },
-    { "question": "Tür filtresindeki seçenekler ne anlama gelir?", "answer": "**Teklif Verin**, alıcının kendi fiyatını önerdiği teklifleri; **Teklif Alın** ise alıcının sizden fiyat istediği talepleri listeler." },
-    { "question": "Arama kutusu nerelerde arar?", "answer": "Ürün adında, firma adında, teklif notlarında, teslimat yerinde ve teklif numarasında arar." },
-    { "question": "Bir teklifin geçmişini nerede görürüm?", "answer": "Teklifin kartındaki **Detay** düğmesine tıklayın. Açılan pencerede **Teklif Geçmişi** görüşmenin adımlarını sırayla gösterir." }
+    {
+      "question": "Son Teklif alanında Alıcı yazıyorsa ne yapmalıyım?",
+      "answer": "Sıra sizdedir. Teklifi inceleyin; uygun değilse **Karşı Teklif** düğmesiyle kendi koşullarınızı gönderin."
+    },
+    {
+      "question": "Tür filtresindeki seçenekler ne anlama gelir?",
+      "answer": "**Teklif Verin**, alıcının kendi fiyatını önerdiği teklifleri; **Teklif Alın** ise alıcının sizden fiyat istediği talepleri listeler."
+    },
+    {
+      "question": "Arama kutusu nerelerde arar?",
+      "answer": "Ürün adında, firma adında, teklif notlarında, teslimat yerinde ve teklif numarasında arar."
+    },
+    {
+      "question": "Bir teklifin geçmişini nerede görürüm?",
+      "answer": "Teklifin kartındaki **Detay** düğmesine tıklayın. Açılan pencerede **Teklif Geçmişi** görüşmenin adımlarını sırayla gösterir."
+    },
+    {
+      "question": "Alıcı olarak tekliflerimi nereden takip ederim?",
+      "answer": "Alıcı profilinizle panelinizdeki **Teklifler** sayfasından. **Son Teklif** alanında **Satıcı** yazıyorsa yanıt sırası sizdedir."
+    }
   ],
   "cta": {
     "title": "Tekliflerinizi yönetin",

@@ -3,20 +3,50 @@
   "summary": "Bayilik ilanınızı hazırlayın: ilan bilgilerini girin, ilanı yayınlayın, bayi adaylarının gördüğü sayfayı görün ve ilanı yönetin.",
   "lead": "İlanınızda görünen bilgileri doldurun, ilanı yayınlayın ve bayi adaylarının gördüğü sayfayı kontrol edin. İlanınızı istediğiniz zaman yeniden taslağa alabilir, bilgilerinizi güncelleyebilirsiniz.",
   "facts": [
-    { "icon": "user", "label": "Profil", "value": "Bayilik veren" },
-    { "icon": "building", "label": "Neredesiniz", "value": "Bayilik işlemleri sayfası" },
-    { "icon": "clock", "label": "Sonuç", "value": "İlanınız yayında" }
+    {
+      "icon": "building",
+      "label": "Nerede",
+      "value": "Bayilik işlemleri sayfası"
+    },
+    {
+      "icon": "user",
+      "label": "Gerekenler",
+      "value": "Bayilik veren profili"
+    },
+    {
+      "icon": "chart",
+      "label": "Sonuç",
+      "value": "İlanınız yayında"
+    }
   ],
   "flow": {
     "title": "İlan 5 adımda yayına çıkar",
     "steps": [
-      { "target": "adim-1", "label": "İlan sayfasını açın" },
-      { "target": "adim-2", "label": "Marka ve kategori" },
-      { "target": "adim-3", "label": "Yatırım bilgileri" },
-      { "target": "adim-4", "label": "Görseller ve kayıt" },
-      { "target": "adim-5", "label": "Yayınlayın" }
+      {
+        "target": "adim-1",
+        "label": "İlan sayfasını açın"
+      },
+      {
+        "target": "adim-2",
+        "label": "Marka ve kategori"
+      },
+      {
+        "target": "adim-3",
+        "label": "Yatırım bilgileri"
+      },
+      {
+        "target": "adim-4",
+        "label": "Görseller ve kayıt"
+      },
+      {
+        "target": "adim-5",
+        "label": "Yayınlayın"
+      }
     ],
-    "result": { "target": "sonra", "label": "Adaylar ilanı görür" }
+    "result": {
+      "target": "sonra",
+      "label": "Adaylar ilanı görür"
+    }
   },
   "sections": [
     {
@@ -26,14 +56,32 @@
         {
           "type": "checklist",
           "items": [
-            { "title": "Marka adı.", "text": "Adayların tanıdığı ve arama kutusuna yazacağı ad." },
-            { "title": "Franchise kategorisi ve alt kategori.", "text": "İşinize en yakın sektör seçenekleri." },
-            { "title": "İsim hakkı bedeli ve toplam yatırım bütçesi.", "text": "Tutarlar Türk lirası olarak girilir." },
-            { "title": "Ciro payı ve asgari alan.", "text": "Ciro payı yüzde, asgari alan metrekare olarak girilir." },
-            { "title": "Logo, kapak ve şube fotoğrafları.", "text": "Gerçek ve net fotoğraflar tercih edin." }
+            {
+              "title": "Marka adı.",
+              "text": "Adayların tanıdığı ve arama kutusuna yazacağı ad."
+            },
+            {
+              "title": "Franchise kategorisi ve alt kategori.",
+              "text": "İşinize en yakın sektör seçenekleri."
+            },
+            {
+              "title": "İsim hakkı bedeli ve toplam yatırım bütçesi.",
+              "text": "Tutarlar Türk lirası olarak girilir."
+            },
+            {
+              "title": "Ciro payı ve asgari alan.",
+              "text": "Ciro payı yüzde, asgari alan metrekare olarak girilir."
+            },
+            {
+              "title": "Logo, kapak ve şube fotoğrafları.",
+              "text": "Gerçek ve net fotoğraflar tercih edin."
+            }
           ]
         },
-        { "type": "paragraph", "text": "Henüz bayilik veren profiliniz yoksa önce [kayıt rehberine](topic:bayilik-veren-kaydi) bakın." }
+        {
+          "type": "paragraph",
+          "text": "Henüz bayilik veren profiliniz yoksa önce [kayıt rehberine](topic:bayilik-veren-kaydi) bakın."
+        }
       ]
     },
     {
@@ -41,10 +89,18 @@
       "step": 1,
       "title": "Bayilik işlemleri sayfasını açın",
       "blocks": [
-        { "type": "paragraph", "text": "Bayilik veren profilinizde **Bayilik işlemleri** sayfası ilanınızın merkezidir." },
+        {
+          "type": "paragraph",
+          "text": "Bayilik veren profilinizde **Bayilik işlemleri** sayfası ilanınızın merkezidir."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-1-islemler.webp", "alt": "Bayilik işlemleri sayfası, numaralı alanlarla", "width": 1600, "height": 483 },
+          "image": {
+            "src": "adim-1-islemler.webp",
+            "alt": "Bayilik işlemleri sayfası, numaralı alanlarla",
+            "width": 1600,
+            "height": 483
+          },
           "fields": [
             "**İlan ve Başvurular sekmeleri** — İlan sekmesinde ilanınızın durumunu görürsünüz. Adaylardan gelen başvurular Başvurular sekmesindedir.",
             "**İlan durumu** — Marka adınızı ve ilanın Taslak ya da Yayında olduğunu gösterir.",
@@ -60,20 +116,34 @@
       "blocks": [
         {
           "type": "figure",
-          "image": { "src": "adim-2-marka.webp", "alt": "İşletme detayları sayfasında Marka adı alanı işaretli", "width": 1600, "height": 741 },
+          "image": {
+            "src": "adim-2-marka.webp",
+            "alt": "İşletme detayları sayfasında Marka adı alanı işaretli",
+            "width": 1600,
+            "height": 741
+          },
           "fields": [
             "**Marka adı** — İlanınızın başlığı olarak görünür. Şirket unvanınızdan bağımsız olarak adayların tanıdığı adı yazın."
           ]
         },
         {
           "type": "figure",
-          "image": { "src": "adim-3-kategori.webp", "alt": "Franchise kategorisi ve alt kategori alanları", "width": 1600, "height": 198 },
+          "image": {
+            "src": "adim-3-kategori.webp",
+            "alt": "Franchise kategorisi ve alt kategori alanları",
+            "width": 1600,
+            "height": 198
+          },
           "fields": [
             "**Franchise kategorisi** — İlanınızın hangi sektörde listeleneceğini belirler.",
             "**Franchise alt kategorisi** — Adaylar ilanları sektöre göre süzdüğünde sizi doğru yerde bulur."
           ]
         },
-        { "type": "note", "tone": "tip", "text": "İşinize en yakın kategori ve alt kategoriyi seçin." }
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "İşinize en yakın kategori ve alt kategoriyi seçin."
+        }
       ]
     },
     {
@@ -83,7 +153,12 @@
       "blocks": [
         {
           "type": "figure",
-          "image": { "src": "adim-4-rakamlar.webp", "alt": "İsim hakkı bedeli, yatırım bütçesi, ciro payı ve asgari alan alanları", "width": 1600, "height": 503 },
+          "image": {
+            "src": "adim-4-rakamlar.webp",
+            "alt": "İsim hakkı bedeli, yatırım bütçesi, ciro payı ve asgari alan alanları",
+            "width": 1600,
+            "height": 503
+          },
           "fields": [
             "**İsim hakkı bedeli** — Markanızı kullanma hakkı için aldığınız ücret.",
             "**Toplam yatırım bütçesi** — Bir şubeyi açmak için gereken tüm maliyet.",
@@ -91,7 +166,15 @@
             "**Asgari alan** — Bir şube için gereken en küçük alan, metrekare olarak. Adaylar uygun bir mekânları olup olmadığını buradan anlar."
           ]
         },
-        { "type": "note", "tone": "info", "text": "Tutarları Türk lirası olarak girin. İsim hakkı bedeli ve toplam yatırım, adayların karar verirken ilk baktığı bilgilerdir." }
+        {
+          "type": "paragraph",
+          "text": "Aynı alandaki **Yatırım geri dönüş süresi** alanına yatırımın ortalama kaç ayda kendini çıkardığını ay olarak yazın. Bu süre ilan kartında ve ilan sayfasında öne çıkar."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Tutarları Türk lirası olarak girin. İsim hakkı bedeli ve toplam yatırım, adayların karar verirken ilk baktığı bilgilerdir."
+        }
       ]
     },
     {
@@ -99,17 +182,28 @@
       "step": 4,
       "title": "Görselleri ekleyin ve kaydedin",
       "blocks": [
-        { "type": "paragraph", "text": "Sayfanın alt kısmındaki **Görseller** alanında logonuzu, kapak fotoğrafınızı ve galeri için şube fotoğraflarınızı ekleyebilirsiniz. Gerçek ve net fotoğraflar adayların markanızı tanımasını kolaylaştırır." },
+        {
+          "type": "paragraph",
+          "text": "Sayfanın alt kısmındaki **Görseller** alanında logonuzu, kapak fotoğrafınızı ve galeri için şube fotoğraflarınızı ekleyebilirsiniz. Gerçek ve net fotoğraflar adayların markanızı tanımasını kolaylaştırır."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-5-gorseller.webp", "alt": "Görseller alanı ve Profil bilgilerini kaydet düğmesi", "width": 1600, "height": 658 },
+          "image": {
+            "src": "adim-5-gorseller.webp",
+            "alt": "Görseller alanı ve Profil bilgilerini kaydet düğmesi",
+            "width": 1600,
+            "height": 658
+          },
           "fields": [
             "**Şirket logosu** — [[Logo yükle]] ile ekleyin.",
             "**Kapak Fotoğrafı** — [[Kapak Fotoğrafı Yükle]] ile ekleyin.",
-            "[[Profil bilgilerini kaydet]] — Bilgileri kontrol ettikten sonra düğmeye basın."
+            "[[Profil bilgilerini kaydet]] — Bilgileri kontrol ettikten sonra düğmeye tıklayın."
           ]
         },
-        { "type": "paragraph", "text": "**İşletme detayları kaydedildi.** mesajını gördüğünüzde güncel bilgileriniz ilanınızda kullanılır." }
+        {
+          "type": "paragraph",
+          "text": "**İşletme detayları kaydedildi.** mesajını gördüğünüzde güncel bilgileriniz ilanınızda kullanılır."
+        }
       ]
     },
     {
@@ -117,20 +211,36 @@
       "step": 5,
       "title": "İlanı yayınlayın ve yönetin",
       "blocks": [
-        { "type": "paragraph", "text": "**Bayilik işlemleri** sayfasına dönüp **İlan** sekmesine bakın. İlanınız Taslak durumundaysa bayilik ilanları arasında adaylara görünmez." },
+        {
+          "type": "paragraph",
+          "text": "**Bayilik işlemleri** sayfasına dönüp **İlan** sekmesine bakın. İlanınız Taslak durumundaysa bayilik ilanları arasında adaylara görünmez."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-6-taslak.webp", "alt": "İlan sekmesinde Taslak durumu ve İlanı yayınla düğmesi", "width": 1600, "height": 445 },
+          "image": {
+            "src": "adim-6-taslak.webp",
+            "alt": "İlan sekmesinde Taslak durumu ve İlanı yayınla düğmesi",
+            "width": 1600,
+            "height": 445
+          },
           "fields": [
             "**İlan sekmesi** — İlanınızın durumunu buradan görürsünüz.",
             "**Taslak** — İlan henüz yayında değildir.",
-            "[[İlanı yayınla]] — Düğmeye basın."
+            "[[İlanı yayınla]] — Düğmeye tıklayın."
           ]
         },
-        { "type": "paragraph", "text": "Durum **Yayında** olarak değişir ve ilanınız bayilik ilanları arasında yer alır." },
+        {
+          "type": "paragraph",
+          "text": "Durum **Yayında** olarak değişir ve ilanınız bayilik ilanları arasında yer alır."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-6-yayinda.webp", "alt": "İlan sekmesinde Yayında durumu ve İlanı yayından kaldır düğmesi", "width": 1600, "height": 583 },
+          "image": {
+            "src": "adim-6-yayinda.webp",
+            "alt": "İlan sekmesinde Yayında durumu ve İlanı yayından kaldır düğmesi",
+            "width": 1600,
+            "height": 583
+          },
           "fields": [
             "**Yayında** — İlanınız adaylara görünür.",
             "[[İlanı yayından kaldır]] — Gerektiğinde ilanı yeniden taslağa alır."
@@ -143,31 +253,69 @@
       "done": true,
       "title": "Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "Bayi adayları ilanınızı kendi sayfasında görür, inceler ve size başvurabilir." },
+        {
+          "type": "paragraph",
+          "text": "Bayi adayları ilanınızı kendi sayfasında görür, inceler ve size başvurabilir."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-7-ilan-sayfasi.webp", "alt": "Bayi adaylarının gördüğü ilan sayfasının üst kısmı", "width": 1600, "height": 381 },
+          "image": {
+            "src": "adim-7-ilan-sayfasi.webp",
+            "alt": "Bayi adaylarının gördüğü ilan sayfasının üst kısmı",
+            "width": 1600,
+            "height": 381
+          },
           "fields": [
             "**Marka adı, şirket unvanı ve kategoriler** — İlan sayfasının en üstünde yer alır.",
             "**Toplam yatırım** — Girdiğiniz yatırım bütçesi tutarı olarak görünür.",
             "[[Başvuru Yap]] — Adaylar ilanınıza buradan başvurur."
           ]
         },
-        { "type": "paragraph", "text": "Bilgilerinizi **İşletme detayları** sayfasından istediğiniz zaman güncelleyebilirsiniz. Gelen başvuruları **Bayilik işlemleri** sayfasındaki **Başvurular** sekmesinden takip edin. Ayrıntılar için [başvuru yönetimi rehberine](topic:basvuru-yonetimi) bakın." }
+        {
+          "type": "paragraph",
+          "text": "Bilgilerinizi **İşletme detayları** sayfasından istediğiniz zaman güncelleyebilirsiniz. Gelen başvuruları **Bayilik işlemleri** sayfasındaki **Başvurular** sekmesinden takip edin. Ayrıntılar için [başvuru yönetimi rehberine](topic:basvuru-yonetimi) bakın."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "basvuru-yonetimi", "title": "Başvuruları yönetin", "text": "Adaylardan gelen başvuruları takip edin." },
-    { "topic": "bayilik-veren-kaydi", "title": "Bayilik veren profili", "text": "Bayilik veren olarak kayıt adımlarını görün." },
-    { "topic": "firma-bilgileri-ve-dogrulama", "title": "Firma bilgilerinizi doğrulayın", "text": "Şirket profilinizi ve belgelerinizi tamamlayın." }
+    {
+      "topic": "basvuru-yonetimi",
+      "title": "Başvuruları yönetin",
+      "text": "Adaylardan gelen başvuruları takip edin."
+    },
+    {
+      "topic": "bayilik-veren-kaydi",
+      "title": "Bayilik veren profili",
+      "text": "Bayilik veren olarak kayıt adımlarını görün."
+    },
+    {
+      "topic": "firma-bilgileri-ve-dogrulama",
+      "title": "Firma bilgilerinizi doğrulayın",
+      "text": "Şirket profilinizi ve belgelerinizi tamamlayın."
+    }
   ],
   "faq": [
-    { "question": "İlanda hangi bilgiler görünür?", "answer": "İlanda görünen bilgilerin tamamı **İşletme detayları** sayfasından gelir. Marka adı ilanın başlığı olur; kategoriler ve toplam yatırım tutarı ilan sayfasının en üstünde yer alır." },
-    { "question": "Taslak ilanı adaylar görebilir mi?", "answer": "Hayır. Taslak ilan, bayilik ilanları arasında adaylara görünmez. **İlanı yayınla** düğmesine bastığınızda durum Yayında olur." },
-    { "question": "İlanı yayından kaldırabilir miyim?", "answer": "Evet. **Bayilik işlemleri** sayfasındaki **İlanı yayından kaldır** düğmesi ilanı yeniden taslağa alır." },
-    { "question": "Bilgilerimi sonradan değiştirebilir miyim?", "answer": "Evet. **İşletme detayları** sayfasında bilgileri güncelleyip **Profil bilgilerini kaydet** düğmesine basın." },
-    { "question": "Ciro payı almıyorsam ne yazmalıyım?", "answer": "Ciro payı alanına sıfır yazabilirsiniz." }
+    {
+      "question": "İlanda hangi bilgiler görünür?",
+      "answer": "İlanda görünen bilgilerin tamamı **İşletme detayları** sayfasından gelir. Marka adı ilanın başlığı olur; kategoriler ve toplam yatırım tutarı ilan sayfasının en üstünde yer alır."
+    },
+    {
+      "question": "Taslak ilanı adaylar görebilir mi?",
+      "answer": "Hayır. Taslak ilan, bayilik ilanları arasında adaylara görünmez. **İlanı yayınla** düğmesine tıkladığınızda durum Yayında olur."
+    },
+    {
+      "question": "İlanı yayından kaldırabilir miyim?",
+      "answer": "Evet. **Bayilik işlemleri** sayfasındaki **İlanı yayından kaldır** düğmesi ilanı yeniden taslağa alır."
+    },
+    {
+      "question": "Bilgilerimi sonradan değiştirebilir miyim?",
+      "answer": "Evet. **İşletme detayları** sayfasında bilgileri güncelleyip **Profil bilgilerini kaydet** düğmesine tıklayın."
+    },
+    {
+      "question": "Ciro payı almıyorsam ne yazmalıyım?",
+      "answer": "Ciro payı alanına sıfır yazabilirsiniz."
+    }
   ],
   "cta": {
     "title": "Bayilik ilanınızı hazırlayın",

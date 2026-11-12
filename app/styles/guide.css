@@ -2,4 +2,24 @@
 @reference "./theme.css";
 @import "tailwindcss/utilities.css" layer(utilities) source(none);
 
+/*
+ * HepTicaret navy, taken from the storefront homepage: hero slides (#102d40 → #173f53), the supplier
+ * role card (#184e77) and the text on green buttons (#102d40). Filled dark surfaces in the guide use it;
+ * body text stays ink (#141e2c), as on the storefront.
+ */
+@theme inline {
+  --color-navy-950: #0b132b;
+  --color-navy-900: #102d40;
+  --color-navy-800: #173f53;
+  --color-navy-700: #184e77;
+}
+
+/* This entry emits utilities only, not the theme layer, so declare the variables for arbitrary values such as gradients. */
+:root {
+  --color-navy-950: #0b132b;
+  --color-navy-900: #102d40;
+  --color-navy-800: #173f53;
+  --color-navy-700: #184e77;
+}
+
 @source "../features/guide";

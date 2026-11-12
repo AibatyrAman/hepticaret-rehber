@@ -3,20 +3,50 @@
   "summary": "Franchise ilanınızın bilgilerini girin, ilanı yayınlayın ve adayların ilanınızı nasıl gördüğünü kontrol edin.",
   "lead": "Marka bilgilerinizi ve mali koşullarınızı girin, ilanınızı yayınlayın. Bu rehberin sonunda adayların ilanınızı hem ilan sayfasında hem de listede nasıl gördüğünü bileceksiniz.",
   "facts": [
-    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
-    { "icon": "building", "label": "Yer", "value": "Bayilik işlemleri" },
-    { "icon": "chart", "label": "Sonuç", "value": "İlanınız yayında" }
+    {
+      "icon": "clock",
+      "label": "Süre",
+      "value": "Birkaç dakika"
+    },
+    {
+      "icon": "building",
+      "label": "Nerede",
+      "value": "Bayilik işlemleri sayfası"
+    },
+    {
+      "icon": "chart",
+      "label": "Sonuç",
+      "value": "İlanınız yayında"
+    }
   ],
   "flow": {
     "title": "İlanınız 5 adımda yayında ve adaylara görünür",
     "steps": [
-      { "target": "adim-1", "label": "Bilgileri girin" },
-      { "target": "adim-2", "label": "Kaydedin" },
-      { "target": "adim-3", "label": "İlanı yayınlayın" },
-      { "target": "adim-4", "label": "İlan sayfasını kontrol edin" },
-      { "target": "adim-5", "label": "Listede görün" }
+      {
+        "target": "adim-1",
+        "label": "Bilgileri girin"
+      },
+      {
+        "target": "adim-2",
+        "label": "Kaydedin"
+      },
+      {
+        "target": "adim-3",
+        "label": "İlanı yayınlayın"
+      },
+      {
+        "target": "adim-4",
+        "label": "İlan sayfasını kontrol edin"
+      },
+      {
+        "target": "adim-5",
+        "label": "Listede görün"
+      }
     ],
-    "result": { "target": "sonra", "label": "İlanı yönetin" }
+    "result": {
+      "target": "sonra",
+      "label": "İlanı yönetin"
+    }
   },
   "sections": [
     {
@@ -24,12 +54,31 @@
       "step": 1,
       "title": "İşletme detaylarını doldurun",
       "blocks": [
-        { "type": "paragraph", "text": "Adayların ilanda göreceği bilgileri girmek için **Bayilik işlemleri** sayfasındaki [[İşletme detayları]] bağlantısına tıklayın. Önce **Marka adı** alanına adayların tanıdığı ve arattığı marka adını yazın. Bu ad ilanınızın başlığı olur." },
-        { "type": "image", "image": { "src": "adim-1-marka.webp", "alt": "İşletme detayları sayfasında Marka adı alanı işaretli", "width": 1600, "height": 271 } },
-        { "type": "paragraph", "text": "Sayfanın devamındaki **İletişim ve fırsat detayları** alanında franchise koşullarınızı girin." },
+        {
+          "type": "paragraph",
+          "text": "Adayların ilanda göreceği bilgileri girmek için **Bayilik işlemleri** sayfasındaki [[İşletme detayları]] bağlantısına tıklayın. Önce **Marka adı** alanına adayların tanıdığı ve arattığı marka adını yazın. Bu ad ilanınızın başlığı olur."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "adim-1-marka.webp",
+            "alt": "İşletme detayları sayfasında Marka adı alanı işaretli",
+            "width": 1600,
+            "height": 271
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayfanın devamındaki **İletişim ve fırsat detayları** alanında franchise koşullarınızı girin."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-2-bilgiler.webp", "alt": "Franchise koşulları alanları, numaralı", "width": 1600, "height": 735 },
+          "image": {
+            "src": "adim-2-bilgiler.webp",
+            "alt": "Franchise koşulları alanları, numaralı",
+            "width": 1600,
+            "height": 735
+          },
           "fields": [
             "**Franchise kategorisi ve alt kategori** — İlanınızın doğru sektörde listelenmesini ve ilgili adaylara ulaşmasını sağlar.",
             "**İsim hakkı bedeli** — Markanızı kullanma hakkı karşılığında adaydan aldığınız giriş bedeli. Türk lirası olarak girin.",
@@ -46,12 +95,20 @@
       "step": 2,
       "title": "Görselleri ekleyin ve kaydedin",
       "blocks": [
-        { "type": "paragraph", "text": "Sayfanın altındaki **Görseller** alanından şirket logonuzu, kapak fotoğrafınızı ve galeri fotoğraflarını ekleyebilirsiniz. Şubelerinizden gerçek fotoğraflar, adayların markanızı tanımasına yardımcı olur." },
+        {
+          "type": "paragraph",
+          "text": "Sayfanın altındaki **Görseller** alanından şirket logonuzu, kapak fotoğrafınızı ve galeri fotoğraflarını ekleyebilirsiniz. Şubelerinizden gerçek fotoğraflar, adayların markanızı tanımasına yardımcı olur."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-3-kaydet.webp", "alt": "Profil bilgilerini kaydet düğmesi ve Görseller alanı", "width": 1600, "height": 686 },
+          "image": {
+            "src": "adim-3-kaydet.webp",
+            "alt": "Profil bilgilerini kaydet düğmesi ve Görseller alanı",
+            "width": 1600,
+            "height": 686
+          },
           "fields": [
-            "Bilgileri kontrol edip [[Profil bilgilerini kaydet]] düğmesine basın. **İşletme detayları kaydedildi** mesajını gördüğünüzde bilgileriniz ilanınızda kullanılır."
+            "Bilgileri kontrol edip [[Profil bilgilerini kaydet]] düğmesine tıklayın. **İşletme detayları kaydedildi** mesajını gördüğünüzde bilgileriniz ilanınızda kullanılır."
           ]
         }
       ]
@@ -61,19 +118,35 @@
       "step": 3,
       "title": "İlanı yayınlayın",
       "blocks": [
-        { "type": "paragraph", "text": "**Bayilik işlemleri** sayfasına dönün. **İlan** sekmesinde ilanınız **Taslak** olarak görünür. Taslak ilan henüz adaylara açık değildir." },
+        {
+          "type": "paragraph",
+          "text": "**Bayilik işlemleri** sayfasına dönün. **İlan** sekmesinde ilanınız **Taslak** olarak görünür. Taslak ilan henüz adaylara açık değildir."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-4-taslak.webp", "alt": "İlan sekmesinde Taslak durumu ve İlanı yayınla düğmesi", "width": 1600, "height": 356 },
+          "image": {
+            "src": "adim-4-taslak.webp",
+            "alt": "İlan sekmesinde Taslak durumu ve İlanı yayınla düğmesi",
+            "width": 1600,
+            "height": 356
+          },
           "fields": [
             "**Durum** — İlanınız yayınlanana kadar Taslak görünür.",
-            "[[İlanı yayınla]] — Düğmeye basın."
+            "[[İlanı yayınla]] — Düğmeye tıklayın."
           ]
         },
-        { "type": "paragraph", "text": "Durum **Yayında** olarak değişir ve ilanınız adaylara açılır." },
+        {
+          "type": "paragraph",
+          "text": "Durum **Yayında** olarak değişir ve ilanınız adaylara açılır."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-5-yayinda.webp", "alt": "İlan sekmesinde Yayında durumu", "width": 1600, "height": 437 },
+          "image": {
+            "src": "adim-5-yayinda.webp",
+            "alt": "İlan sekmesinde Yayında durumu",
+            "width": 1600,
+            "height": 437
+          },
           "fields": [
             "**Durum** — İlanınız artık Yayında.",
             "[[İlanı yayından kaldır]] — İlanı dilediğiniz zaman yayından kaldırıp yeniden yayınlayabilirsiniz."
@@ -88,7 +161,12 @@
       "blocks": [
         {
           "type": "figure",
-          "image": { "src": "adim-6-ilan.webp", "alt": "Adayların gördüğü franchise ilan sayfası, numaralı", "width": 1600, "height": 361 },
+          "image": {
+            "src": "adim-6-ilan.webp",
+            "alt": "Adayların gördüğü franchise ilan sayfası, numaralı",
+            "width": 1600,
+            "height": 361
+          },
           "fields": [
             "**Marka adı** — İlanınızın başlığı.",
             "**Kategori** — Seçtiğiniz franchise kategorisi ve alt kategorisi.",
@@ -103,10 +181,18 @@
       "step": 5,
       "title": "Listede nasıl göründüğünü görün",
       "blocks": [
-        { "type": "paragraph", "text": "**Bayilikler** sayfasında **Fırsat Türü** olarak **Franchise** seçeneğini işaretleyen adaylar ilanınızı listede görür." },
+        {
+          "type": "paragraph",
+          "text": "**Bayilikler** sayfasında **Fırsat Türü** olarak **Franchise** seçeneğini işaretleyen adaylar ilanınızı listede görür."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-7-liste.webp", "alt": "Bayilikler sayfasında Franchise filtresi ve ilan kartı", "width": 1600, "height": 868 },
+          "image": {
+            "src": "adim-7-liste.webp",
+            "alt": "Bayilikler sayfasında Franchise filtresi ve ilan kartı",
+            "width": 1600,
+            "height": 868
+          },
           "fields": [
             "**Fırsat Türü: Franchise** — Bu filtreyle franchise ilanları listelenir.",
             "**İlan kartı** — Yatırım bütçesi, isim hakkı ve geri dönüş süresi bir bakışta yer alır."
@@ -119,20 +205,47 @@
       "done": true,
       "title": "Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "İlanınız yayında. Bilgilerinizi dilediğiniz zaman **İşletme detayları** sayfasından güncelleyebilir, ilanı **Bayilik işlemleri** sayfasından yayından kaldırıp yeniden yayınlayabilirsiniz. Adaylardan gelen başvurular aynı sayfadaki **Başvurular** sekmesinde toplanır; ayrıntılar için [Başvuru yönetimi](topic:basvuru-yonetimi) konusuna bakın." }
+        {
+          "type": "paragraph",
+          "text": "İlanınız yayında. Bilgilerinizi dilediğiniz zaman **İşletme detayları** sayfasından güncelleyebilir, ilanı **Bayilik işlemleri** sayfasından yayından kaldırıp yeniden yayınlayabilirsiniz. Adaylardan gelen başvurular aynı sayfadaki **Başvurular** sekmesinde toplanır; ayrıntılar için [Başvuru yönetimi](topic:basvuru-yonetimi) konusuna bakın."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "basvuru-yonetimi", "title": "Başvuruları yönetin", "text": "Adaylardan gelen başvuruları takip edin." },
-    { "topic": "bayilik-ve-franchise-basvurusu", "title": "Adayın gözünden başvuru", "text": "Adayların fırsatları nasıl bulup başvurduğunu görün." },
-    { "topic": "franchise-veren-kaydi", "title": "Franchise veren kaydı", "text": "Marka profilinizi nasıl açacağınızı hatırlayın." }
+    {
+      "topic": "basvuru-yonetimi",
+      "title": "Başvuruları yönetin",
+      "text": "Adaylardan gelen başvuruları takip edin."
+    },
+    {
+      "topic": "bayilik-ve-franchise-basvurusu",
+      "title": "Adayın gözünden başvuru",
+      "text": "Adayların fırsatları nasıl bulup başvurduğunu görün."
+    },
+    {
+      "topic": "franchise-veren-kaydi",
+      "title": "Franchise veren kaydı",
+      "text": "Marka profilinizi nasıl açacağınızı hatırlayın."
+    }
   ],
   "faq": [
-    { "question": "İlanım ne zaman adaylara görünür?", "answer": "**İlanı yayınla** düğmesine bastığınızda durum Yayında olur ve ilanınız adaylara açılır. Taslak ilan adaylara görünmez." },
-    { "question": "İlanı geçici olarak kapatabilir miyim?", "answer": "Evet. **Bayilik işlemleri** sayfasında **İlanı yayından kaldır** düğmesini kullanın; dilediğinizde yeniden yayınlayabilirsiniz." },
-    { "question": "Bilgilerimi sonradan değiştirebilir miyim?", "answer": "Evet. **İşletme detayları** sayfasından bilgileri güncelleyip **Profil bilgilerini kaydet** düğmesine basın." },
-    { "question": "Ciro payını nasıl yazmalıyım?", "answer": "Yüzde işaretini yazmadan yalnızca sayıyı girin." }
+    {
+      "question": "İlanım ne zaman adaylara görünür?",
+      "answer": "**İlanı yayınla** düğmesine tıkladığınızda durum Yayında olur ve ilanınız adaylara açılır. Taslak ilan adaylara görünmez."
+    },
+    {
+      "question": "İlanı geçici olarak kapatabilir miyim?",
+      "answer": "Evet. **Bayilik işlemleri** sayfasında **İlanı yayından kaldır** düğmesini kullanın; dilediğinizde yeniden yayınlayabilirsiniz."
+    },
+    {
+      "question": "Bilgilerimi sonradan değiştirebilir miyim?",
+      "answer": "Evet. **İşletme detayları** sayfasından bilgileri güncelleyip **Profil bilgilerini kaydet** düğmesine tıklayın."
+    },
+    {
+      "question": "Ciro payını nasıl yazmalıyım?",
+      "answer": "Yüzde işaretini yazmadan yalnızca sayıyı girin."
+    }
   ],
   "cta": {
     "title": "İlanınızı yönetin",

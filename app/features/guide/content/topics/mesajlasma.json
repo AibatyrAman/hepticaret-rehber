@@ -3,20 +3,50 @@
   "summary": "Onaylanan teklifte karşı tarafla teklif penceresinden yazışın, yeni mesajları Teklifler ve Bildirimler sayfalarından takip edin.",
   "lead": "Ayrı bir gelen kutusu yoktur. Yazışmalar her teklifin kendi penceresinde tutulur. Bu rehberde mesajlaşmanın nasıl açıldığını, nasıl yazacağınızı ve yeni mesajlardan nasıl haberdar olacağınızı görürsünüz.",
   "facts": [
-    { "icon": "clock", "label": "Süre", "value": "Birkaç dakika" },
-    { "icon": "wallet", "label": "Ücret", "value": "Yazışma teklifin içinde" },
-    { "icon": "building", "label": "Sonuç", "value": "Karşı tarafla açık iletişim" }
+    {
+      "icon": "message",
+      "label": "Nerede",
+      "value": "Her teklifin kendi penceresi"
+    },
+    {
+      "icon": "file",
+      "label": "Gerekenler",
+      "value": "Karşı teklif ya da onaylı teklif"
+    },
+    {
+      "icon": "check",
+      "label": "Sonuç",
+      "value": "Karşı tarafla açık iletişim"
+    }
   ],
   "flow": {
     "title": "Mesajlaşma 5 adımda işler",
     "steps": [
-      { "target": "adim-1", "label": "Rozeti görün" },
-      { "target": "adim-2", "label": "Teklifi açın" },
-      { "target": "adim-3", "label": "Geçmişe bakın" },
-      { "target": "adim-4", "label": "Yazıp gönderin" },
-      { "target": "adim-5", "label": "Bildirimleri izleyin" }
+      {
+        "target": "adim-1",
+        "label": "Rozeti görün"
+      },
+      {
+        "target": "adim-2",
+        "label": "Teklifi açın"
+      },
+      {
+        "target": "adim-3",
+        "label": "Geçmişe bakın"
+      },
+      {
+        "target": "adim-4",
+        "label": "Yazıp gönderin"
+      },
+      {
+        "target": "adim-5",
+        "label": "Bildirimleri izleyin"
+      }
     ],
-    "result": { "target": "sonra", "label": "Yazışma devam eder" }
+    "result": {
+      "target": "sonra",
+      "label": "Yazışma devam eder"
+    }
   },
   "sections": [
     {
@@ -26,9 +56,18 @@
         {
           "type": "checklist",
           "items": [
-            { "title": "Mesajlaşma ne zaman açılır?", "text": "Teklife karşı teklif geldiğinde ya da teklif onaylandığında." },
-            { "title": "Teklif Alın türündeki teklifler.", "text": "Karşı teklif gelene kadar yalnızca ürün sahibi yazabilir." },
-            { "title": "İletişim bilgileri.", "text": "Onaydan önce telefon ve e-posta paylaşılamaz. Teklif onaylanınca onaylayan tarafın bilgileri sohbete otomatik eklenir." }
+            {
+              "title": "Mesajlaşma ne zaman açılır?",
+              "text": "Teklife karşı teklif geldiğinde ya da teklif onaylandığında."
+            },
+            {
+              "title": "Teklif Alın türündeki teklifler.",
+              "text": "Karşı teklif gelene kadar yalnızca ürün sahibi yazabilir."
+            },
+            {
+              "title": "İletişim bilgileri.",
+              "text": "Onaydan önce telefon ve e-posta paylaşılamaz. Teklif onaylanınca onaylayan tarafın bilgileri sohbete otomatik eklenir."
+            }
           ]
         }
       ]
@@ -38,11 +77,21 @@
       "step": 1,
       "title": "Okunmamış mesaj rozetine bakın",
       "blocks": [
-        { "type": "paragraph", "text": "**Teklifler** sayfasında yazışmalar teklif kartlarının içindedir. Sayfanın sağ üstündeki rozet kaç okunmamış mesajınız olduğunu gösterir." },
+        {
+          "type": "paragraph",
+          "text": "**Teklifler** sayfasında yazışmalar teklif kartlarının içindedir. Sayfanın sağ üstündeki rozet kaç okunmamış mesajınız olduğunu gösterir."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-1-rozet.webp", "alt": "Teklifler sayfasında okunmamış mesaj rozeti", "width": 1600, "height": 348 },
-          "fields": ["**Okunmamış mesaj** — Henüz okumadığınız mesajların sayısı."]
+          "image": {
+            "src": "adim-1-rozet.webp",
+            "alt": "Teklifler sayfasında okunmamış mesaj rozeti",
+            "width": 1600,
+            "height": 348
+          },
+          "fields": [
+            "**Okunmamış mesaj** — Henüz okumadığınız mesajların sayısı."
+          ]
         }
       ]
     },
@@ -51,16 +100,28 @@
       "step": 2,
       "title": "Teklifin penceresini açın",
       "blocks": [
-        { "type": "paragraph", "text": "Yazışmak istediğiniz teklifin kartında aşağıdaki düğmelerden birine tıklayın." },
+        {
+          "type": "paragraph",
+          "text": "Yazışmak istediğiniz teklifin kartında aşağıdaki düğmelerden birine tıklayın."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-2-detay.webp", "alt": "Teklif kartında Detay ve Mesajlar düğmeleri", "width": 1600, "height": 294 },
+          "image": {
+            "src": "adim-2-detay.webp",
+            "alt": "Teklif kartında Detay ve Mesajlar düğmeleri",
+            "width": 1600,
+            "height": 294
+          },
           "fields": [
             "[[Detay]] — Teklif penceresini açar.",
             "[[Mesajlar]] — Aynı pencereyi açar. Üstündeki sayı, okunmamış mesajlarınızdır."
           ]
         },
-        { "type": "note", "tone": "info", "text": "Onaylanan tekliflerde iki taraf da yazabilir." }
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Onaylanan tekliflerde iki taraf da yazabilir."
+        }
       ]
     },
     {
@@ -68,11 +129,21 @@
       "step": 3,
       "title": "Teklif Geçmişi'ne göz atın",
       "blocks": [
-        { "type": "paragraph", "text": "Pencerenin üst kısmında pazarlığın her adımı sırayla yer alır. Sohbet bunun hemen altındaki **Pazarlık ve İletişim** alanındadır." },
+        {
+          "type": "paragraph",
+          "text": "Pencerenin üst kısmında pazarlığın her adımı sırayla yer alır. Sohbet bunun hemen altındaki **Pazarlık ve İletişim** alanındadır."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-3-gecmis.webp", "alt": "Teklif penceresinde Teklif Geçmişi", "width": 1344, "height": 1460 },
-          "fields": ["**Teklif Geçmişi** — İlk teklif, karşı teklif ve onay adımları."]
+          "image": {
+            "src": "adim-3-gecmis.webp",
+            "alt": "Teklif penceresinde Teklif Geçmişi",
+            "width": 1344,
+            "height": 1460
+          },
+          "fields": [
+            "**Teklif Geçmişi** — İlk teklif, karşı teklif ve onay adımları."
+          ]
         }
       ]
     },
@@ -83,15 +154,27 @@
       "blocks": [
         {
           "type": "figure",
-          "image": { "src": "adim-4-sohbet.webp", "alt": "Pazarlık ve İletişim alanında sohbet ve mesaj kutusu", "width": 1344, "height": 1460 },
+          "image": {
+            "src": "adim-4-sohbet.webp",
+            "alt": "Pazarlık ve İletişim alanında sohbet ve mesaj kutusu",
+            "width": 1344,
+            "height": 1460
+          },
           "fields": [
             "**Karşı tarafın mesajı** — Solda gri balonda görünür.",
             "**Sizin mesajınız** — Sağda mavi balonda görünür.",
-            "**Mesajınızı yazın** — Mesajı buraya yazın. Göndermek için Enter tuşuna ya da yanındaki gönder simgesine basın. Alt satıra geçmek için Shift ile Enter'a birlikte basın."
+            "**Mesajınızı yazın** — Mesajı buraya yazın. Göndermek için Enter tuşuna basın ya da yanındaki gönder simgesine tıklayın. Alt satıra geçmek için Shift ile Enter'a birlikte basın."
           ]
         },
-        { "type": "note", "tone": "tip", "text": "**Kısa ve net yazın.** Teslimat adresi, sevkiyat tarihi ve belgeler gibi konuları açıkça belirtmek yanlış anlaşılmayı önler ve işi hızlandırır." },
-        { "type": "paragraph", "text": "İşiniz bitince [[Kapat]] düğmesiyle pencereyi kapatabilirsiniz. Karşı taraf yanıt verdiğinde size bildirim gelir." }
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Kısa ve net yazın.** Teslimat adresi, sevkiyat tarihi ve belgeler gibi konuları açıkça belirtmek yanlış anlaşılmayı önler ve işi hızlandırır."
+        },
+        {
+          "type": "paragraph",
+          "text": "İşiniz bitince [[Kapat]] düğmesiyle pencereyi kapatabilirsiniz. Karşı taraf yanıt verdiğinde size bildirim gelir."
+        }
       ]
     },
     {
@@ -99,10 +182,18 @@
       "step": 5,
       "title": "Yeni mesajları Bildirimler'den izleyin",
       "blocks": [
-        { "type": "paragraph", "text": "Yeni mesajlar sol menüdeki **Bildirimler** sayfasında **Yeni Mesaj** başlığıyla listelenir." },
+        {
+          "type": "paragraph",
+          "text": "Yeni mesajlar sol menüdeki **Bildirimler** sayfasında **Yeni Mesaj** başlığıyla listelenir."
+        },
         {
           "type": "figure",
-          "image": { "src": "adim-5-bildirim.webp", "alt": "Bildirimler sayfasında Yeni Mesaj bildirimi", "width": 1600, "height": 296 },
+          "image": {
+            "src": "adim-5-bildirim.webp",
+            "alt": "Bildirimler sayfasında Yeni Mesaj bildirimi",
+            "width": 1600,
+            "height": 296
+          },
           "fields": [
             "**Yeni Mesaj** — Karşı tarafın size mesaj gönderdiğini bildirir.",
             "**Koyu nokta** — Bildirimin henüz okunmadığını gösterir.",
@@ -116,19 +207,42 @@
       "done": true,
       "title": "Sırada ne var?",
       "blocks": [
-        { "type": "paragraph", "text": "Bildirime tıkladığınızda teklifin penceresi açılır. Yanıtı sohbetin sonunda okuyup hemen cevap yazabilirsiniz. Konuşma kaldığı yerden devam eder ve tüm yazışmalar teklifin içinde saklı kalır." }
+        {
+          "type": "paragraph",
+          "text": "Bildirime tıkladığınızda teklifin penceresi açılır. Yanıtı sohbetin sonunda okuyup hemen cevap yazabilirsiniz. Konuşma kaldığı yerden devam eder ve tüm yazışmalar teklifin içinde saklı kalır."
+        }
       ]
     }
   ],
   "next": [
-    { "topic": "teklif-onaylama", "title": "Teklifi onaylayın", "text": "Karşı teklifi onaylayarak anlaşmaya varın." },
-    { "topic": "odeme-ve-teslimat-kosullari", "title": "Ödeme ve teslimat koşulları", "text": "Koşulları teklif içinde netleştirin." }
+    {
+      "topic": "teklif-onaylama",
+      "title": "Teklifi onaylayın",
+      "text": "Karşı teklifi onaylayarak anlaşmaya varın."
+    },
+    {
+      "topic": "odeme-ve-teslimat-kosullari",
+      "title": "Ödeme ve teslimat koşulları",
+      "text": "Koşulları teklif içinde netleştirin."
+    }
   ],
   "faq": [
-    { "question": "Ayrı bir mesaj kutusu var mı?", "answer": "Hayır. Yazışmalar her teklifin kendi penceresinde tutulur. Okunmamış mesaj sayısını Teklifler sayfasının sağ üstünden görebilirsiniz." },
-    { "question": "Mesajlaşma ne zaman açılır?", "answer": "Teklife karşı teklif geldiğinde ya da teklif onaylandığında. Teklif Alın türündeki tekliflerde karşı teklif gelene kadar yalnızca ürün sahibi yazabilir." },
-    { "question": "Telefon ve e-posta bilgilerimi paylaşabilir miyim?", "answer": "Onaydan önce paylaşılamaz. Teklif onaylanınca onaylayan tarafın iletişim bilgileri sohbete otomatik eklenir." },
-    { "question": "Mesajı nasıl gönderirim?", "answer": "Enter tuşuna ya da yanındaki gönder simgesine basın. Alt satıra geçmek için Shift ile Enter'a birlikte basın." }
+    {
+      "question": "Ayrı bir mesaj kutusu var mı?",
+      "answer": "Hayır. Yazışmalar her teklifin kendi penceresinde tutulur. Okunmamış mesaj sayısını Teklifler sayfasının sağ üstünden görebilirsiniz."
+    },
+    {
+      "question": "Mesajlaşma ne zaman açılır?",
+      "answer": "Teklife karşı teklif geldiğinde ya da teklif onaylandığında. Teklif Alın türündeki tekliflerde karşı teklif gelene kadar yalnızca ürün sahibi yazabilir."
+    },
+    {
+      "question": "Telefon ve e-posta bilgilerimi paylaşabilir miyim?",
+      "answer": "Onaydan önce paylaşılamaz. Teklif onaylanınca onaylayan tarafın iletişim bilgileri sohbete otomatik eklenir."
+    },
+    {
+      "question": "Mesajı nasıl gönderirim?",
+      "answer": "Enter tuşuna basın ya da yanındaki gönder simgesine tıklayın. Alt satıra geçmek için Shift ile Enter'a birlikte basın."
+    }
   ],
   "cta": {
     "title": "Yazışmalarınıza göz atın",

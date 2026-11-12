@@ -6,16 +6,26 @@
 
 export type GuideGroup = { id: string; title: string };
 
+/** Ids match the storefront's footer links, e.g. /rehber?role=tedarikci. */
+export const GUIDE_ROLE_IDS = ["tedarikci", "alici", "bayilik-veren", "girisimci", "bayilik-alan"] as const;
+export type GuideRoleId = (typeof GUIDE_ROLE_IDS)[number];
+export type GuideRole = { id: GuideRoleId; title: string; description: string };
+
 export type GuideTopic = {
   slug: string;
   group: string;
+  /** Who the topic is for; drives the /rehber role filter and previous/next links. */
+  roles: GuideRoleId[];
   shortTitle: string;
   title: string;
-  videoDuration: string;
+  /** Date the content and screenshots were last checked against the live site (YYYY-MM-DD). */
+  updatedAt: string;
+  /** m:ss, required only when videoUrl is set. */
+  videoDuration?: string;
   videoUrl: string | null;
 };
 
-export type GuideRegistry = { groups: GuideGroup[]; topics: GuideTopic[] };
+export type GuideRegistry = { roles: GuideRole[]; groups: GuideGroup[]; topics: GuideTopic[] };
 
 export const GUIDE_FACT_ICONS = [
   "clock", "wallet", "check", "user", "building", "file", "package", "search",
@@ -58,10 +68,12 @@ export type GuideTopicContent = {
   cta: { title: string; text: string; label: string; href: string };
 };
 
-export type GuideNavGroup = GuideGroup & { topics: Pick<GuideTopic, "slug" | "shortTitle">[] };
+export type GuideNavGroup = GuideGroup & { topics: Pick<GuideTopic, "slug" | "shortTitle" | "title" | "roles">[] };
 
 export type GuideTopicLoaderData = {
   topic: GuideTopic;
+  /** Titles of topic.roles, or empty when the topic is for every role. */
+  audience: string[];
   group: GuideGroup;
   content: GuideTopicContent;
   nav: GuideNavGroup[];

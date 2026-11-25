@@ -1,7 +1,7 @@
 {
   "slug": "hesap-ve-guvenlik",
   "summary": "Hesap ve güvenlik sayfasında adınızı güncelleyin, e-posta adresinizi ve şifrenizi değiştirin, oturumunuzu güvenle kapatın.",
-  "lead": "Hesap bilgileriniz tek sayfada toplanır. Adınızı güncelleyebilir, e-posta adresinizi ve şifrenizi değiştirebilir, işiniz bitince oturumunuzu güvenle kapatabilirsiniz.",
+  "lead": "Hesap bilgileriniz tek sayfada toplanır. Adınızı güncelleyebilir, e-posta adresinizi ve şifrenizi değiştirebilir, gerekirse aktif profilinizi kapatabilir, işiniz bitince oturumunuzu güvenle kapatabilirsiniz.",
   "facts": [
     {
       "icon": "clock",
@@ -56,7 +56,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sol menüdeki **Hesap ve güvenlik** bağlantısına tıklayın. Sayfanın en üstünde **Temel bilgiler** kartı yer alır; hemen altında e-posta ve şifre ayarları bulunur."
+          "text": "Sol menüde **Hesap** altındaki **Hesap ve güvenlik** bağlantısına tıklayın. Sayfanın üstünde **Temel bilgiler** kartı yer alır; altında e-posta ve şifre ayarları bulunur."
         },
         {
           "type": "figure",
@@ -68,8 +68,14 @@
           },
           "fields": [
             "**E-posta adresi, Ad soyad, Telefon** — Hesabınızda kayıtlı bilgileriniz.",
-            "[[Düzenle]] — Adınızı, soyadınızı ya da telefonunuzu güncellemek için tıklayın."
+            "[[Düzenle]] — Adınızı, soyadınızı ya da telefonunuzu güncellemek için tıklayın.",
+            "**Temel hesap doğrulandı** — Hesabınızın doğrulandığını gösterir."
           ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Hesabınız doğrulanmamışsa sayfanın en üstünde **Temel hesap doğrulamanız bekliyor** uyarısı ve [[Şimdi doğrula]] düğmesi görünür. Ticari bir iş profili başlatmak için bu doğrulamayı tamamlayın."
         }
       ]
     },
@@ -80,7 +86,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "[[Düzenle]] düğmesine tıklayınca kart bir forma dönüşür. Değişikliği yapıp [[Kaydet]] düğmesine tıklayın. Vazgeçerseniz [[İptal]] ile çıkabilirsiniz."
+          "text": "[[Düzenle]] düğmesine tıklayınca kart bir forma dönüşür. Değişikliği yapıp [[Kaydet]] düğmesine tıklayın; Ad, Soyad ve Telefon alanlarının üçü de zorunludur. Vazgeçerseniz [[İptal]] ile çıkabilirsiniz."
         },
         {
           "type": "figure",
@@ -105,7 +111,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "**E-posta adresini değiştir** kartında [[E-postayı değiştir]] düğmesine tıklayın. Değişiklik iki adımda yapılır: önce hesabın size ait olduğunu onaylarsınız, sonra yeni adresinizi doğrularsınız."
+          "text": "**E-posta adresini değiştir** kartında [[E-postayı değiştir]] düğmesine tıklayın. Değişiklik iki adımda yapılır: önce hesabın size ait olduğunu onaylarsınız (**1. Hesap sahipliğini onayla**), sonra yeni adresinizi doğrularsınız (**2. Yeni e-postayı doğrula**)."
         },
         {
           "type": "figure",
@@ -118,13 +124,17 @@
           "fields": [
             "**Yeni e-posta adresi** — Kullanmak istediğiniz adresi yazın.",
             "**Hesap sahipliğini nasıl onaylamak istersiniz?** — Onay kodunun mevcut e-postanıza ya da önceden doğrulanmış telefonunuza gönderilmesini seçin.",
-            "[[Onay kodu gönder]] düğmesine tıklayın. Ardından yeni adresinize ayrı bir kod gelir; onu da girersiniz."
+            "[[Onay kodu gönder]] düğmesine tıklayın ve gelen kodu **Altı haneli kod** alanına girin."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sahiplik onaylanınca [[Yeni e-postaya kod gönder]] düğmesine tıklayın; yeni adresinize ayrı bir kod gelir. Bu kodu girip [[Doğrula ve e-postayı değiştir]] düğmesine tıklayın. Vazgeçerseniz [[Değişikliği iptal et ve yeniden başla]] bağlantısına tıklayın; e-postanız değişmez."
         },
         {
           "type": "note",
           "tone": "info",
-          "text": "Her iki adım tamamlanana kadar **mevcut e-postanız** kullanılmaya devam eder. Telefonla onay için hesabınızda önceden doğrulanmış ve başka hesaplarla paylaşılmayan bir telefon bulunmalıdır. Her iki yönteme de erişemiyorsanız formdaki destek bağlantısını kullanabilirsiniz; ayrıntı için [destek rehberine](topic:destek) bakın."
+          "text": "Her iki adım tamamlanana kadar **mevcut e-postanız** kullanılmaya devam eder. Değişiklik tamamlanınca bu cihazdaki oturumunuz açık kalır, diğer cihazlardaki oturumlarınız kapatılır. Telefonla onay için hesabınızda önceden doğrulanmış ve başka hesaplarla paylaşılmayan bir telefon bulunmalıdır. Her iki yönteme de erişemiyorsanız formdaki **Destek ile iletişime geçin** bağlantısıyla İletişim sayfasına ulaşabilirsiniz."
         }
       ]
     },
@@ -147,8 +157,8 @@
           },
           "fields": [
             "**Mevcut şifre** — Şu an kullandığınız şifre.",
-            "**Yeni şifre, Şifre tekrar** — Yeni şifreyi iki kez yazın; böylece yazım hatası olmaz.",
-            "**Şifre gücü** — Şifre en az 8 karakter olmalı; yaygın ya da tek karakterin tekrarından oluşan şifreler kullanılamaz. Daha güçlü bir şifre için 12 veya daha fazla karakter ve farklı kelimeler kullanın.",
+            "**Yeni şifre, Şifre tekrar** — Yeni şifreyi iki kez yazın; böylece yazım hatası olmaz. Yeni şifre mevcut şifrenizle aynı olamaz.",
+            "**Şifre gücü** — Şifre en az 8 karakter olmalı; yaygın ya da tek karakterin tekrarından oluşan şifreler kabul edilmez. Form, daha güçlü bir şifre için 12 veya daha fazla karakter ve farklı kelimeler önerir.",
             "[[Şifreyi güncelle]] düğmesine tıklayın."
           ]
         }
@@ -194,6 +204,21 @@
       ]
     },
     {
+      "id": "profili-kapat",
+      "title": "Aktif profilinizi kapatmanız gerekirse",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sayfanın en altındaki **Aktif profili kapat** kartı, profil menüsünde seçili alıcı ya da satıcı profilini kapatır. Bu kart yalnızca alıcı ya da satıcı profili aktifken görünür."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Kapatılan profilin belgeleri ve sözleşmeleri devre dışı kalır, satıcı yayınları ve paket erişimi kaldırılır, oturumunuz da kapanır. Bu yüzden işlem, **Anladım ve bu profili kapatmak istiyorum.** kutusu işaretlenmeden tamamlanmaz. Vazgeçmek için [[Vazgeç]] düğmesine tıklayın."
+        }
+      ]
+    },
+    {
       "id": "sonra",
       "done": true,
       "title": "Hesabınız güncel. Sırada ne var?",
@@ -230,7 +255,7 @@
   "faq": [
     {
       "question": "Adımı ya da soyadımı nasıl değiştiririm?",
-      "answer": "**Hesap ve güvenlik** sayfasında **Temel bilgiler** kartındaki **Düzenle** düğmesine tıklayın, **Ad** ve **Soyad** alanlarını düzeltip **Kaydet** ile kaydedin."
+      "answer": "**Hesap ve güvenlik** sayfasında **Temel bilgiler** kartındaki **Düzenle** düğmesine tıklayın, **Ad** ve **Soyad** alanlarını düzeltip **Kaydet** ile kaydedin. Ad, Soyad ve Telefon alanları zorunludur."
     },
     {
       "question": "Telefon numaramı değiştirirsem ne olur?",
@@ -238,15 +263,19 @@
     },
     {
       "question": "E-posta adresimi değiştirirken eski adresim ne zaman geçersiz olur?",
-      "answer": "Hesap sahipliğini onaylamak ve yeni e-postayı doğrulamak olmak üzere iki adım vardır. Her ikisi de tamamlanana kadar mevcut e-postanız kullanılmaya devam eder."
+      "answer": "Hesap sahipliğini onaylamak ve yeni e-postayı doğrulamak olmak üzere iki adım vardır. Sahiplik onaylanınca yeni adrese kodu **Yeni e-postaya kod gönder** ile siz istersiniz. Her iki adım tamamlanana kadar mevcut e-postanız kullanılmaya devam eder; değişiklik bitince diğer cihazlardaki oturumlarınız kapatılır."
     },
     {
       "question": "Şifre için kurallar nelerdir?",
-      "answer": "Şifre en az 8 karakter olmalıdır; yaygın ya da tek karakterin tekrarından oluşan şifreler kullanılamaz. Daha güçlü bir şifre için 12 veya daha fazla karakter ve farklı kelimeler kullanın."
+      "answer": "Şifre en az 8 karakter olmalı ve mevcut şifrenizle aynı olmamalıdır; yaygın ya da tek karakterin tekrarından oluşan şifreler kabul edilmez. Form, daha güçlü bir şifre için 12 veya daha fazla karakter ve farklı kelimeler önerir."
     },
     {
       "question": "Şifremi değiştirince diğer cihazlardaki oturumlarım ne olur?",
       "answer": "Güvenliğiniz için diğer cihazlardaki açık oturumlarınız kapatılır. Şifreyi değiştirdiğiniz cihazdaki oturumunuz açık kalır."
+    },
+    {
+      "question": "Aktif profilimi kapatırsam ne olur?",
+      "answer": "Profilin belgeleri ve sözleşmeleri devre dışı kalır, satıcı yayınları ve paket erişimi kaldırılır, oturumunuz kapanır. **Aktif profili kapat** kartı yalnızca alıcı ya da satıcı profili aktifken görünür."
     }
   ],
   "cta": {

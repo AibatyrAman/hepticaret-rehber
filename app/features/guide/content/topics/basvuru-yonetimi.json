@@ -1,6 +1,6 @@
 {
   "slug": "basvuru-yonetimi",
-  "summary": "Bayilik ve franchise ilanınıza gelen başvuruları inceleyin, uygun adayı onaylayın ve adayın iletişim bilgilerine ulaşın.",
+  "summary": "Bayilik ve franchise ilanınıza gelen başvuruları inceleyin, onaylayın ya da reddedin ve onayladığınız adayın iletişim bilgilerine ulaşın.",
   "lead": "İlanınıza gelen başvurular tek sayfada listelenir. Adayı inceleyin, uygun bulduğunuzu onaylayın ve açılan iletişim bilgileriyle görüşmeyi başlatın.",
   "facts": [
     {
@@ -11,7 +11,7 @@
     {
       "icon": "file",
       "label": "Gerekenler",
-      "value": "Yayında bir ilan"
+      "value": "Yayında bir ilan ve aktif abonelik"
     },
     {
       "icon": "check",
@@ -32,7 +32,7 @@
       },
       {
         "target": "adim-3",
-        "label": "Onaylayın"
+        "label": "Karar verin"
       }
     ],
     "result": {
@@ -53,8 +53,8 @@
               "text": "Adaylar başvuruyu ilan sayfasından gönderir. İlan oluşturmayı [bayilik ilanı](topic:bayilik-ilani) ve [franchise ilanı](topic:franchise-ilani) rehberlerinde anlatıyoruz."
             },
             {
-              "title": "Bayilik veren profili.",
-              "text": "Başvurular bu profilin panelinde görünür."
+              "title": "Bayilik veren profili ve aktif abonelik.",
+              "text": "Başvurular bu profilin panelinde görünür. Başvuruları görmek ve yanıtlamak için aktif aboneliğiniz olmalıdır."
             }
           ]
         }
@@ -82,8 +82,13 @@
           "type": "fields",
           "items": [
             "**Başvurular** menü bağlantısı — Sizi Bayilik işlemleri sayfasına getirir.",
-            "**İlan / Başvurular** sekmeleri — [[İlan]] sekmesinde ilanınızın yayın durumunu yönetirsiniz. [[Başvurular]] sekmesinde ilanınıza gelen başvurular alt alta listelenir."
+            "**İlan / Başvurular** sekmeleri — [[İlan]] sekmesinde ilanınızın yayın durumunu yönetirsiniz. [[Başvurular]] sekmesinde ilanınıza gelen başvurular en yenisi üstte olacak şekilde listelenir."
           ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Yeni başvurular bildirim olarak gelmez; **Başvurular** sekmesini düzenli kontrol edin."
         }
       ]
     },
@@ -104,7 +109,7 @@
             "**Aday ve tarih** — Kartın üstünde adayın adı soyadı, altında başvuru tarihi yer alır.",
             "**Hedef bölge** — Adayın bayiliği nerede açmak istediğini gösterir. Bölgenin size uygun olup olmadığını ilk bakışta değerlendirebilirsiniz.",
             "**Aday notu** — Adayın sektördeki deneyimini, lokasyon durumunu ve sizden beklentilerini anlattığı not.",
-            "**Bekliyor** — Başvurunun henüz kararınızı beklediğini gösterir."
+            "**Bekliyor** — Başvurunun henüz kararınızı beklediğini gösterir. Adayın e-posta ve telefonu siz onaylayana kadar kartta yer almaz."
           ]
         },
         {
@@ -117,11 +122,11 @@
     {
       "id": "adim-3",
       "step": 3,
-      "title": "Uygun adayı onaylayın",
+      "title": "Başvuruyu onaylayın ya da reddedin",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Adayı uygun bulduysanız kartın altındaki [[Onayla]] düğmesine tıklayın."
+          "text": "Bekleyen her başvurunun altında [[Onayla]] ve [[Reddet]] düğmeleri yer alır. Adayı uygun bulduysanız [[Onayla]] düğmesine tıklayın."
         },
         {
           "type": "image",
@@ -133,8 +138,13 @@
           }
         },
         {
+          "type": "note",
+          "tone": "info",
+          "text": "Düğmeye tıkladığınızda ayrıca onay sorusu çıkmaz ve verdiğiniz karar sonradan değiştirilemez. Karar vermeden önce başvuruyu dikkatle inceleyin."
+        },
+        {
           "type": "paragraph",
-          "text": "İşlem birkaç saniye içinde tamamlanır ve sayfanın üstünde **Başvuru onaylandı.** mesajı görünür."
+          "text": "Sayfanın üstünde **Başvuru onaylandı.** mesajı görünür."
         },
         {
           "type": "figure",
@@ -146,9 +156,13 @@
           },
           "fields": [
             "**Başvuru onaylandı.** — Onayın tamamlandığını gösteren mesaj.",
-            "**Onaylandı** — Durum etiketi Bekliyor yerine Onaylandı olur ve [[Onayla]] düğmesi karttan kalkar. Aday da hesabında başvurusunun onaylandığına dair bir bildirim alır.",
+            "**Onaylandı** — Durum etiketi Bekliyor yerine Onaylandı olur ve düğmeler karttan kalkar. Aday da hesabında başvurusunun onaylandığına dair bir bildirim alır.",
             "**E-posta ve telefon** — Adayın iletişim bilgileri kartta açılır."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Adayı uygun bulmadıysanız [[Reddet]] düğmesine tıklayın. **Başvuru reddedildi.** mesajı görünür ve etiket **Reddedildi** olur; aday bunu da bildirim olarak alır. Aday beklemedeki başvurusunu kendisi geri çekerse kart **İptal edildi** olarak görünür."
         }
       ]
     },
@@ -162,9 +176,13 @@
           "text": "Adayın e-posta adresi ve telefon numarası **yalnızca onayladığınız başvurularda** açılır. E-posta adresine tıklayarak e-posta programınızdan yazabilir, telefon numarasına dokunarak destekleyen cihazlarda doğrudan arama başlatabilirsiniz."
         },
         {
+          "type": "paragraph",
+          "text": "Adaya markanızın adı ve logosu gösterilir, iletişim bilgileriniz gösterilmez. Bu yüzden ilk iletişimi siz kurun."
+        },
+        {
           "type": "note",
           "tone": "tip",
-          "text": "**Başvuruları düzenli kontrol edin.** Uygun adayları onaylayıp açılan bilgilerle görüşmeleri başlatın."
+          "text": "**Başvuruları düzenli kontrol edin.** Uygun adayları onaylayıp vakit kaybetmeden iletişime geçin."
         }
       ]
     }
@@ -188,15 +206,27 @@
     },
     {
       "question": "Başvuru kartında hangi bilgiler yer alır?",
-      "answer": "Adayın adı soyadı, başvuru tarihi, hedef bölge, adayın notu ve başvurunun durumu."
+      "answer": "Adayın adı soyadı, başvuru tarihi, hedef bölge, adayın notu ve başvurunun durumu. Adayın e-posta ve telefonu ise yalnızca onayladığınız başvurularda görünür."
     },
     {
       "question": "Adayın e-posta ve telefonunu ne zaman görürüm?",
       "answer": "Başvuruyu onayladığınızda. Bu bilgiler yalnızca onayladığınız başvurularda açılır."
     },
     {
-      "question": "Onayladığımda aday haberdar olur mu?",
-      "answer": "Evet. Aday hesabında başvurusunun onaylandığına dair bir bildirim alır."
+      "question": "Onayladığımda ya da reddettiğimde aday haberdar olur mu?",
+      "answer": "Evet. Aday, kararınızı hesabındaki bildirimden öğrenir."
+    },
+    {
+      "question": "Kararımı sonradan değiştirebilir miyim?",
+      "answer": "Hayır. **Onayla** ya da **Reddet** düğmesine tıkladığınızda ayrıca onay sorusu çıkmaz ve karar sonradan değiştirilemez. Karar vermeden önce başvuruyu dikkatle inceleyin."
+    },
+    {
+      "question": "Yeni başvuru geldiğinde haberim olur mu?",
+      "answer": "Yeni başvurular bildirim olarak gelmez. **Bayilik işlemleri** sayfasındaki **Başvurular** sekmesini düzenli kontrol edin. Başvuruları görmek ve yanıtlamak için aktif aboneliğiniz olmalıdır."
+    },
+    {
+      "question": "Aday benim iletişim bilgilerimi görür mü?",
+      "answer": "Hayır. Adaya markanızın adı ve logosu gösterilir. Başvuruyu onayladıktan sonra adayla iletişime siz geçin."
     }
   ],
   "cta": {

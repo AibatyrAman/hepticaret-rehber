@@ -1,12 +1,12 @@
 {
   "slug": "firma-bilgileri-ve-dogrulama",
-  "summary": "Satıcı profilinizde firma bilgilerini doldurun, vergi levhanızı yükleyin, adımları incelemeye gönderin ve sözleşmeyi imzalayarak profilinizi doğrulatın.",
-  "lead": "Firma bilgilerinizi tek sayfada girin, vergi levhanızı PDF olarak yükleyin ve doğrulama adımlarını tamamlayın. Sonunda satıcı profiliniz Doğrulandı olarak görünür.",
+  "summary": "Satıcı profilinizde firma bilgilerini girin, belgelerinizi yükleyin, sözleşmeleri imzalayın, fatura ve paket adımlarını tamamlayıp profilinizi doğrulatın.",
+  "lead": "Firma bilgilerinizi tek sayfada girin, zorunlu belgelerinizi PDF olarak yükleyin, sözleşmeleri imzalayın ve doğrulama adımlarını incelemeye gönderin. Yönetim ekibi adımlarınızı onaylayınca satıcı profiliniz Doğrulandı olarak görünür.",
   "facts": [
     {
       "icon": "file",
       "label": "Gerekenler",
-      "value": "Vergi levhası (PDF, en fazla 10 MB)"
+      "value": "Zorunlu belgeler (PDF, en fazla 10 MB)"
     },
     {
       "icon": "building",
@@ -20,7 +20,7 @@
     }
   ],
   "flow": {
-    "title": "Doğrulama 6 adımda tamamlanır",
+    "title": "Doğrulama 9 adımda tamamlanır",
     "steps": [
       {
         "target": "adim-1",
@@ -36,7 +36,7 @@
       },
       {
         "target": "adim-4",
-        "label": "Vergi levhasını yükleyin"
+        "label": "Belgelerinizi yükleyin"
       },
       {
         "target": "adim-5",
@@ -44,7 +44,19 @@
       },
       {
         "target": "adim-6",
-        "label": "Sözleşmeyi imzalayın"
+        "label": "Sözleşmeleri imzalayın"
+      },
+      {
+        "target": "adim-7",
+        "label": "Sözleşme adımını gönderin"
+      },
+      {
+        "target": "adim-8",
+        "label": "Fatura bilgilerini girin"
+      },
+      {
+        "target": "adim-9",
+        "label": "Paketinizi seçin"
       }
     ],
     "result": {
@@ -61,8 +73,12 @@
           "type": "checklist",
           "items": [
             {
-              "title": "Vergi levhası.",
-              "text": "PDF biçiminde ve 10 MB'tan küçük olmalı."
+              "title": "Doğrulanmış e-posta adresi.",
+              "text": "E-postanızı doğrulamadan belge yükleyemezsiniz."
+            },
+            {
+              "title": "Zorunlu belgeler.",
+              "text": "Örneğin vergi levhası. PDF biçiminde ve en fazla 10 MB olmalı."
             },
             {
               "title": "Vergi numarası ve vergi dairesi.",
@@ -70,7 +86,7 @@
             },
             {
               "title": "Ticaret sicil numarası.",
-              "text": "Yalnızca rakamlarla yazılır."
+              "text": "Yalnızca rakamlarla, en fazla 10 hane."
             },
             {
               "title": "İşletme adresi.",
@@ -87,7 +103,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Hesabınızda satıcı profil sayfasını açın ve [[İşletme detaylarını yönet]] düğmesine tıklayın. Firma bilgilerinizin tamamı bu sayfada düzenlenir."
+          "text": "Hesabınızda satıcı profil sayfasını açın. **Profil bilgileri** formuna girdiğiniz şirket adı burada görünür. [[İşletme detaylarını yönet]] düğmesine tıklayın; firma bilgilerinizin tamamı açılan sayfada düzenlenir."
         },
         {
           "type": "image",
@@ -107,7 +123,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Şirket adınız kayıt sırasında girdiğiniz bilgilerden otomatik gelir."
+          "text": "Şirket adınız, satıcı profilinizin **Profil bilgileri** formundan gelir."
         },
         {
           "type": "figure",
@@ -119,9 +135,9 @@
           },
           "fields": [
             "**Şirket adı, Şirket türü** — Limited ya da anonim şirketseniz Tüzel Kişilik, şahıs işletmesiyseniz Şahıs Şirketi seçin. Bu seçim, bir sonraki alana hangi numarayı yazacağınızı belirler.",
-            "**Vergi veya kimlik numarası, Vergi dairesi** — Tüzel kişilikte vergi levhanızdaki on haneli vergi numarasını, şahıs şirketinde on bir haneli T.C. kimlik numaranızı yazın. Vergi dairesini levhada yazdığı gibi girin.",
-            "**Ticaret sicil numarası, İşletme adresi** — Sicil numarasını yalnızca rakamlarla yazın; yanındaki alana işletmenizin açık adresini girin.",
-            "**Sektör, İl, İlçe** — Faaliyet alanınızı seçin. Ardından ili seçin; ilçe listesi seçtiğiniz ile göre açılır."
+            "**Vergi veya kimlik numarası, Vergi dairesi** — Tüzel kişilikte vergi levhanızdaki on haneli vergi numarasını ya da on altı haneli MERSİS numaranızı, şahıs şirketinde on bir haneli T.C. kimlik numaranızı yazın. Vergi dairesini levhada yazdığı gibi girin.",
+            "**Ticaret sicil numarası, İşletme adresi** — Sicil numarasını yalnızca rakamlarla yazın; en fazla 10 hanedir. Yanındaki alana işletmenizin açık adresini girin.",
+            "**Sektör, İl, İlçe** — Faaliyet alanınızı seçin. Ardından ili seçin; ilçe listesi seçtiğiniz ile göre açılır. **Ülke kodu** TR olarak kalır."
           ]
         },
         {
@@ -173,7 +189,7 @@
     {
       "id": "adim-4",
       "step": 4,
-      "title": "Vergi levhanızı yükleyin",
+      "title": "Belgelerinizi yükleyin",
       "blocks": [
         {
           "type": "paragraph",
@@ -194,7 +210,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Zorunlu belgeleriniz yüklendiğinde bu alanda **Yönetim onayı bekleniyor** ekranını görürsünüz."
+          "text": "**Yüklenmesi Gereken Belgeler** listesindeki her belgeyi yükleyin. **Opsiyonel Belgeler** listesindekileri dilerseniz ekleyebilirsiniz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zorunlu belgeleriniz yüklendiğinde **Yönetim Onayı Bekleniyor** adımına geçersiniz. Yönetim ekibi belgelerinizi tek tek inceler. Bir belge **Yeniden Yükleme Gerekli** olarak işaretlenirse o belgeyi yeniden yükleyin."
         }
       ]
     },
@@ -222,18 +242,18 @@
         },
         {
           "type": "paragraph",
-          "text": "Yönetim ekibi incelemeyi tamamladığında adımlar **Onaylandı** olarak işaretlenir."
+          "text": "Gönderdiğiniz adımlar **İncelemede** olarak görünür. Yönetim ekibi incelemeyi tamamladığında adımlar **Onaylandı** olarak işaretlenir."
         }
       ]
     },
     {
       "id": "adim-6",
       "step": 6,
-      "title": "Sözleşmeyi okuyun ve imzalayın",
+      "title": "Sözleşmeleri okuyun ve imzalayın",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Belgeleriniz onaylanınca güvenli belge alanında **Sözleşme ve Şartlar** adımına geçersiniz."
+          "text": "Belgeleriniz onaylanınca güvenli belge alanında **Sözleşme ve Şartlar** adımı açılır."
         },
         {
           "type": "figure",
@@ -244,9 +264,60 @@
             "height": 903
           },
           "fields": [
-            "**Adım adım ilerleme** — Belge Yükleme ve Yönetim Onayı adımlarından sonra sıra Sözleşme ve Şartlar'dadır.",
-            "**Sözleşmeler** — [[Sözleşmeyi Oku ve Onayla]] düğmesine tıklayın, açılan metni okuyun ve sonundaki [[Sözleşme İmzala]] düğmesine tıklayın."
+            "**Adım adım ilerleme** — Belge Yükleme ve Yönetim Onayı Bekleniyor adımlarından sonra sıra Sözleşme ve Şartlar'dadır.",
+            "**Sözleşmeler** — Listedeki her sözleşme için [[Sözleşmeyi Oku ve Onayla]] düğmesine tıklayın, açılan metni okuyun ve sonundaki [[Sözleşme İmzala]] düğmesine tıklayın."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Her imzadan sonra **Sözleşme başarıyla imzalandı!** mesajı görünür. Listedeki tüm sözleşmeleri imzalamadan sonraki adıma geçemezsiniz."
+        }
+      ]
+    },
+    {
+      "id": "adim-7",
+      "step": 7,
+      "title": "Sözleşme adımını incelemeye gönderin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Satıcı profil sayfanıza dönün. **Doğrulama adımları** listesindeki **Sözleşme** kartında onay kutusunu işaretleyin ve [[İncelemeye gönder]] düğmesine tıklayın."
+        }
+      ]
+    },
+    {
+      "id": "adim-8",
+      "step": 8,
+      "title": "Fatura bilgilerinizi girin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sözleşmelerden sonra güvenli belge alanında **Fatura Bilgileri** adımı açılır. Şirket adı, şirket türü, vergi numarası, yetkili kişi, telefon ve adres gibi fatura alanlarını doldurun. **Vergi Dairesi** listesi seçtiğiniz şehre göre açılır."
+        },
+        {
+          "type": "paragraph",
+          "text": "[[Bilgileri Kaydet]] düğmesine tıklayın. **Fatura bilgileri kaydedildi. Paket seçimi adımı açıldı.** mesajı görünür."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Bayilik veren profilinde formda **Fatura E-postası** alanı da bulunur."
+        }
+      ]
+    },
+    {
+      "id": "adim-9",
+      "step": 9,
+      "title": "Paketinizi seçin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Paket Seçimi** adımında size uygun paketi seçin ve [[Paketi Başlat]] düğmesine tıklayın; ödeme adımına geçersiniz."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Ücretsiz deneme hakkınız varsa paket kartında **İlk ay ücretsiz** yazar; deneme dönemi bitince paket ücreti tahsil edilir. Paket ücretleri [Paketler sayfasında](/paket-secimi), ödeme ayrıntıları [üyelik ve abonelik rehberinde](topic:uyelik-ve-abonelik) yer alır."
         }
       ]
     },
@@ -257,7 +328,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sözleşmeniz imzalanıp tüm adımlar onaylandığında satıcı profilinizin durumu **Doğrulandı** olur."
+          "text": "Tüm adımlarınız yönetim ekibince onaylanınca satıcı profilinizin durumu **Doğrulandı** olur."
         },
         {
           "type": "image",
@@ -278,7 +349,7 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "Bilgileriniz değişirse aynı sayfadan dilediğiniz zaman güncelleyebilirsiniz."
+          "text": "Ürünlerinizi yayınlamak için doğrulanmış profilin yanında aktif bir paket de gerekir. Bilgileriniz değişirse aynı sayfalardan güncelleyebilirsiniz."
         }
       ]
     }
@@ -302,20 +373,24 @@
   ],
   "faq": [
     {
-      "question": "Hangi belgeyi yüklemem gerekiyor?",
-      "answer": "Vergi levhanızı yüklemeniz gerekir. Dosya PDF olmalı ve 10 MB'tan küçük olmalıdır."
+      "question": "Hangi belgeleri yüklemem gerekiyor?",
+      "answer": "Güvenli belge alanındaki **Yüklenmesi Gereken Belgeler** listesinde yer alan belgeleri, örneğin vergi levhanızı yüklersiniz. Dosyalar PDF olmalı ve en fazla 10 MB olabilir."
     },
     {
       "question": "Vergi numarası olarak ne yazmalıyım?",
-      "answer": "Tüzel kişilikte vergi levhanızdaki on haneli vergi numarasını, şahıs şirketinde on bir haneli T.C. kimlik numaranızı yazın."
+      "answer": "Tüzel kişilikte vergi levhanızdaki on haneli vergi numarasını ya da on altı haneli MERSİS numaranızı, şahıs şirketinde on bir haneli T.C. kimlik numaranızı yazın."
     },
     {
       "question": "Belgelerimi yükledikten sonra ne olur?",
-      "answer": "Yönetim ekibi belgelerinizi inceler. Onaylandığında güvenli belge alanında Sözleşme ve Şartlar adımına geçersiniz."
+      "answer": "Yönetim ekibi belgelerinizi tek tek inceler. Onaylanınca güvenli belge alanında **Sözleşme ve Şartlar** adımına geçersiniz. Bir belge **Yeniden Yükleme Gerekli** olarak işaretlenirse o belgeyi yeniden yükleyin."
+    },
+    {
+      "question": "Profilim doğrulanınca ürünlerim yayına çıkar mı?",
+      "answer": "Yayın için doğrulanmış profilin yanında aktif bir paket ve ilan onayı da gerekir. Ayrıntılar [ürün yükleme rehberinde](topic:urun-yukleme)."
     },
     {
       "question": "Firma bilgilerimi sonradan değiştirebilir miyim?",
-      "answer": "Evet. Bilgilerinizi aynı sayfadan dilediğiniz zaman güncelleyebilirsiniz."
+      "answer": "Evet. Bilgilerinizi aynı sayfalardan dilediğiniz zaman güncelleyebilirsiniz."
     }
   ],
   "cta": {

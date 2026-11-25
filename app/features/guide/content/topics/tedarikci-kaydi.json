@@ -1,26 +1,26 @@
 {
   "slug": "tedarikci-kaydi",
-  "summary": "HepTicaret'e ücretsiz tedarikçi kaydı: hesabınızı oluşturun, e-postanızı doğrulayın ve satıcı profilinizi adım adım tamamlayın.",
-  "lead": "Ücretsiz hesabınızı açın, e-postanızı doğrulayın ve satıcı profilinizi tamamlayın. Bu rehberin sonunda ürün taslaklarınızı oluşturmaya hazır olacaksınız.",
+  "summary": "HepTicaret'e ücretsiz tedarikçi kaydı: hesabınızı açın, e-postanızı doğrulayın, satıcı profilinizi, belgelerinizi ve sözleşmelerinizi tamamlayın.",
+  "lead": "Ücretsiz hesabınızı açın, e-postanızı doğrulayın ve satıcı profilinizi etkinleştirin. Ardından işletme detaylarınızı, belgelerinizi ve sözleşmelerinizi tamamlayıp profilinizi incelemeye gönderin. Ürün taslaklarınızı profiliniz etkinleşir etkinleşmez oluşturabilirsiniz.",
   "facts": [
     {
       "icon": "clock",
       "label": "Süre",
-      "value": "Birkaç dakika"
+      "value": "Kayıt birkaç dakika; belge onayı yönetim incelemesine bağlı"
     },
     {
       "icon": "wallet",
       "label": "Ücret",
-      "value": "Ücretsiz"
+      "value": "Kayıt ücretsiz; yayın için abonelik gerekir"
     },
     {
       "icon": "building",
       "label": "Sonuç",
-      "value": "Satıcı profiliniz açık"
+      "value": "Satıcı profiliniz incelemede"
     }
   ],
   "flow": {
-    "title": "Kayıt 4 adımda tamamlanır",
+    "title": "Kayıt 7 adımda tamamlanır",
     "steps": [
       {
         "target": "adim-1",
@@ -36,12 +36,24 @@
       },
       {
         "target": "adim-4",
-        "label": "Profili tamamlayın"
+        "label": "Profili etkinleştirin"
+      },
+      {
+        "target": "adim-5",
+        "label": "İşletme detaylarını girin"
+      },
+      {
+        "target": "adim-6",
+        "label": "Belge ve sözleşmeleri tamamlayın"
+      },
+      {
+        "target": "adim-7",
+        "label": "İncelemeye gönderin"
       }
     ],
     "result": {
       "target": "sonra",
-      "label": "Satışa hazırlanın"
+      "label": "Profiliniz incelemede"
     }
   },
   "sections": [
@@ -63,6 +75,14 @@
             {
               "title": "Şirket adı.",
               "text": "Vergi levhasında yazdığı şekliyle."
+            },
+            {
+              "title": "Vergi bilgileri.",
+              "text": "Vergi ya da MERSİS numarası, vergi dairesi, ticaret sicil numarası ve işletme adresi."
+            },
+            {
+              "title": "Vergi levhası.",
+              "text": "PDF biçiminde, en fazla 10 MB."
             },
             {
               "title": "Kısa firma açıklaması.",
@@ -93,7 +113,7 @@
         {
           "type": "note",
           "tone": "tip",
-          "text": "Bu yoldan kaydolduğunuzda, kayıt bitince **satıcı profiliniz otomatik açılır**. Ayrıca profil seçmenize gerek kalmaz."
+          "text": "Bu yoldan kaydolduğunuzda, e-posta doğrulamasından sonra **doğrudan satıcı profil sayfanıza** gelirsiniz."
         }
       ]
     },
@@ -113,8 +133,8 @@
           "fields": [
             "**Ad, Soyad** — Kimliğinizde yazdığı gibi girin.",
             "**Telefon, E-posta adresi** — Mümkünse firmanıza ait e-posta adresini kullanın; teklif ve bildirimler buraya gelir.",
-            "**Şifre, Şifre tekrar** — En az 8 karakter. Güç çubuğu dolduğunda şifreniz yeterince güçlüdür.",
-            "**Kullanım Şartları** — Okuyup onay kutusunu işaretleyin.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter. Yaygın ya da tek karakterin tekrarından oluşan şifreler kabul edilmez. İki şifre aynıysa **Şifreler eşleşiyor.** yazısı görünür.",
+            "**Kullanım Şartları ve Gizlilik Politikası** — Okuyup onay kutusunu işaretleyin.",
             "[[Hesabımı oluştur]] düğmesine tıklayın."
           ]
         }
@@ -143,17 +163,22 @@
           "type": "note",
           "tone": "info",
           "text": "Kod görünmüyorsa e-postanızın **istenmeyen e-posta (spam)** klasörüne de bakın."
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Yöntemi değiştir** ile kodu SMS olarak da alabilirsiniz; ancak belge yüklemek için e-posta adresinizin doğrulanmış olması gerekir. **Şimdi değil, hesabımda daha sonra hatırlat** ile doğrulamayı erteleyebilirsiniz, ama satıcı profili doğrulama olmadan etkinleşmez."
         }
       ]
     },
     {
       "id": "adim-4",
       "step": 4,
-      "title": "Satıcı profilinizi tamamlayın",
+      "title": "Satıcı profilinizi etkinleştirin",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Doğrulamadan sonra satıcı profiliniz açılır. Sol taraftaki formu doldurup [[Profil bilgilerini kaydet]] düğmesine tıklayın."
+          "text": "Doğrulamadan sonra satıcı profil sayfanız açılır. [[Profili etkinleştir]] düğmesine tıklayın. Ardından soldaki **Profil bilgileri** formunu doldurup [[Profil bilgilerini kaydet]] düğmesine tıklayın; **Profil bilgileriniz kaydedildi.** mesajı görünür."
         },
         {
           "type": "image",
@@ -167,8 +192,8 @@
         {
           "type": "fields",
           "items": [
-            "**Profil bilgileri** — Şirket adı (vergi levhasındaki gibi), yetkili adı soyadı, iş telefonu, web sitesi ve şirket açıklaması.",
-            "**Doğrulama adımları** — Ürünlerinizin yayına çıkması için şirket profilinizi incelemeye gönderip belgelerinizi yüklersiniz. Bunu [firma doğrulama rehberinde](topic:firma-bilgileri-ve-dogrulama) anlatıyoruz."
+            "**Profil bilgileri** — Şirket adı (vergi levhasındaki gibi), yetkili adı soyadı, iş telefonu, varsa web sitesi ve şirket açıklaması.",
+            "**Doğrulama adımları** — **Şirket profili**, **Şirket belgeleri** ve **Sözleşme** adımlarından oluşur. Bunları belgeleriniz ve sözleşmeleriniz tamamlanınca incelemeye gönderirsiniz."
           ]
         },
         {
@@ -179,13 +204,86 @@
       ]
     },
     {
-      "id": "sonra",
-      "done": true,
-      "title": "Kaydınız tamam. Sırada ne var?",
+      "id": "adim-5",
+      "step": 5,
+      "title": "İşletme detaylarınızı girin",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Panelinizde aktif profil artık **Satıcı**. Ürün taslaklarınızı hemen oluşturmaya başlayabilirsiniz."
+          "text": "Profil sayfanızdaki [[İşletme detaylarını yönet]] düğmesine tıklayın. **Şirket bilgileri** kartını doldurup [[Profil bilgilerini kaydet]] düğmesine tıklayın; **İşletme detayları kaydedildi.** mesajı görünür."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Şirket türü** — Limited ya da anonim şirketseniz **Tüzel Kişilik**, şahıs işletmesiyseniz **Şahıs Şirketi** seçin.",
+            "**Vergi veya kimlik numarası** — Tüzel kişilikte 10 haneli vergi numaranızı ya da 16 haneli MERSİS numaranızı, şahıs şirketinde 11 haneli T.C. kimlik numaranızı yazın.",
+            "**Vergi dairesi, Ticaret sicil numarası, İşletme adresi** — Vergi levhanızdaki bilgilerle aynı yazın.",
+            "**Sektör, İl, İlçe** — Listeden seçin; ilçe listesi seçtiğiniz ile göre açılır."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Bu bilgiler sonraki **Fatura Bilgileri** adımına da aktarılır. Alanların ayrıntıları [firma doğrulama rehberinde](topic:firma-bilgileri-ve-dogrulama)."
+        }
+      ]
+    },
+    {
+      "id": "adim-6",
+      "step": 6,
+      "title": "Belgelerinizi ve sözleşmelerinizi tamamlayın",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Profil sayfanızda **Şirket belgeleri** kartındaki [[Güvenli belge alanını aç]] bağlantısına tıklayın. Güvenli belge alanındaki adımlar şu sırayla açılır:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Belge Yükleme** — Yalnızca PDF yükleyebilirsiniz; dosya başına en fazla 10 MB. **Zorunlu** işaretli belgeler yeterlidir. Vergi levhanızı [[Belge yükle]] düğmesiyle ekleyin.",
+            "**Yönetim Onayı Bekleniyor** — Belgelerinizi yönetim ekibi inceler. Onaylandığında sayfa sizi sözleşme adımına geçirir; bir belge yeniden istenirse yükleme adımına dönersiniz.",
+            "**Sözleşme ve Şartlar** — Her sözleşmeyi [[Sözleşmeyi Oku ve Onayla]] ile açın, metni okuyup [[Sözleşme İmzala]] düğmesine tıklayın. Sözleşmeler belgeleriniz onaylandıktan sonra imzalanabilir.",
+            "**Fatura Bilgileri** — İşletme detaylarınız buraya aktarılır. Şirket, vergi, iletişim ve adres bilgilerini kontrol edin; eksik varsa tamamlayıp [[Bilgileri Kaydet]] düğmesine tıklayın. Paket satın almak için bu bilgiler zorunludur.",
+            "**Paket Seçimi** — Size uygun paketi seçip [[Paketi Başlat]] ile ödemeye geçersiniz. Ödemeden önce e-posta doğrulaması gerekir. Paketleri [Paketler sayfasında](/paket-secimi) karşılaştırabilirsiniz."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Ürünlerinizi yayına almak için aktif abonelik gerekir. Abonelik ayrıntıları [abonelik rehberinde](topic:uyelik-ve-abonelik)."
+        }
+      ]
+    },
+    {
+      "id": "adim-7",
+      "step": 7,
+      "title": "Doğrulama adımlarını incelemeye gönderin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Satıcı profil sayfanıza dönün ve **Doğrulama adımları** alanındaki üç adımı gönderin."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Şirket profili** — [[İncelemeye gönder]] düğmesine tıklayın.",
+            "**Şirket belgeleri, Sözleşme** — Önce **Gerekli dosya veya sözleşmeleri güvenli belge alanında tamamladığımı onaylıyorum.** kutusunu işaretleyin, sonra [[İncelemeye gönder]] düğmesine tıklayın."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Gönderdiğiniz adımların durumu **İncelemede** olur. Yönetim incelemesinden sonra durum **Doğrulandı**, **Değişiklik gerekli** ya da **Reddedildi** olarak güncellenir."
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Profiliniz incelemede. Sırada ne var?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Panelinizde aktif profil **Satıcı**. Ürün taslaklarınızı inceleme sürerken de oluşturabilirsiniz. Ürünlerinizin yayına çıkması için profil doğrulaması, ilan onayı ve aktif abonelik gerekir."
         },
         {
           "type": "image",
@@ -227,11 +325,19 @@
   "faq": [
     {
       "question": "Tedarikçi kaydı ücretli mi?",
-      "answer": "Hayır. Hesap açmak ve ürün taslaklarınızı oluşturmak ücretsizdir. Ürünlerinizi yayına almak için bir abonelik seçmeniz gerekir."
+      "answer": "Hayır. Hesap açmak ve ürün taslaklarınızı oluşturmak ücretsizdir. Ürünlerinizi yayına almak için aktif bir abonelik gerekir."
     },
     {
       "question": "Doğrulama kodu gelmezse ne yapmalıyım?",
       "answer": "Önce e-postanızın istenmeyen e-posta (spam) klasörüne bakın. Ardından **Kodu yeniden gönder** bağlantısını kullanın ya da **Yöntemi değiştir** ile başka bir doğrulama yöntemi seçin."
+    },
+    {
+      "question": "Doğrulamayı sonraya bırakabilir miyim?",
+      "answer": "Evet. **Şimdi değil, hesabımda daha sonra hatırlat** ile devam edebilirsiniz. Ancak satıcı profilini etkinleştirmek için hesabınızı, belge yüklemek için de e-posta adresinizi doğrulamanız gerekir."
+    },
+    {
+      "question": "Belgeleri hangi biçimde yüklemeliyim?",
+      "answer": "Yalnızca PDF yükleyebilirsiniz; her dosya en fazla 10 MB olabilir. Güvenli belge alanında **Zorunlu** işaretli belgeleri yüklemeniz yeterlidir."
     },
     {
       "question": "Aynı hesapla hem alıcı hem satıcı olabilir miyim?",
@@ -239,7 +345,7 @@
     },
     {
       "question": "Ürünlerim ne zaman alıcılara görünür?",
-      "answer": "Firma doğrulamanız tamamlanıp uygun bir abonelik seçtiğinizde ve ilanlarınız onaylandığında ürünleriniz yayına çıkar."
+      "answer": "Profil doğrulamanız tamamlandığında, aktif bir aboneliğiniz olduğunda ve pazar ilanlarınız onaylandığında ürünleriniz yayına çıkar."
     }
   ],
   "cta": {

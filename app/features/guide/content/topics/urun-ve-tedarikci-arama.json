@@ -1,7 +1,7 @@
 {
   "slug": "urun-ve-tedarikci-arama",
   "summary": "Aradığınız ürünü arama kutusu ve filtrelerle bulun, ürünün tedarikçisini profilinden tanıyın ve ürün üzerinden teklif isteyin.",
-  "lead": "Arama kutusuyla başlayın, filtrelerle sonuçları daraltın, tedarikçiyi profilinden tanıyın. Bunun için giriş yapmanız gerekmez.",
+  "lead": "Arama kutusuyla başlayın, filtrelerle sonuçları daraltın, ürün sayfasını inceleyin ve tedarikçiyi profilinden tanıyın. Bunun için giriş yapmanız gerekmez.",
   "facts": [
     {
       "icon": "user",
@@ -56,7 +56,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sayfanın üstündeki arama kutusuna aradığınız ürünü, firmayı ya da kategoriyi yazın. Yazmaya başladığınızda öneriler hemen açılır."
+          "text": "Sayfanın üstündeki arama kutusuna aradığınız ürünü, firmayı ya da kategoriyi yazın. En az iki harf yazdığınızda öneriler açılır."
         },
         {
           "type": "figure",
@@ -68,7 +68,7 @@
           },
           "fields": [
             "**Arama kutusu** — Ürün, tedarikçi, bayilik ya da kategori yazabilirsiniz.",
-            "**Öneriler** — Ürünler, tedarikçiler, bayilikler ve kategoriler olarak dört grupta toplanır.",
+            "**Öneriler** — Ürünler, tedarikçiler, bayilikler ve kategoriler olarak dört grupta toplanır. Bütün sonuçlar için **Ürünlerde \"…\" ara** satırına tıklayın; **Ürünler** sayfası kaç ürün bulunduğunu yazar.",
             "**Ürün önerisi** — Aradığınız ürün listede görünüyorsa üzerine tıklayıp doğrudan ürüne gidebilirsiniz."
           ]
         }
@@ -94,9 +94,13 @@
           "fields": [
             "**Kategori ve şehir** — Ürünün hangi kategoride olduğunu ve nereden geldiğini gösterir.",
             "**Ürün adı ve tedarikçi** — Ürünü sunan firmanın adı kartta yazar.",
-            "**Birim fiyat ve minimum sipariş** — Fiyatı ve en az kaç birim sipariş verebileceğinizi görürsünüz.",
-            "[[İncele]] ürünün ayrıntılı sayfasını açar. [[Teklif Al]] ile tedarikçiye istediğiniz miktarı, fiyat beklentinizi ve teslimat bilgilerinizi iletirsiniz."
+            "**Birim fiyat ve minimum sipariş** — Fiyatı ve en az kaç birim sipariş verebileceğinizi görürsünüz. Karttaki fiyat, ürünün en düşük kademe fiyatıdır.",
+            "[[İncele]] ürünün ayrıntılı sayfasını açar. [[Teklif Al]] ürün sayfasındaki teklif formuna götürür; orada tedarikçiye miktarı, fiyat beklentinizi ve teslimat bilgilerinizi iletirsiniz."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ürün sayfasının üstünde tedarikçi, **Toptan kademeli fiyat** kutusu, **Birim Fiyat** ve **Minimum Sipariş Miktarı** yer alır. Altta **Genel Bakış**, **Özellikler** ve **Ödeme ve teslimat** sekmeleri, sağda **Doğrudan teklif gönder** formu bulunur. Formu [teklif alma rehberinde](topic:teklif-alma) anlatıyoruz."
         },
         {
           "type": "note",
@@ -112,7 +116,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Soldaki panelde kategori, şehir, fiyat aralığı, minimum sipariş miktarı ve doğrulanmış tedarikçi gibi filtreler vardır. Seçeneklerin yanındaki sayı, o seçenekteki ürün sayısıdır. Liste hemen güncellenir."
+          "text": "Soldaki panelde kategori, şehir, birim fiyat, minimum sipariş miktarı, stok durumu ve doğrulanmış tedarikçi gibi filtreler vardır. Seçeneklerin yanındaki sayı, o seçenekteki ürün sayısıdır. İşaretlediğiniz seçenekler listeyi hemen günceller."
         },
         {
           "type": "figure",
@@ -123,10 +127,10 @@
             "height": 738
           },
           "fields": [
-            "**Filtre paneli** — Kategori, şehir, fiyat aralığı ve minimum sipariş miktarına göre daraltın.",
+            "**Filtre paneli** — Kategori, şehir, birim fiyat, minimum sipariş miktarı ve stok durumuna göre daraltın. Birim fiyat ve minimum sipariş için en az ve en çok değeri yazıp [[Uygula]] düğmesine tıklayın; bu aralıklar kendiliğinden uygulanmaz.",
             "**Seçili filtreler** — Seçtikleriniz üstte etiket olarak görünür; çarpıyla tek tek kaldırabilirsiniz.",
-            "**Doğrulanmış tedarikçi** — Yalnızca doğrulanmış tedarikçilerle çalışmak istiyorsanız **Evet**'i işaretleyin.",
-            "**Sıralama** — Sonuçları en yeni, en eski ya da fiyata göre sıralayın."
+            "**Doğrulanmış tedarikçi** — **Evet**'i işaretlerseniz yalnızca e-posta adresini doğrulamış tedarikçilerin ürünleri kalır.",
+            "**Sıralama** — Sonuçları en yeni, en eski, fiyat ya da ürün adına göre sıralayın."
           ]
         },
         {
@@ -154,7 +158,7 @@
             "height": 1360
           },
           "fields": [
-            "**Filtreler** — İşletme türü, sektör, ürün kategorisi ve şehre göre daraltın.",
+            "**Filtreler** — İşletme türü, sektör, ürün kategorisi ve merkez şehrine göre daraltın.",
             "**Sektör** — Örneğin **Gıda ve İçecek**'i işaretleyin; yalnızca bu sektördeki firmalar kalır.",
             "**Tedarikçi kartı** — Şehir, kısa tanıtım, ürün sayısı ve kuruluş yılı görünür.",
             "[[Firmayı incele]] tedarikçinin profil sayfasını açar."
@@ -184,7 +188,7 @@
         },
         {
           "type": "paragraph",
-          "text": "**Hakkında** sekmesinde firmanın tanıtımı, **Doğrulama** sekmesinde platform doğrulaması yer alır. Telefon ve e-posta doğrudan gösterilmez; iletişim, teklif ya da mesajlaşmadan sonra karşılıklı onayla açılır."
+          "text": "**Hakkında** sekmesinde firmanın tanıtımı, **Doğrulama** sekmesinde platform doğrulaması yer alır. Telefon ve e-posta profilde gösterilmez; bir ürün için gönderdiğiniz teklif onaylandığında paylaşılır."
         },
         {
           "type": "paragraph",
@@ -246,8 +250,12 @@
       "answer": "Giriş yaptıktan sonra ürün kartının köşesindeki kalp simgesini kullanın."
     },
     {
+      "question": "Karttaki fiyat ile ürün sayfasındaki fiyat neden farklı?",
+      "answer": "Kartta ürünün en düşük kademe fiyatı görünür. Ürün sayfasında birim fiyatla birlikte **Toptan kademeli fiyat** kutusundaki bütün kademeleri görürsünüz."
+    },
+    {
       "question": "Tedarikçinin telefonunu ve e-postasını görebilir miyim?",
-      "answer": "Doğrudan gösterilmez. İletişim bilgileri, teklif ya da mesajlaşmadan sonra karşılıklı onayla açılır."
+      "answer": "Profilde gösterilmez. Bir ürün için gönderdiğiniz teklif onaylandığında tedarikçinin iletişim bilgileri paylaşılır."
     },
     {
       "question": "Tedarikçiler sayfasındaki firmalar güvenilir mi?",

@@ -1,26 +1,26 @@
 {
   "slug": "bayilik-veren-kaydi",
-  "summary": "Bayilik veren olarak kayıt: hesabınızı oluşturun, e-postanızı doğrulayın ve markanız için bayilik veren profilini adım adım açın.",
-  "lead": "Hesabınızı oluşturun, e-posta adresinizi doğrulayın ve markanız için bayilik veren profilini açın. Bu rehberin sonunda marka bilgileriniz hesabınızda tanımlı olacak.",
+  "summary": "Bayilik veren olarak kayıt: hesabınızı açın, e-postanızı doğrulayın, marka profilinizi, belgelerinizi ve sözleşmelerinizi tamamlayın.",
+  "lead": "Hesabınızı oluşturun, e-posta adresinizi doğrulayın ve bayilik veren profilinizi etkinleştirin. Ardından işletme detaylarınızı, belgelerinizi ve sözleşmelerinizi tamamlayıp profilinizi incelemeye gönderin. Bayilik ilanınızı taslak olarak hemen hazırlayabilirsiniz.",
   "facts": [
     {
       "icon": "clock",
       "label": "Süre",
-      "value": "Birkaç dakika"
+      "value": "Kayıt birkaç dakika; belge onayı yönetim incelemesine bağlı"
     },
     {
       "icon": "wallet",
       "label": "Ücret",
-      "value": "Kayıt ücretsiz"
+      "value": "Kayıt ücretsiz; yayın için abonelik gerekir"
     },
     {
       "icon": "building",
       "label": "Sonuç",
-      "value": "Bayilik veren profiliniz açık"
+      "value": "Bayilik veren profiliniz incelemede"
     }
   ],
   "flow": {
-    "title": "Kayıt 5 adımda tamamlanır",
+    "title": "Kayıt 8 adımda tamamlanır",
     "steps": [
       {
         "target": "adim-1",
@@ -41,11 +41,23 @@
       {
         "target": "adim-5",
         "label": "Marka bilgilerini girin"
+      },
+      {
+        "target": "adim-6",
+        "label": "İşletme detaylarını girin"
+      },
+      {
+        "target": "adim-7",
+        "label": "Belge ve sözleşmeleri tamamlayın"
+      },
+      {
+        "target": "adim-8",
+        "label": "İncelemeye gönderin"
       }
     ],
     "result": {
       "target": "sonra",
-      "label": "Panelinize geçin"
+      "label": "Profiliniz incelemede"
     }
   },
   "sections": [
@@ -71,6 +83,18 @@
             {
               "title": "Marka adı ve kısa tanıtım.",
               "text": "Marka hikâyeniz ve bayilerinize sunduğunuz destek."
+            },
+            {
+              "title": "Şirket belgeleri.",
+              "text": "PDF biçiminde, her biri en fazla 10 MB."
+            },
+            {
+              "title": "Logo ve görseller.",
+              "text": "Her biri en fazla 5 MB."
+            },
+            {
+              "title": "Bayilik bilgileri.",
+              "text": "Kategori, yatırım bütçesi, isim hakkı bedeli, hedef bölgeler ve sunduğunuz destekler."
             }
           ]
         }
@@ -121,7 +145,7 @@
           "fields": [
             "**Ad, Soyad** — Hesabınız bu isimle açılır; panelinizde de bu adı görürsünüz.",
             "**Telefon, E-posta adresi** — E-posta adresiniz giriş bilginizdir ve doğrulama kodu buraya gelir. Düzenli kullandığınız bir adres seçin.",
-            "**Şifre, Şifre tekrar** — En az 8 karakter; daha güçlü bir şifre için 12 veya daha fazla karakter önerilir. **Şifreler eşleşiyor** yazısı doğru yazdığınızı gösterir.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter. Yaygın ya da tek karakterin tekrarından oluşan şifreler kabul edilmez; daha güçlü bir şifre için 12 veya daha fazla karakter önerilir. İki şifre aynıysa **Şifreler eşleşiyor.** yazısı görünür.",
             "**Kullanım Şartları ve Gizlilik Politikası** — Okuyup onay kutusunu işaretleyin.",
             "[[Hesabımı oluştur]] düğmesine tıklayın."
           ]
@@ -135,7 +159,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Bayilik veren profilini açmak için bu doğrulama gereklidir."
+          "text": "Bayilik veren profilini etkinleştirmek için hesabınızın doğrulanmış olması gerekir."
         },
         {
           "type": "figure",
@@ -155,6 +179,11 @@
           "type": "note",
           "tone": "info",
           "text": "Kod görünmüyorsa e-postanızın **istenmeyen e-posta (spam)** klasörüne de bakın."
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Yöntemi değiştir** ile kodu SMS olarak da alabilirsiniz; ancak belge yüklemek için e-posta adresinizin doğrulanmış olması gerekir. **Şimdi değil, hesabımda daha sonra hatırlat** ile doğrulamayı erteleyebilirsiniz, ama bayilik veren profili doğrulama olmadan etkinleşmez."
         }
       ]
     },
@@ -212,13 +241,85 @@
       ]
     },
     {
-      "id": "sonra",
-      "done": true,
-      "title": "Kaydınız tamam. Sırada ne var?",
+      "id": "adim-6",
+      "step": 6,
+      "title": "İşletme detaylarınızı girin",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Panelinizde aktif profil artık **Bayilik veren**. Marka bilgilerinizi istediğiniz zaman sol menüdeki **İşletme profili** sayfasından güncelleyebilirsiniz."
+          "text": "Profil sayfanızdaki [[İşletme detaylarını yönet]] düğmesine tıklayın. Alanları doldurup [[Profil bilgilerini kaydet]] düğmesine tıklayın; **İşletme detayları kaydedildi.** mesajı görünür."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Şirket bilgileri** — **Şirket adı**, **Marka adı**, **Yetkili kişi**, **İletişim telefonu** ve **İletişim e-postası** zorunludur.",
+            "**İletişim ve fırsat detayları** — Franchise kategorisi, kuruluş yılı, isim hakkı bedeli, toplam yatırım bütçesi, hedef bölgeler, destek hizmetleri gibi fırsat bilgilerinizi girin.",
+            "**Görseller** — Logo, kapak ve galeri görsellerinin her biri en fazla 5 MB olabilir."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Vergi ve fatura adresi bilgilerini burada değil, güvenli belge alanındaki **Fatura Bilgileri** adımında girersiniz."
+        }
+      ]
+    },
+    {
+      "id": "adim-7",
+      "step": 7,
+      "title": "Belgelerinizi ve sözleşmelerinizi tamamlayın",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Profil sayfanızda **Şirket belgeleri** kartındaki [[Güvenli belge alanını aç]] bağlantısına tıklayın. Güvenli belge alanındaki adımlar şu sırayla açılır:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Belge Yükleme** — Zorunlu belgeleri [[Belge Yükle]] ile PDF olarak yükleyin; dosya başına en fazla 10 MB.",
+            "**Yönetim Onayı Bekleniyor** — Belgelerinizi yönetim ekibi inceler. Onaylandığında sayfa sizi sözleşme adımına geçirir.",
+            "**Sözleşme ve Şartlar** — Her sözleşmeyi [[Oku ve Onayla]] ile açın, metni okuyup [[Onayla ve İmzala]] düğmesine tıklayın. Tüm sözleşmeler imzalanınca fatura adımı açılır.",
+            "**Fatura Bilgileri** — Şirket, vergi, iletişim ve fatura adresi bilgilerinizi tamamlayıp [[Bilgileri Kaydet]] düğmesine tıklayın. Paket satın almak için bu bilgiler zorunludur.",
+            "**Paket Seçimi** — Size uygun paketi seçip [[Paketi Başlat]] ile ödemeye geçersiniz. Ödemeden önce e-posta doğrulaması gerekir. Paketleri [Paketler sayfasında](/paket-secimi) karşılaştırabilirsiniz."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "İlanınızı yayınlamak için aktif abonelik gerekir. Abonelik ayrıntıları [abonelik rehberinde](topic:uyelik-ve-abonelik)."
+        }
+      ]
+    },
+    {
+      "id": "adim-8",
+      "step": 8,
+      "title": "Doğrulama adımlarını incelemeye gönderin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bayilik veren profil sayfanıza dönün ve **Doğrulama adımları** alanındaki üç adımı gönderin."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Şirket profili** — [[İncelemeye gönder]] düğmesine tıklayın.",
+            "**Şirket belgeleri, Sözleşme** — Önce **Gerekli dosya veya sözleşmeleri güvenli belge alanında tamamladığımı onaylıyorum.** kutusunu işaretleyin, sonra [[İncelemeye gönder]] düğmesine tıklayın."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Gönderdiğiniz adımların durumu **İncelemede** olur. Yönetim incelemesinden sonra durum **Doğrulandı**, **Değişiklik gerekli** ya da **Reddedildi** olarak güncellenir."
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Profiliniz incelemede. Sırada ne var?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Panelinizde aktif profil **Bayilik veren**. Bayilik ilanınızı sol menüdeki **Bayilik ilanları** sayfasından taslak olarak hazırlayabilirsiniz; yayınlamak için profil doğrulaması ve aktif abonelik gerekir. Marka bilgilerinizi sol menüdeki **İşletme profili** sayfasından güncelleyebilirsiniz."
         },
         {
           "type": "image",
@@ -233,7 +334,7 @@
           "type": "fields",
           "items": [
             "**Aktif profil** — Panelinizde **Bayilik veren** olarak görünür.",
-            "**Bayilik ilanları, Başvurular** — Bayilik ilanlarınızı ve gelen başvuruları buradan yönetirsiniz."
+            "**Bayilik ilanları, Başvurular** — İlan taslaklarınızı ve gelen başvuruları buradan yönetirsiniz."
           ]
         }
       ]
@@ -241,14 +342,14 @@
   ],
   "next": [
     {
-      "topic": "firma-bilgileri-ve-dogrulama",
-      "title": "Firma bilgilerinizi doğrulayın",
-      "text": "Şirket profilini ve belgelerinizi incelemeye gönderin."
-    },
-    {
       "topic": "bayilik-ilani",
       "title": "Bayilik ilanı oluşturun",
       "text": "Bayilik modelinizi girişimcilere tanıtan ilan taslağı hazırlayın."
+    },
+    {
+      "topic": "uyelik-ve-abonelik",
+      "title": "Aboneliğinizi seçin",
+      "text": "İlanınızı yayınlamak için size uygun paketi seçin."
     },
     {
       "topic": "basvuru-yonetimi",
@@ -272,6 +373,14 @@
     {
       "question": "Aynı hesapla başka profiller de kullanabilir miyim?",
       "answer": "Evet. Panelde **Aktif profil** menüsünden profiller arasında geçiş yapabilir, **Profil yönet veya ekle** ile yeni profil ekleyebilirsiniz."
+    },
+    {
+      "question": "Belgeleri hangi biçimde yüklemeliyim?",
+      "answer": "Yalnızca PDF yükleyebilirsiniz; her dosya en fazla 10 MB olabilir. Güvenli belge alanında **Zorunlu** işaretli belgeleri yüklemeniz yeterlidir."
+    },
+    {
+      "question": "İlanımı ne zaman yayınlayabilirim?",
+      "answer": "İlanınızı profiliniz etkinleşince taslak olarak hazırlayabilirsiniz. Yayınlamak için profil doğrulamanızın tamamlanması ve aktif bir aboneliğiniz olması gerekir."
     }
   ],
   "cta": {

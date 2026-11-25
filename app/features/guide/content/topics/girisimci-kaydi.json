@@ -1,7 +1,7 @@
 {
   "slug": "girisimci-kaydi",
-  "summary": "HepTicaret'e girişimci olarak kayıt: hesabınızı oluşturun, e-postanızı doğrulayın ve girişimci profilinizi adım adım açın.",
-  "lead": "Hesabınızı oluşturun, e-posta adresinizi doğrulayın ve girişimci profilinizi açın. Bu rehberin sonunda girişim bilgileriniz profilinizde kayıtlı olacak.",
+  "summary": "HepTicaret'e girişimci olarak kayıt: hesabınızı oluşturun, e-postanızı doğrulayın, girişimci profilinizi açıp doğrulamaya gönderin.",
+  "lead": "Hesabınızı oluşturun, e-posta adresinizi doğrulayın, girişimci profilinizi açın ve doğrulamaya gönderin. Bu rehberin sonunda profiliniz yönetim incelemesinde olacak.",
   "facts": [
     {
       "icon": "clock",
@@ -16,11 +16,11 @@
     {
       "icon": "building",
       "label": "Sonuç",
-      "value": "Girişimci profiliniz açık"
+      "value": "Girişimci profiliniz incelemede"
     }
   ],
   "flow": {
-    "title": "Kayıt 5 adımda tamamlanır",
+    "title": "Kayıt 6 adımda tamamlanır",
     "steps": [
       {
         "target": "adim-1",
@@ -41,11 +41,15 @@
       {
         "target": "adim-5",
         "label": "Girişimi tanıtın"
+      },
+      {
+        "target": "adim-6",
+        "label": "İncelemeye gönderin"
       }
     ],
     "result": {
       "target": "sonra",
-      "label": "Profilinizi doğrulatın"
+      "label": "Profiliniz incelemede"
     }
   },
   "sections": [
@@ -83,13 +87,13 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Ana sayfadaki **Size En Uygun Rolü Seçin** alanında mor renkli **Girişimci** kartındaki [[Girişimci olarak kaydol]] bağlantısına tıklayın."
+          "text": "Ana sayfadaki **Size En Uygun Rolü Seçin** alanında mor renkli **Girişimci / bayilik alan** kartındaki [[Girişimci olarak kaydol]] bağlantısına tıklayın."
         },
         {
           "type": "image",
           "image": {
             "src": "adim-1-rol.webp",
-            "alt": "Ana sayfada Girişimci rol kartı işaretli",
+            "alt": "Ana sayfada Girişimci / bayilik alan rol kartı işaretli",
             "width": 1600,
             "height": 656
           }
@@ -121,7 +125,7 @@
           "fields": [
             "**Ad, Soyad** — Hesabınız bu isimle açılır; panelinizde de bu adı görürsünüz.",
             "**Telefon, E-posta adresi** — Doğrulama kodu bu e-posta adresine gelir.",
-            "**Şifre, Şifre tekrar** — En az 8 karakter; 12 veya daha fazla karakter daha güçlüdür. Aynı şifreyi tekrar alanına da yazın, \"Şifreler eşleşiyor\" yazısı doğru yazdığınızı gösterir.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter. Yaygın ya da tek karakterin tekrarından oluşan şifreler kabul edilmez; daha güçlü bir şifre için 12 veya daha fazla karakter önerilir. İki şifre aynıysa **Şifreler eşleşiyor.** yazısı görünür.",
             "**Kullanım Şartları ve Gizlilik Politikası** — Okuyup onay kutusunu işaretleyin.",
             "[[Hesabımı oluştur]] düğmesine tıklayın."
           ]
@@ -155,6 +159,11 @@
           "type": "note",
           "tone": "info",
           "text": "Kod görünmüyorsa e-postanızın **istenmeyen e-posta (spam)** klasörüne de bakın."
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Yöntemi değiştir** ile kodu SMS olarak da alabilirsiniz. **Şimdi değil, hesabımda daha sonra hatırlat** ile doğrulamayı erteleyebilirsiniz, ama girişimci profili doğrulama olmadan etkinleşmez."
         }
       ]
     },
@@ -200,7 +209,7 @@
           "type": "fields",
           "items": [
             "**Profil bilgileri** — **Girişim adı** alanına girişiminizin adını, **Sektör** alanına çalıştığınız alanı, **Girişim aşaması** alanına işinizin şu anki durumunu yazın. **Girişim özeti** alanında iş fikrinizi, kimlere hitap ettiğinizi ve hedeflerinizi birkaç cümleyle anlatın.",
-            "**Doğrulama adımları** — Sağdaki bu alanda iki adım yer alır: **Girişim profili** ve **Kimlik doğrulaması**."
+            "**Doğrulama adımları** — Sağdaki bu alanda iki adım yer alır: **Girişim profili** ve **Kimlik doğrulaması**. Bunları bir sonraki adımda incelemeye gönderirsiniz."
           ]
         },
         {
@@ -211,20 +220,41 @@
       ]
     },
     {
-      "id": "sonra",
-      "done": true,
-      "title": "Kaydınız tamam. Sırada ne var?",
+      "id": "adim-6",
+      "step": 6,
+      "title": "Doğrulama adımlarını incelemeye gönderin",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Hesabınız ve girişimci profiliniz hazır. Sağdaki **Doğrulama adımları** alanındaki adımları buradan tamamlayabilirsiniz."
+          "text": "Sağdaki **Doğrulama adımları** alanında iki adımı da gönderin. Her gönderimde **Doğrulama adımı incelemeye gönderildi.** mesajı görünür."
         },
         {
           "type": "fields",
           "items": [
-            "**Girişim profili** — Kaydettiğiniz girişim bilgilerinizi kapsar.",
-            "**Kimlik doğrulaması** — Doğruladığınız hesabınızı bu profile bağlar; belge yüklemeniz gerekmez.",
-            "[[İncelemeye gönder]] — Her adımı, altındaki bu düğmeyle ayrı ayrı gönderirsiniz."
+            "**Girişim profili** — Kaydettiğiniz girişim bilgilerinizi kapsar. [[İncelemeye gönder]] düğmesine tıklayın.",
+            "**Kimlik doğrulaması** — Doğrulanmış hesabınızı bu profile bağlar; belge yüklemeniz gerekmez. [[İncelemeye gönder]] düğmesine tıklayın."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Gönderdiğiniz adımların durumu **İncelemede** olur. Yönetim incelemesinden sonra durum **Doğrulandı**, **Değişiklik gerekli** ya da **Reddedildi** olarak güncellenir."
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Profiliniz incelemede. Sırada ne var?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yönetim incelemesinden sonra profilinizin durumu **Doğrulandı**, **Değişiklik gerekli** ya da **Reddedildi** olur. Girişim bilgilerinizi istediğiniz zaman profil sayfanızdan güncelleyebilirsiniz."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Panel** — Girişimci profilinin panelde ayrı bir menüsü yoktur; panelde aktif profiliniz **Alıcı** görünür.",
+            "**Bayilik başvurusu** — Bir bayilik ilanına başvurduğunuzda başvuru penceresi **Bayilik alan** profilinizi kendiliğinden açar. Başvuru için e-posta adresinizin doğrulanmış olması gerekir."
           ]
         }
       ]
@@ -250,7 +280,7 @@
   "faq": [
     {
       "question": "Girişimci olarak kayıt kaç adımda tamamlanır?",
-      "answer": "Beş adımda: rolü seçersiniz, hesabınızı oluşturursunuz, e-postanızı doğrularsınız, girişimci profilini etkinleştirirsiniz ve girişim bilgilerinizi kaydedersiniz."
+      "answer": "Altı adımda: rolü seçersiniz, hesabınızı oluşturursunuz, e-postanızı doğrularsınız, girişimci profilini etkinleştirirsiniz, girişim bilgilerinizi kaydedersiniz ve doğrulama adımlarını incelemeye gönderirsiniz."
     },
     {
       "question": "Doğrulama kodu gelmezse ne yapmalıyım?",
@@ -263,6 +293,14 @@
     {
       "question": "Kimlik doğrulaması için belge yüklemem gerekir mi?",
       "answer": "Hayır. Kimlik doğrulaması, doğruladığınız hesabınızı girişimci profilinize bağlar; belge yüklemeniz gerekmez."
+    },
+    {
+      "question": "Panelimde neden Alıcı yazıyor?",
+      "answer": "Girişimci profilinin panelde ayrı bir menüsü yoktur; bu nedenle panelde aktif profiliniz **Alıcı** görünür. Girişimci profilinizi **Profiller** sayfasından yönetirsiniz."
+    },
+    {
+      "question": "Bayilik başvurusu için ayrı bir profil gerekir mi?",
+      "answer": "Evet. Başvurular **Bayilik alan** profiliyle yapılır. Bir ilana başvurduğunuzda başvuru penceresi bu profili kendiliğinden açar."
     }
   ],
   "cta": {

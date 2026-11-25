@@ -1,12 +1,12 @@
 {
   "slug": "alici-kaydi",
-  "summary": "HepTicaret'e alıcı olarak kayıt olun: hesabınızı oluşturun, e-postanızı doğrulayın ve alıcı profilinizi şirket bilgilerinizle tamamlayın.",
-  "lead": "Hesabınızı oluşturun, e-posta adresinizi doğrulayın ve alıcı profilinizi şirket bilgilerinizle tamamlayın. Bu rehberin sonunda alıcı araçlarınız sol menüde hazır olacak.",
+  "summary": "HepTicaret'e alıcı olarak kayıt olun: hesabınızı açın, profilinizi tamamlayın, belgenizi yükleyip sözleşmenizi imzalayarak teklif istemeye hazırlanın.",
+  "lead": "Hesabınızı oluşturun, e-posta adresinizi doğrulayın ve alıcı profilinizi şirket bilgilerinizle tamamlayın. Ardından belgelerinizi yükleyip sözleşmenizi imzalayın; ürünlerden teklif isteyebilmek için ikisi de gerekir.",
   "facts": [
     {
       "icon": "clock",
       "label": "Süre",
-      "value": "Birkaç dakika"
+      "value": "Kayıt birkaç dakika; belge onayı yönetim incelemesine bağlı"
     },
     {
       "icon": "wallet",
@@ -16,11 +16,11 @@
     {
       "icon": "building",
       "label": "Sonuç",
-      "value": "Alıcı profiliniz açık"
+      "value": "Teklif istemeye hazır alıcı profili"
     }
   ],
   "flow": {
-    "title": "Kayıt 4 adımda tamamlanır",
+    "title": "Kayıt 7 adımda tamamlanır",
     "steps": [
       {
         "target": "adim-1",
@@ -37,11 +37,23 @@
       {
         "target": "adim-4",
         "label": "Profili tamamlayın"
+      },
+      {
+        "target": "adim-5",
+        "label": "Firma ve adresi girin"
+      },
+      {
+        "target": "adim-6",
+        "label": "Belgelerinizi yükleyin"
+      },
+      {
+        "target": "adim-7",
+        "label": "Sözleşmeyi imzalayın"
       }
     ],
     "result": {
       "target": "sonra",
-      "label": "Alıcı araçlarınızı kullanın"
+      "label": "Teklif istemeye hazırsınız"
     }
   },
   "sections": [
@@ -67,6 +79,14 @@
             {
               "title": "Kısa şirket açıklaması.",
               "text": "Ne iş yaptığınız ve neler tedarik etmek istediğiniz."
+            },
+            {
+              "title": "Adres bilgileri.",
+              "text": "Ülke, şehir, ilçe ve açık adres."
+            },
+            {
+              "title": "İstenen belgeler.",
+              "text": "PDF biçiminde, her biri en fazla 10 MB."
             }
           ]
         }
@@ -117,7 +137,7 @@
           "fields": [
             "**Ad, Soyad** — Hesabınız bu isimle açılır; panelinizde de bu adı görürsünüz.",
             "**Telefon, E-posta adresi** — E-posta adresiniz giriş bilginizdir ve doğrulama kodu buraya gelir. Düzenli kullandığınız bir adres seçin.",
-            "**Şifre, Şifre tekrar** — En az 8 karakter. Şifre uzadıkça güç çubuğu dolar; 12 ve üzeri karakter önerilir. Şifreler aynıysa \"Şifreler eşleşiyor\" yazısı görünür.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter. Yaygın ya da tek karakterin tekrarından oluşan şifreler kabul edilmez; daha güçlü bir şifre için 12 veya daha fazla karakter önerilir. İki şifre aynıysa **Şifreler eşleşiyor.** yazısı görünür.",
             "**Kullanım Şartları ve Gizlilik Politikası** — Okuyup onay kutusunu işaretleyin.",
             "[[Hesabımı oluştur]] düğmesine tıklayın."
           ]
@@ -147,6 +167,11 @@
           "type": "note",
           "tone": "info",
           "text": "Kod görünmüyorsa e-postanızın **istenmeyen e-posta (spam)** klasörüne de bakın."
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Yöntemi değiştir** ile kodu SMS olarak da alabilirsiniz; ancak belge yüklemek ve teklif istemek için e-posta adresinizin doğrulanmış olması gerekir."
         }
       ]
     },
@@ -157,7 +182,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Doğrulamanın ardından alıcı profil sayfanız kendiliğinden açılır. Şirket adınızı resmî unvanıyla, varsa web sitenizi tam adresiyle yazın; **Şirket açıklaması** alanında firmanızın ne iş yaptığını ve hangi ürünleri tedarik etmek istediğinizi birkaç cümleyle anlatın. Ardından [[Profil bilgilerini kaydet]] düğmesine tıklayın."
+          "text": "Doğrulamanın ardından alıcı profil sayfanız açılır. Alıcı profili kayıtla birlikte etkindir; ayrıca etkinleştirmeniz gerekmez. Şirket adınızı resmî unvanıyla, varsa web sitenizi tam adresiyle yazın; **Şirket açıklaması** alanında firmanızın ne iş yaptığını ve hangi ürünleri tedarik etmek istediğinizi birkaç cümleyle anlatın. Ardından [[Profil bilgilerini kaydet]] düğmesine tıklayın."
         },
         {
           "type": "image",
@@ -173,19 +198,71 @@
           "items": [
             "**Onay mesajı** — Kaydın tamamlandığını gösterir.",
             "**Profil bilgileri** — Şirket adı, web sitesi ve şirket açıklaması. Daha sonra güncelleyebilirsiniz.",
-            "**Doğrulama adımları** — Alıcı profili için ek bir doğrulama adımı yoktur."
+            "**Doğrulama adımları** — Alıcı profili için ek doğrulama adımı yoktur. Teklif isteyebilmek için ise belge ve sözleşme adımlarını tamamlamanız gerekir."
           ]
+        }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
+      "title": "Firma ve adres bilgilerinizi girin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Profil sayfanızdaki [[İşletme detaylarını yönet]] düğmesine tıklayın."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Firma** — Sektör, şirket türü, **Vergi / MERSİS / VAT Numarası**, ticaret sicil numarası ve vergi dairesini girip [[Değişiklikleri kaydet]] düğmesine tıklayın. Bu alanlar isteğe bağlıdır.",
+            "**Adres** — Sol menüdeki **Adresler** sayfasında ülke, şehir, ilçe ve açık adresinizi girip [[Değişiklikleri kaydet]] düğmesine tıklayın. Adresinizi firma bilgilerini doldurmadan da kaydedebilirsiniz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-6",
+      "step": 6,
+      "title": "Belgelerinizi yükleyin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Teklif isteyebilmek için belgelerinizin onaylanması gerekir. Sol menüdeki **Belgeler ve sözleşmeler** sayfasını açın."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Yüklenmesi Gereken Belgeler** — İstenen belgeleri [[Yükle]] ile PDF olarak yükleyin; dosya başına en fazla 10 MB.",
+            "**Onay Bekleniyor** — Yüklediğiniz belgeleri yönetim ekibi inceler. Onaylanınca durum **Onaylandı** olur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-7",
+      "step": 7,
+      "title": "Sözleşmeyi imzalayın",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Belgeleriniz onaylandıktan sonra aynı sayfada **Sözleşmeler** sekmesine geçin. Sözleşmeyi [[Sözleşme Oku ve İmzala]] ile açın, metni okuyup penceredeki [[Sözleşme Oku ve İmzala]] düğmesine tıklayın; **Sözleşme başarıyla imzalandı!** mesajı görünür."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Sözleşme, belgeleriniz onaylanmadan imzalanamaz."
         }
       ]
     },
     {
       "id": "sonra",
       "done": true,
-      "title": "Kaydınız tamam. Sırada ne var?",
+      "title": "Hesabınız hazır. Sırada ne var?",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Aktif profiliniz artık **Alıcı**; sol menüde alıcı araçlarınız görünür. Daha ayrıntılı bilgiler için profil sayfasındaki [[İşletme detaylarını yönet]] düğmesini kullanın: **Firma** sekmesinde sektör, şirket türü, vergi numarası ve vergi dairesi gibi isteğe bağlı alanlar bulunur."
+          "text": "Aktif profiliniz **Alıcı**; sol menüde alıcı araçlarınız görünür. E-posta doğrulamanız, onaylı belgeniz ve imzalı sözleşmeniz tamam olduğunda ürünlerden teklif isteyebilirsiniz."
         },
         {
           "type": "image",
@@ -200,8 +277,8 @@
           "type": "fields",
           "items": [
             "**Teklifler, Siparişler, Favoriler** — Alıcı araçlarınız.",
-            "**Adresler** — Ülke, şehir, ilçe ve açık adresinizi girip kaydedin.",
-            "**Belgeler ve sözleşmeler** — Ürünlere teklif gönderebilmek için belgelerinizin onaylanması ve sözleşmenizin imzalanması gerekir; ikisini de buradan tamamlarsınız.",
+            "**Adresler** — Adres bilgilerinizi buradan güncellersiniz.",
+            "**Belgeler ve sözleşmeler** — Belge ve sözleşme durumunuzu buradan izlersiniz.",
             "**Firma ve İşletme detayları** — Şirket bilgilerinizi istediğiniz zaman güncelleyebilirsiniz."
           ]
         }
@@ -209,11 +286,6 @@
     }
   ],
   "next": [
-    {
-      "topic": "firma-bilgileri-ve-dogrulama",
-      "title": "Firma bilgilerinizi doldurun",
-      "text": "Şirket bilgilerinizi ve belgelerinizi tamamlayın."
-    },
     {
       "topic": "urun-ve-tedarikci-arama",
       "title": "Ürün ve tedarikçi arayın",
@@ -223,6 +295,11 @@
       "topic": "teklif-alma",
       "title": "Teklif alın",
       "text": "Tedarikçilerden teklif isteyin."
+    },
+    {
+      "topic": "panel-kullanimi",
+      "title": "Panelinizi tanıyın",
+      "text": "Menüleri ve araçları keşfedin."
     }
   ],
   "faq": [
@@ -232,7 +309,7 @@
     },
     {
       "question": "Şifrem kaç karakter olmalı?",
-      "answer": "En az 8 karakter. Şifre uzadıkça güç çubuğu dolar; 12 ve üzeri karakter önerilir."
+      "answer": "En az 8 karakter. Yaygın ya da tek karakterin tekrarından oluşan şifreler kabul edilmez; 12 veya daha fazla karakter önerilir."
     },
     {
       "question": "Şirket bilgilerimi sonra değiştirebilir miyim?",
@@ -243,8 +320,8 @@
       "answer": "Hayır. Firma sekmesindeki sektör, şirket türü, vergi numarası ve vergi dairesi alanları isteğe bağlıdır; hazır olduğunuzda tamamlayabilirsiniz."
     },
     {
-      "question": "Ürünlere teklif göndermek için ne gerekir?",
-      "answer": "Belgelerinizin onaylanması ve sözleşmenizin imzalanması gerekir. İkisini de sol menüdeki **Belgeler ve sözleşmeler** sayfasından tamamlarsınız."
+      "question": "Ürünlerden teklif istemek için ne gerekir?",
+      "answer": "E-posta adresinizin doğrulanmış, belgelerinizin onaylanmış ve sözleşmenizin imzalanmış olması gerekir. Belge ve sözleşmeyi sol menüdeki **Belgeler ve sözleşmeler** sayfasından tamamlarsınız."
     }
   ],
   "cta": {

@@ -11,7 +11,7 @@
     {
       "icon": "shield",
       "label": "Gizlilik",
-      "value": "İletişim bilgileriniz gizli kalır"
+      "value": "İletişim bilgileri teklif onaylanınca açılır"
     },
     {
       "icon": "check",
@@ -49,8 +49,8 @@
           "type": "checklist",
           "items": [
             {
-              "title": "Alıcı hesabınız.",
-              "text": "Teklif talebi hesabınızla gönderilir. Belgelerinizin onaylanmış ve sözleşmenizin imzalanmış olması gerekir; [alıcı kayıt rehberinde](topic:alici-kaydi) anlatıyoruz."
+              "title": "Onaylı alıcı hesabınız.",
+              "text": "Teklif göndermek için giriş yapmanız gerekir. Ayrıca e-postanız doğrulanmış, belgeleriniz onaylanmış ve sözleşmeniz imzalanmış olmalı; biri eksikse **Hesap Onayı Gerekli** penceresi çıkar. Adımları [alıcı kayıt rehberinde](topic:alici-kaydi) anlatıyoruz."
             },
             {
               "title": "İstediğiniz miktar.",
@@ -86,10 +86,10 @@
             "height": 1396
           },
           "fields": [
-            "**Gizli iletişim güvencesi** — Tedarikçinin telefon ve e-posta bilgileri baştan gösterilmez. Bu bilgiler teklif ve pazarlıktan sonra, iki taraf da onay verdiğinde açılır.",
+            "**Gizli iletişim güvencesi** — Tedarikçinin telefon ve e-posta bilgileri baştan gösterilmez. Bu bilgiler teklif onaylandığında açılır.",
             "**Talep edilen miktar** — İstediğiniz miktarı yazın. Alanın altında ürünün minimum sipariş miktarı yazar; daha azını giremezsiniz. **Satış birimi** ürünün kendi birimiyle hazır gelir.",
-            "**Teklif birim fiyat beklentiniz** — İsteğe bağlıdır. Hedef bir fiyatınız varsa birim başına yazın. Boş bırakırsanız fiyatı tedarikçi önerir.",
-            "**Teslimat ili / ülkesi** — Zorunludur. Tedarikçi teklifini teslimat yerine göre hazırlar."
+            "**Teklif birim fiyat beklentiniz** — İsteğe bağlıdır. Yazarsanız teklif sizin fiyatınızla başlar. Boş bırakırsanız fiyatı tedarikçiden istersiniz; bu durumda tedarikçi karşı teklif verene kadar mesaj yazamazsınız.",
+            "**Teslimat ili / ülkesi** — Zorunludur, en fazla 120 karakter olabilir. Tedarikçi teklifini teslimat yerine göre hazırlar."
           ]
         }
       ]
@@ -109,7 +109,7 @@
           },
           "fields": [
             "**OEM / private label üretim istiyorum** ve **Önceden numune gönderilmesini istiyorum** — İsteğe bağlı kutulardır. Ürünün kendi markanızla üretilmesini istiyorsanız birincisini, siparişten önce ürünü görmek istiyorsanız ikincisini işaretleyin.",
-            "**Teklif notu ve şartlarınız** — Teslimat süresi, ödeme vadesi ve teknik ayrıntılar gibi şartlarınızı yazın.",
+            "**Teklif notu ve şartlarınız** — Teslimat süresi, ödeme vadesi ve teknik ayrıntılar gibi şartlarınızı en fazla 1.500 karakterle yazın.",
             "[[Teklif ver ve iletişimi başlat]] düğmesi talebi gönderir."
           ]
         },
@@ -127,7 +127,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Her şey hazırsa [[Teklif ver ve iletişimi başlat]] düğmesine tıklayın. Düğmenin adında \"teklif ver\" geçse de bu adımda tedarikçiye bir teklif talebi iletirsiniz; fiyatı tedarikçiyle birlikte netleştirirsiniz. Ekranda **Teklif Gönderildi** penceresini gördüğünüzde talebiniz tedarikçiye ulaşmış demektir."
+          "text": "Her şey hazırsa [[Teklif ver ve iletişimi başlat]] düğmesine tıklayın. Düğmenin adında \"teklif ver\" geçse de bu adımda tedarikçiye bir teklif talebi iletirsiniz; fiyatı tedarikçiyle birlikte netleştirirsiniz. Ekranda **Teklif Gönderildi** penceresini gördüğünüzde talebiniz tedarikçiye ulaşmış demektir; tedarikçiye bildirim ve e-posta gider."
         },
         {
           "type": "figure",
@@ -150,7 +150,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Tedarikçi talebinizi yanıtladığında, teklifi panelinizdeki **Teklifler** sayfasından takip edebilirsiniz."
+          "text": "Talebinizi panelinizdeki **Teklifler** sayfasından izleyin. Yeni kart **Beklemede** durumundadır ve **Son Teklif** alanında **Siz** yazar; sıra tedarikçidedir. Tedarikçi karşı teklif gönderdiğinde ya da teklifi onayladığında burada görürsünüz; mesajlaşma da o zaman açılır. Teklif onaylandığında iki tarafın iletişim bilgileri açılır. Ayrıntılar [teklif yönetimi rehberinde](topic:teklif-yonetimi)."
         }
       ]
     }
@@ -175,15 +175,15 @@
   "faq": [
     {
       "question": "Birim fiyat beklentisi yazmak zorunda mıyım?",
-      "answer": "Hayır, isteğe bağlıdır. Boş bırakırsanız fiyatı tedarikçi önerir."
+      "answer": "Hayır, isteğe bağlıdır. Boş bırakırsanız fiyatı tedarikçiden istersiniz; tedarikçi karşı teklif verene kadar mesaj yazamazsınız."
     },
     {
       "question": "Hangi alanlar zorunlu?",
-      "answer": "Talep edilen miktar ile teslimat ili / ülkesi zorunludur. Miktar, ürünün minimum sipariş miktarından az olamaz."
+      "answer": "Talep edilen miktar ile teslimat ili / ülkesi zorunludur. Miktar, ürünün minimum sipariş miktarından az olamaz. Teslimat yeri en fazla 120, teklif notu en fazla 1.500 karakter olabilir."
     },
     {
       "question": "Tedarikçi telefonumu veya e-postamı görür mü?",
-      "answer": "Baştan görmez. İletişim bilgileri, teklif ve pazarlıktan sonra iki taraf da onay verdiğinde açılır."
+      "answer": "Baştan görmez. İletişim bilgileri teklif onaylandığında iki taraf için de açılır."
     },
     {
       "question": "Teklif notuna iletişim bilgisi yazabilir miyim?",
@@ -191,7 +191,7 @@
     },
     {
       "question": "Teklif göndermek için hesabımda neler tamamlanmış olmalı?",
-      "answer": "Belgelerinizin onaylanmış ve sözleşmenizin imzalanmış olması gerekir. İkisini de panelinizdeki **Belgeler ve sözleşmeler** sayfasından tamamlarsınız."
+      "answer": "Giriş yapmış olmanız, e-postanızın doğrulanmış, belgelerinizin onaylanmış ve sözleşmenizin imzalanmış olması gerekir. Biri eksikse **Hesap Onayı Gerekli** penceresi çıkar. Belgeleri ve sözleşmeyi panelinizdeki **Belgeler ve sözleşmeler** sayfasından tamamlarsınız."
     }
   ],
   "cta": {

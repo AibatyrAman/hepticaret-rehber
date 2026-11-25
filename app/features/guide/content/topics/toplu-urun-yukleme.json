@@ -1,7 +1,7 @@
 {
   "slug": "toplu-urun-yukleme",
-  "summary": "Çok sayıda ürünü tek dosyadan ekleyin: şablonu seçin, örnek dosyayı doldurun, kontrol edin ve ürünlerinizi birlikte aktarın.",
-  "lead": "Ürünlerinizi tek tek girmek yerine bir tabloda hazırlayıp hepsini birlikte yükleyin. Aynı yöntemle mevcut ürünlerinizi de güncelleyebilirsiniz.",
+  "summary": "Çok sayıda ürünü tek dosyadan ekleyin: şablonu seçin, örnek dosyayı doldurun, kontrol edin, hatalı satırları düzeltin ve ürünlerinizi aktarın.",
+  "lead": "Ürünlerinizi tek tek girmek yerine bir tabloda hazırlayıp hepsini birlikte yükleyin. Dosya önce kontrol edilir; siz onaylamadan ürün eklenmez. Ürünler taslak olarak eklenir. Aynı yöntemle mevcut ürünlerinizi de güncelleyebilirsiniz.",
   "facts": [
     {
       "icon": "building",
@@ -16,11 +16,11 @@
     {
       "icon": "package",
       "label": "Sonuç",
-      "value": "Ürünleriniz hesabınızda"
+      "value": "Ürünleriniz taslak olarak eklendi"
     }
   ],
   "flow": {
-    "title": "Toplu yükleme 4 adımda tamamlanır",
+    "title": "Toplu yükleme 5 adımda tamamlanır",
     "steps": [
       {
         "target": "adim-1",
@@ -36,6 +36,10 @@
       },
       {
         "target": "adim-4",
+        "label": "Hatalı satırları düzeltin"
+      },
+      {
+        "target": "adim-5",
         "label": "Ürünleri aktarın"
       }
     ],
@@ -83,7 +87,7 @@
           },
           "fields": [
             "**Ürün şablonu** — Şablon, dosyanızdaki her sütunun hangi ürün bilgisine karşılık geldiğini belirler. Sistem dosyanızı böyle doğru okur.",
-            "**Boş örnek dosya** — CSV, Excel ve birkaç başka biçimde boş örnek indirebilirsiniz. Ürünlerinizi bu dosyaya satır satır yazarsanız sütun adlarıyla uğraşmazsınız.",
+            "**Boş örnek dosya** — CSV, Excel, JSON, NDJSON ve XML biçimlerinde boş örnek indirebilirsiniz. Ürünlerinizi bu dosyaya satır satır yazarsanız sütun adlarıyla uğraşmazsınız.",
             "[[Dosya kurallarını ve sütunları göster]] — Dosyanızda olması gerekenleri bir sonraki adımda inceleyin."
           ]
         }
@@ -103,15 +107,24 @@
             "height": 576
           },
           "fields": [
-            "**Zorunlu sütunlar** — Ürün adı, satış birimi ve birim fiyat. Satış birimi, fiyatın koli ya da adet gibi hangi birim için geçerli olduğunu söyler.",
-            "**İsteğe bağlı sütunlar** — Kategori, kısa açıklama ve minimum sipariş gibi bilgiler zorunlu değildir; ama alıcıların ürününüzü bulmasını kolaylaştırır.",
-            "**Desteklenen dosyalar** — Ekranda izin verilen dosya biçimleri ve dosya sınırları yazar."
+            "**Zorunlu sütunlar** — Ürün adı, satış birimi ve birim fiyat. Satış birimi, fiyatın koli ya da adet gibi hangi birim için geçerli olduğunu söyler; boş bırakırsanız adet kabul edilir.",
+            "**İsteğe bağlı sık kullanılan sütunlar** — Kısa açıklama, açıklama, kategori ve minimum sipariş gibi bilgiler alıcıların ürününüzü bulmasını kolaylaştırır.",
+            "**Desteklenen dosyalar** — .csv, .json, .ndjson, .jsonl, .xml, .xlsx ve .xlsm. Bir dosyada en fazla 100.000 satır olabilir; dosya en fazla 1 GB olmalıdır."
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Fiyat** — Binlik ayırıcı kullanmayın: 1250 ya da 1250,50 yazın.",
+            "**Kategori** — Platformdaki kategori adlarıyla, Ana > Alt biçiminde yazın; örneğin Hazır Giyim > Erkek Giyim.",
+            "**Görsel linkleri** — Linkleri noktalı virgülle (;) ayırın. Satır başına en fazla 10 http ya da https linki alınır.",
+            "**Stokta var mı?** — Bu sütunu doldurun; boş kalırsa ürün stokta yok sayılır."
           ]
         },
         {
           "type": "note",
           "tone": "tip",
-          "text": "**Mevcut bir ürünü güncellemek için** dosyadaki **Ürün ID** sütununu doldurun."
+          "text": "**Mevcut bir ürünü güncellemek için** dosyadaki **Ürün ID** sütununa ürünün kimliğini yazın. Kimlik, ürünün düzenleme sayfasının adresinde yer alır. Yayındaki bir ürünü güncellerseniz ilanı yeniden incelemeye gider ve onaylanana kadar yayından kalkabilir."
         }
       ]
     },
@@ -130,7 +143,7 @@
           },
           "fields": [
             "**Yükleme alanı** — Hazırladığınız dosyayı alana sürükleyin ya da tıklayıp seçin. Dosyanın adı ve boyutu alanda görünür.",
-            "[[Dosyayı kontrol et]] düğmesine tıklayın. Dosya yüklenir ve her satır tek tek denetlenir."
+            "[[Dosyayı kontrol et]] düğmesine tıklayın. Dosya yüklenir ve her satır tek tek denetlenir. **Kontrol sonuçları** alanında bulunan, aktarılabilir ve düzeltilecek ürün sayılarını görürsünüz."
           ]
         },
         {
@@ -143,6 +156,24 @@
     {
       "id": "adim-4",
       "step": 4,
+      "title": "Hatalı satırları düzeltin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Eksik ya da hatalı bilgi içeren satırlar **Düzeltilecek satırlar** altında listelenir. Örneğin **Dosyanızdaki 1 satır eksik veya hatalı bilgi içeriyor.** yazar."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Satır kartı** — Eksik bilgiyi doğrudan kartta doldurup [[Satırı Kaydet]]'e tıklayın. **Satır aktarıma hazır.** mesajı görünür.",
+            "[[Hataları İndir]] — Hatalı satırların listesini indirip dosyanızda düzeltebilirsiniz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
       "title": "Sonuçlara bakın ve ürünleri aktarın",
       "blocks": [
         {
@@ -154,14 +185,14 @@
             "height": 457
           },
           "fields": [
-            "**Kontrol sonuçları** — Dosyada bulunan ürün sayısını ve bunların kaçının aktarılabilir olduğunu görürsünüz.",
+            "**Kontrol sonuçları** — Dosyada bulunan ürün sayısını, bunların kaçının aktarılabilir olduğunu ve kaçının düzeltilmesi gerektiğini görürsünüz.",
             "[[Sorunsuz Ürünleri Aktar]] — Sonuçlar uygunsa bu düğmeye tıklayın. Yalnızca kontrolden geçen satırlar aktarılır."
           ]
         },
         {
           "type": "note",
           "tone": "info",
-          "text": "Uzun işlemler arka planda sürer. Aktarım başladığında ve tamamlandığında size e-posta gönderilir."
+          "text": "Uzun işlemler arka planda sürer. Aktarım başladığında ve tamamlandığında size e-posta gönderilir. Ürünler yayına çıkmaz; taslak olarak eklenir ve ilan incelemesini bekler."
         }
       ]
     },
@@ -187,12 +218,12 @@
           "type": "fields",
           "items": [
             "**Tamamlandı** — Aktarımın bittiğini gösterir.",
-            "**Eklenen** — Hesabınıza eklenen ürün sayısı. Hemen alttaki **Aktarım durumu** alanında yeni ve güncellenen ürünleri ayrıca izleyebilirsiniz."
+            "**Eklenen** — Hesabınıza eklenen ürün sayısı. Hemen alttaki **Aktarım durumu** alanında tamamlanan, yeni, güncellenen, hatalı ve atlanan ürünleri ayrıca izleyebilirsiniz."
           ]
         },
         {
           "type": "paragraph",
-          "text": "Yeni ürünlerinizi de aynı yöntemle tek dosyadan ekleyebilir ya da güncelleyebilirsiniz. Ürünleri tek tek yüklemek isterseniz [ürün yükleme rehberine](topic:urun-yukleme) bakın."
+          "text": "Eklenen ürünler **Ürünler** sayfasında **Taslak / inceleme bekliyor** olarak görünür. Sol menüdeki **İçe aktarım geçmişi** sayfasında yüklediğiniz tüm dosyaları ve sonuçlarını görür, gerekirse **Hata Raporu**'nu indirirsiniz. Yayına alma adımlarını [ürün yönetimi rehberinde](topic:urun-yonetimi), tek tek yüklemeyi [ürün yükleme rehberinde](topic:urun-yukleme) anlatıyoruz."
         }
       ]
     }
@@ -215,16 +246,24 @@
       "answer": "Hayır. Kontrol sırasında dosya denetlenir, ürün eklenmez. Ürünler yalnızca **Sorunsuz Ürünleri Aktar** düğmesine tıkladığınızda eklenir."
     },
     {
+      "question": "Hatalı satırlar ne olur?",
+      "answer": "Hatalı satırlar **Düzeltilecek satırlar** altında listelenir. Eksik bilgiyi orada doldurup **Satırı Kaydet**'e tıklayabilir ya da **Hataları İndir** ile listeyi alıp dosyanızda düzeltebilirsiniz. **Sorunsuz Ürünleri Aktar** yalnızca kontrolden geçen satırları aktarır."
+    },
+    {
       "question": "Hangi bilgiler zorunlu?",
-      "answer": "Ürün adı, satış birimi ve birim fiyat. Kategori, kısa açıklama ve minimum sipariş gibi diğer sütunlar isteğe bağlıdır."
+      "answer": "Ürün adı, satış birimi ve birim fiyat. Satış birimini boş bırakırsanız adet kabul edilir. Kategoriyi platformdaki adlarla Ana > Alt biçiminde yazın."
     },
     {
       "question": "Mevcut ürünlerimi de güncelleyebilir miyim?",
-      "answer": "Evet. Dosyada **Ürün ID** sütununu doldurmanız yeterlidir."
+      "answer": "Evet. Dosyada **Ürün ID** sütununa ürünün kimliğini yazın; kimlik, ürünün düzenleme sayfasının adresinde yer alır. Yayındaki bir ürün güncellenince ilanı yeniden incelemeye gider."
     },
     {
       "question": "Boş bir dosyayı nereden alırım?",
-      "answer": "**Toplu içe aktarım** sayfasındaki **Boş örnek dosya** düğmelerinden CSV, Excel ve diğer biçimleri indirebilirsiniz."
+      "answer": "**Toplu içe aktarım** sayfasındaki **Boş örnek dosya** düğmelerinden CSV, Excel, JSON, NDJSON ve XML örneklerini indirebilirsiniz."
+    },
+    {
+      "question": "Aktarılan ürünler hemen yayına çıkar mı?",
+      "answer": "Hayır. Ürünler taslak olarak eklenir ve ilan incelemesini bekler. Yayın için ilan onayı, doğrulanmış satıcı profili ve aktif abonelik gerekir."
     }
   ],
   "cta": {

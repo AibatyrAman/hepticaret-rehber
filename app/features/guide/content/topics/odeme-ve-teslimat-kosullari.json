@@ -56,7 +56,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Ürün sayfasında **Ödeme ve teslimat** sekmesini açın. Tedarikçinin sunduğu teslimat yöntemlerini ve kabul ettiği ödeme koşullarını burada görürsünüz."
+          "text": "Ürün sayfasında **Ödeme ve teslimat** sekmesini açın. Tedarikçinin sunduğu teslimat yöntemlerini ve kabul ettiği ödeme koşullarını burada görürsünüz. Bunlar tedarikçinin beyan ettiği koşullardır; ödeme HepTicaret üzerinden alınmaz, tedarikçiyle doğrudan yapılır."
         },
         {
           "type": "image",
@@ -71,8 +71,8 @@
           "type": "fields",
           "items": [
             "**Ödeme ve teslimat** sekmesi — Koşullar bu sekmede toplanır.",
-            "**Teslimat yöntemleri** — Bu üründe kargo, ambar ve depodan teslim var.",
-            "**Ödeme Koşulları** — Bu üründe Havale/EFT ve Kredi kartı tanımlı."
+            "**Teslimat yöntemleri** — Tedarikçinin sunduğu teslimat yöntemleri. Örnekteki üründe kargo, ambar ve depodan teslim var.",
+            "**Ödeme Koşulları** — Tedarikçinin kabul ettiği ödeme yöntemleri. Ödemeyi bu yöntemlerle tedarikçiye doğrudan yaparsınız."
           ]
         },
         {
@@ -93,6 +93,10 @@
       "title": "Teklif notunda koşullarınızı yazın",
       "blocks": [
         {
+          "type": "paragraph",
+          "text": "Ürün sayfasının sağındaki **Doğrudan teklif gönder** formunda miktarı, beklediğiniz birim fiyatı ve teslimat ilini ya da ülkesini yazın. Numune ya da kendi markanızla üretim istiyorsanız **Önceden numune gönderilmesini istiyorum** ve **OEM / private label üretim istiyorum** kutularını işaretleyin."
+        },
+        {
           "type": "figure",
           "image": {
             "src": "adim-2-teklif.webp",
@@ -101,14 +105,19 @@
             "height": 1040
           },
           "fields": [
-            "**Teslimat ili / ülkesi** — Zorunlu alandır. Malın nereye gideceğini yazın; tedarikçi teklifinizi bu teslimat yerine göre değerlendirir.",
-            "**Teklif notu ve şartlarınız** — Beklediğiniz teslim süresini ve ödeme vadesini yazın. Örneğin: \"Teslimat 10 iş günü içinde kargo ile olsun. Ödeme havale/EFT ile 30 gün vadeli tercih ederiz.\""
+            "**Teslimat ili / ülkesi** — Zorunlu alandır, en fazla 120 karakter. Malın nereye gideceğini yazın; tedarikçi teklifinizi bu teslimat yerine göre değerlendirir.",
+            "**Teklif notu ve şartlarınız** — Beklediğiniz teslim süresini ve ödeme vadesini yazın; not en fazla 1.500 karakter olabilir. Örneğin: \"Teslimat 10 iş günü içinde kargo ile olsun. Ödeme havale/EFT ile 30 gün vadeli tercih ederiz.\""
           ]
         },
         {
           "type": "note",
           "tone": "info",
-          "text": "Notunuza telefon ya da e-posta eklemeyin. Bu bilgiler iki taraf da teklifi kabul ettikten sonra paylaşılır."
+          "text": "Notunuza telefon ya da e-posta eklemeyin; bu bilgiler iki taraf da teklifi kabul ettikten sonra paylaşılır. Formu doldurunca [[Teklif ver ve iletişimi başlat]] düğmesine tıklayın."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Teklif gönderebilmek için e-postanızın doğrulanmış, belgelerinizin onaylanmış ve sözleşmelerinizin imzalanmış olması gerekir."
         },
         {
           "type": "paragraph",
@@ -185,7 +194,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Onaylanan teklifleriniz panelinizdeki **Siparişler** sayfasında listelenir."
+          "text": "Onaylanan teklifleriniz panelinizdeki **Siparişler** sayfasında listelenir. Sayfanın üstündeki notta yazdığı gibi teslimat, ödeme ve sevkiyat ticaret ortağınızla doğrudan kararlaştırılır; platform henüz bu adımları takip etmez."
         },
         {
           "type": "image",
@@ -199,7 +208,7 @@
         {
           "type": "fields",
           "items": [
-            "**Ürün adı, tarih ve miktar** — Onaylanan teklif tek bakışta görünür.",
+            "**Ürün adı, tarih ve miktar** — Onaylanan teklif tek bakışta görünür. Tarih, teklifin oluşturulduğu tarihtir.",
             "[[Teklifleri gör]] — Sizi ilgili teklife götürür."
           ]
         }
@@ -212,7 +221,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Koşulları ürün sayfasında gördünüz, teklifinizde netleştirdiniz. Şimdi onaylanan tekliften sonra [mesajlaşma](topic:mesajlasma) ile tedarikçiyle ayrıntıları konuşabilirsiniz."
+          "text": "Koşulları ürün sayfasında gördünüz, teklifinizde netleştirdiniz. Ödeme ve sevkiyat tedarikçinizle doğrudan yürür. Ayrıntıları onaylanan teklifin penceresinden [mesajlaşma](topic:mesajlasma) ile konuşabilirsiniz."
         }
       ]
     }
@@ -237,7 +246,7 @@
   "faq": [
     {
       "question": "Ödeme platform üzerinden mi yapılır?",
-      "answer": "Hayır. Platform ödeme almaz. Ödeme koşullarını teklif notunuzda yazar, ayrıntıları onaydan sonra tedarikçiyle doğrudan kararlaştırırsınız."
+      "answer": "Hayır. Platform ödeme almaz. Ürün sayfasındaki ödeme koşulları tedarikçinin beyanıdır. Ödeme vadesini teklif notunuzda yazar, ayrıntıları onaydan sonra tedarikçiyle doğrudan kararlaştırırsınız."
     },
     {
       "question": "Kargo platformda takip edilir mi?",
@@ -249,7 +258,7 @@
     },
     {
       "question": "Teklif notuna telefon veya e-posta yazabilir miyim?",
-      "answer": "Yazmayın. Bu bilgiler iki taraf da teklifi kabul ettikten sonra paylaşılır."
+      "answer": "Yazmayın. Bu bilgiler iki taraf da teklifi kabul ettikten sonra paylaşılır. Not en fazla 1.500 karakter olabilir."
     },
     {
       "question": "Onaylanan teklifimi nerede bulurum?",

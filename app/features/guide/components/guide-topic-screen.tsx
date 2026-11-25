@@ -138,10 +138,10 @@ export default function GuideTopicScreen() {
           <h1 className="m-0 mb-3 text-[28px] font-black leading-tight tracking-tight text-ink md:text-[38px]">{topic.title}</h1>
           <p className="m-0 mb-4 max-w-[680px] text-[16.5px] leading-[1.65] md:text-lg"><GuideInline text={content.lead} /></p>
           <GuideMetaRow topic={topic} audience={audience} readMinutes={readMinutes} />
+          <GuideVideo topic={topic} />
           <GuideFacts facts={content.facts} />
           <GuideFlow flow={content.flow} />
           <GuideTocCompact content={content} faqTitle={faqTitle} />
-          <GuideVideo topic={topic} />
           {content.sections.map((section) => <SectionView key={section.id} slug={topic.slug} section={section} />)}
           <GuideNextSteps items={content.next} />
           <GuideCtaCard cta={content.cta} className="mt-10 xl:hidden" />

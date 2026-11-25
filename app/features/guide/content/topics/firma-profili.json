@@ -1,12 +1,12 @@
 {
   "slug": "firma-profili",
-  "summary": "Firma profilinizi doldurun: tanıtım yazısı, yetkinlikler, logo ve tesis fotoğrafları ekleyin, alıcıların gördüğü sayfayı kontrol edin.",
-  "lead": "Firma profiliniz, alıcıların sizi tanıdığı vitrindir. İşletme detaylarınızı doldurun, logonuzu ve tesis fotoğraflarınızı ekleyin, sonra alıcıların gördüğü sayfaya bakın.",
+  "summary": "Firma profilinizi doldurun: tanıtım, yetkinlikler, logo ve tesis fotoğrafları, keşif profili; ardından alıcıların gördüğü sayfayı kontrol edin.",
+  "lead": "Firma profiliniz, alıcıların sizi tanıdığı vitrindir. İşletme detaylarınızı doldurun, logonuzu ve tesis fotoğraflarınızı ekleyin, alıcı aramalarını besleyen keşif profilinizi hazırlayın, sonra alıcıların gördüğü sayfaya bakın.",
   "facts": [
     {
       "icon": "building",
       "label": "Nerede",
-      "value": "İşletme detayları sayfası"
+      "value": "İşletme profili ve Tedarikçi yapılandırması"
     },
     {
       "icon": "upload",
@@ -20,7 +20,7 @@
     }
   ],
   "flow": {
-    "title": "Firma profili 5 adımda hazırlanır",
+    "title": "Firma profili 6 adımda hazırlanır",
     "steps": [
       {
         "target": "adim-1",
@@ -40,12 +40,16 @@
       },
       {
         "target": "adim-5",
+        "label": "Keşif profilini doldurun"
+      },
+      {
+        "target": "adim-6",
         "label": "Profilinizi kontrol edin"
       }
     ],
     "result": {
       "target": "sonra",
-      "label": "Güncel tutun"
+      "label": "Firma profiliniz hazır"
     }
   },
   "sections": [
@@ -83,7 +87,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sol menüdeki **Profiller**'den satıcı profilinizi açın ve [[İşletme detaylarını yönet]] düğmesine tıklayın."
+          "text": "Sol menüdeki **İşletme profili**'ne tıklayın. Açılan satıcı profil sayfasında [[İşletme detaylarını yönet]] düğmesine tıklayın."
         },
         {
           "type": "image",
@@ -112,9 +116,14 @@
           "fields": [
             "**Web sitesi** — Firmanızın web adresi.",
             "**Faaliyet merkezi** — Alıcıya nerede çalıştığınızı gösterir.",
-            "**Kuruluş yılı** — Profilinizin üst kısmında öne çıkar.",
+            "**Kuruluş yılı** — 1800 ile bu yıl arasında bir yıl girin. Profilinizin üst kısmında öne çıkar.",
             "**İşletme açıklaması** — Ne ürettiğinizi, kimlere ve nerelere sattığınızı birkaç cümleyle yazın. Bu metin herkese açık profilinizde tanıtım yazısı olarak görünür."
           ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Aynı kartta yer alan **Yetkili kişi** ve **İletişim telefonu** alanları zorunludur."
         },
         {
           "type": "note",
@@ -155,7 +164,7 @@
           },
           "fields": [
             "**Ödeme yöntemleri** — Kabul ettiğiniz ödeme yöntemleri.",
-            "**Çalışan sayısı** — Firmanızdaki çalışan sayısı.",
+            "**Çalışan sayısı** — Firmanızdaki çalışan sayısını tam sayı olarak yazın.",
             "**Üretim alanı büyüklüğü** — Metrekare olarak yazın.",
             "**İhracat yapılan ülkeler** — Aynı şekilde **İthalat yapılan ülkeler** alanını da doldurun.",
             "[[Profil bilgilerini kaydet]] düğmesine tıklayın. Sayfanın üstünde **İşletme detayları kaydedildi.** mesajını görürsünüz."
@@ -187,7 +196,7 @@
             "**Şirket logosu** — Yüklediğiniz logo burada görünür.",
             "[[Logo yükle]] — Logonuz profilinizde, tedarikçi listelerinde ve ürün sayfalarındaki tedarikçi kartında yer alır.",
             "**Tesis fotoğrafları ve videoları** — Yüklenen görseller burada listelenir.",
-            "[[Tesis medyası ekle]] — Atölyenizin ve üretim hattınızın fotoğraflarını ya da videolarını yükleyin. Yükleme başına en fazla 10 dosya seçebilirsiniz; her biri en fazla 5 MB olmalı."
+            "[[Tesis medyası ekle]] — Atölyenizin ve üretim hattınızın fotoğraflarını ya da videolarını yükleyin. Yükleme başına en fazla 10 dosya seçebilirsiniz; her biri en fazla 5 MB olmalı. Görselin altındaki **Sil** düğmesi, onayınızı aldıktan sonra dosyayı kaldırır."
           ]
         }
       ]
@@ -195,11 +204,41 @@
     {
       "id": "adim-5",
       "step": 5,
+      "title": "Keşif profilinizi doldurun",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sol menüdeki [[Tedarikçi yapılandırması]] sayfasını açın. Buradaki **Keşif profili**, alıcıların **Tedarikçiler** aramasını ve **İşletme türü**, **Sektör** gibi filtrelerini besler."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**İşletme bilgileri** — Üretici, toptancı gibi işletme türlerinizi işaretleyin.",
+            "**Faaliyet sektörleri** — Çalıştığınız sektörleri seçin.",
+            "**Yetkinlikler ve tesisler** — Her yetkinliği [[Yetkinlik ekle]] ile ayrı ekleyin. Aramada görünmesi için **Keşifte gösterilebilir** kutusunu işaretleyin.",
+            "**Sertifika başvuruları** — Sertifika eklerken yüklediğiniz kanıt belgesini seçin. Sertifikalar incelendikten sonra doğrulanır.",
+            "**Ticari deneyim ve hizmet kapsamı** — Ticaret yaptığınız ülkeleri [[Ülke ekle]] ile ekleyin."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "[[Keşif profilini kaydet]] düğmesine tıklayın. **Keşif profili kaydedildi. Sertifika değişiklikleri inceleme bekliyor.** mesajı görünür."
+        }
+      ]
+    },
+    {
+      "id": "adim-6",
+      "step": 6,
       "title": "Alıcıların gördüğü profili kontrol edin",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alıcılar tedarikçi profilinizi bu şekilde görür. En üstte logonuz, firma adınız, sektörünüz ve konumunuz yer alır."
+          "text": "Herkese açık profilinize, yayındaki bir ürününüzün sayfasında tedarikçi kartına tıklayarak ulaşırsınız. En üstte logonuz, firma adınız, sektörünüz ve konumunuz yer alır."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Alıcıların **Tedarikçiler** listesinde görünmek için profilinizin doğrulanmış ve yayında en az bir ürününüzün olması gerekir."
         },
         {
           "type": "image",
@@ -220,7 +259,7 @@
         },
         {
           "type": "paragraph",
-          "text": "**Hakkında** sekmesinde tanıtım yazınızın altında bilgileriniz etiketler halinde listelenir."
+          "text": "**Hakkında** sekmesinde tanıtım yazınızın altında bilgileriniz etiketler halinde listelenir. Formdaki **Faaliyet merkezi** bilginiz burada **Faaliyet alanı** başlığıyla görünür."
         },
         {
           "type": "image",
@@ -242,18 +281,18 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "**Doğrulama** sekmesinde platform doğrulaması ve paylaştığınız sertifikalar yer alır. Belgelerinizin içerikleri herkese açık gösterilmez."
+          "text": "**Doğrulama** sekmesinde platform doğrulaması ve **Yetkinlikler ve ticaret** kartındaki **Sertifikalar** alanına yazdığınız sertifikalar yer alır. Belgelerinizin içerikleri herkese açık gösterilmez."
         }
       ]
     },
     {
       "id": "sonra",
       "done": true,
-      "title": "Sırada ne var?",
+      "title": "Firma profiliniz hazır. Sırada ne var?",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Bilgilerinizi **İşletme detayları** sayfasından istediğiniz zaman güncelleyebilirsiniz. Güncel bir profil, alıcıların size güvenmesini kolaylaştırır. Hesabınızı doğrulamak için [firma bilgileri ve doğrulama rehberine](topic:firma-bilgileri-ve-dogrulama) bakın."
+          "text": "Bilgilerinizi **İşletme detayları** ve **Tedarikçi yapılandırması** sayfalarından istediğiniz zaman güncelleyebilirsiniz. Güncel bir profil, alıcıların size güvenmesini kolaylaştırır. Hesabınızı doğrulamak için [firma bilgileri ve doğrulama rehberine](topic:firma-bilgileri-ve-dogrulama) bakın."
         }
       ]
     }
@@ -278,7 +317,7 @@
   "faq": [
     {
       "question": "Firma profilimi nereden düzenlerim?",
-      "answer": "**Profiller** sayfasında satıcı profilinizi açıp **İşletme detaylarını yönet** düğmesine tıklayın. Değişikliklerden sonra **Profil bilgilerini kaydet** düğmesine tıklayın."
+      "answer": "Sol menüdeki **İşletme profili**'ne, ardından **İşletme detaylarını yönet** düğmesine tıklayın. Değişikliklerden sonra **Profil bilgilerini kaydet** düğmesine tıklayın."
     },
     {
       "question": "Sertifika ve ülke gibi birden fazla bilgiyi nasıl yazarım?",
@@ -289,8 +328,16 @@
       "answer": "Tesis medyasında yükleme başına en fazla 10 dosya seçebilirsiniz; her biri en fazla 5 MB olmalı."
     },
     {
+      "question": "Herkese açık profilimi nasıl görürüm?",
+      "answer": "Yayındaki bir ürününüzün sayfasında tedarikçi kartına tıklayın. Tedarikçiler listesinde görünmek için profilinizin doğrulanmış ve yayında ürününüzün olması gerekir."
+    },
+    {
+      "question": "Alıcıların aramasında nasıl öne çıkarım?",
+      "answer": "**Tedarikçi yapılandırması** sayfasında işletme türlerinizi, faaliyet sektörlerinizi ve yetkinliklerinizi girin. Yetkinliklerin aramada görünmesi için **Keşifte gösterilebilir** kutusunu işaretleyin."
+    },
+    {
       "question": "Belgelerim ve sertifikalarım herkese açık mı?",
-      "answer": "Doğrulama sekmesinde platform doğrulaması ve paylaştığınız sertifikalar yer alır. Belgelerinizin içerikleri herkese açık gösterilmez."
+      "answer": "Doğrulama sekmesinde platform doğrulaması ve **Sertifikalar** alanına yazdığınız sertifikalar yer alır. Belgelerinizin içerikleri herkese açık gösterilmez."
     }
   ],
   "cta": {

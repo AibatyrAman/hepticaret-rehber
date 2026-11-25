@@ -1,6 +1,6 @@
 {
   "slug": "teklif-yonetimi",
-  "summary": "Gelen ve gönderdiğiniz teklifleri Teklifler sayfasından takip edin; filtreleyin, arayın ve her teklifin geçmişini inceleyin.",
+  "summary": "Gelen ve gönderdiğiniz teklifleri Teklifler sayfasından takip edin; durumlarını okuyun, filtreleyin, arayın ve her teklifin geçmişini inceleyin.",
   "lead": "Ürünlerinize gelen teklifleri ve sizin gönderdiğiniz karşı teklifleri tek listeden izleyin. Sıranın kimde olduğunu görün, listeyi daraltın ve her görüşmenin geçmişini inceleyin.",
   "facts": [
     {
@@ -69,7 +69,19 @@
           "fields": [
             "**Teklifler** — Sol menüdeki bağlantı.",
             "**Arama ve filtreler** — Arama kutusu, tür ve durum seçimleri ve [[Yenile]] düğmesi.",
-            "**Yeni Teklif Sistemi** — Temel kuralı hatırlatır: son teklifi gönderen taraf, karşı tarafın cevabını bekler."
+            "**Yeni Teklif Sistemi** — Temel kuralı hatırlatır: son teklifi gönderen taraf onaylayamaz ya da reddedemez, karşı tarafın cevabını bekler."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Okunmamış mesaj sayısı sayfanın üstünde ve kartlardaki [[Mesajlar]] düğmesinde kırmızı rozetle görünür. Her kartın sağında teklifin durumu yazar:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Beklemede** — Pazarlık sürüyor.",
+            "**Onaylandı** — Taraflar anlaştı.",
+            "**Reddedildi** ve **İptal edildi** — Teklif kapandı; bu tekliflerde mesajlaşma kapalıdır."
           ]
         }
       ]
@@ -95,13 +107,13 @@
             "**Birim fiyat ve toplam** — Alıcının önerdiği fiyat ve toplam tutar.",
             "**Alıcının notu ve teslimat yeri** — Alıcının yazdığı not ile istediği teslimat yeri.",
             "**Son Teklif** — Burada Alıcı yazıyorsa cevap sırası sizdedir.",
-            "[[Karşı Teklif]] — Koşullar uygun değilse kendi koşullarınızı gönderin."
+            "[[Karşı Teklif]] — Koşullar uygun değilse kendi koşullarınızı gönderin. Teklifi onaylamak ya da reddetmek için [[Detay]] düğmesine tıklayın."
           ]
         },
         {
           "type": "note",
           "tone": "info",
-          "text": "Kartta miktar ve teklif tarihi de yer alır. Mesajlaşma, karşı teklif gönderildiğinde açılır."
+          "text": "Kartta miktar ve teklif tarihi de yer alır. Mesajlaşma, karşı teklif gönderildiğinde ya da teklif onaylandığında açılır."
         }
       ]
     },
@@ -123,10 +135,14 @@
             "height": 631
           },
           "fields": [
-            "**Rozetler** — [[Teklif Verin]] teklifin türünü, [[Karşı Teklif Var]] pazarlığın başladığını, [[Cevap Bekleniyor]] sıranın alıcıda olduğunu gösterir.",
+            "**Rozetler** — **Teklif Verin** teklifin türünü, **Karşı Teklif Var** pazarlıkta karşı teklif verildiğini, **Cevap Bekleniyor** sıranın karşı tarafta olduğunu gösterir.",
             "**Son Teklif** — Burada Siz yazıyorsa son teklifi siz gönderdiniz.",
             "**Birim fiyat ve toplam** — Gönderdiğiniz güncel fiyat."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sıra karşı taraftayken teklifi geri çekmek isterseniz kartta [[Sil]] düğmesine tıklayın. Teklif silinmez, **İptal edildi** olarak kalır; bu işlem geri alınamaz."
         }
       ]
     },
@@ -145,8 +161,8 @@
           },
           "fields": [
             "**Arama** — Ürün adında, firma adında, teklif notlarında, teslimat yerinde ve teklif numarasında arar. Siz yazdıkça liste daralır.",
-            "**Tür filtresi** — Teklifleri başlangıç şekline göre ayırır. [[Teklif Verin]] alıcının kendi fiyatını önerdiği teklifleri, [[Teklif Alın]] alıcının sizden fiyat istediği talepleri listeler.",
-            "**Durum filtresi** — Teklifleri durumuna göre süzer. Örneğin [[Beklemede]] seçerek görüşmesi süren teklifleri görürsünüz.",
+            "**Tür filtresi** — **Teklif Verin** fiyatı belli teklifleri, **Teklif Alın** fiyatı sizden istenen talepleri listeler. Filtre teklifin şu anki türüne bakar: **Teklif Alın** talebine karşı teklif verildiğinde türü **Teklif Verin** olur.",
+            "**Durum filtresi** — Teklifleri durumuna göre süzer. Örneğin **Beklemede** seçerek görüşmesi süren teklifleri görürsünüz.",
             "[[Yenile]] — Sayfayı yeniden açmadan listeyi günceller. Karşı tarafın yanıtını buradan kontrol edebilirsiniz.",
             "[[Filtreleri Temizle]] — Tüm seçimleri tek seferde sıfırlar."
           ]
@@ -195,6 +211,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Onaylanan teklifin kartında karşı tarafın adı görünür; **Detay** penceresinde **Firma Bilgileri** açılır: iki tarafın firma adı, e-postası ve telefonu. Onaylanan teklifler **Siparişler** sayfasında da listelenir; ödeme, teslimat ve sevkiyatı ticaret ortağınızla doğrudan kararlaştırırsınız."
+        },
+        {
           "type": "note",
           "tone": "tip",
           "text": "Karşı teklif gönderdiğinizde alıcı da aynı teklifi kendi Teklifler sayfasında **Karşı Teklif Var** rozetiyle görür. **Son Teklif** alanında Satıcı yazar ve yanıt sırası alıcıdadır."
@@ -213,7 +233,7 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "**Alıcıysanız** aynı **Teklifler** sayfasını kullanırsınız. **Son Teklif** alanında **Satıcı** yazıyorsa yanıt sırası sizdedir: teklifi onaylayabilir ya da karşı teklif gönderebilirsiniz."
+          "text": "**Alıcıysanız** aynı **Teklifler** sayfasını kullanırsınız. **Son Teklif** alanında **Satıcı** yazıyorsa yanıt sırası sizdedir: **Detay** penceresinden karşı teklif gönderebilir, teklifi onaylayabilir ya da reddedebilirsiniz. Reddetme geri alınamaz."
         }
       ]
     }
@@ -238,11 +258,15 @@
   "faq": [
     {
       "question": "Son Teklif alanında Alıcı yazıyorsa ne yapmalıyım?",
-      "answer": "Sıra sizdedir. Teklifi inceleyin; uygun değilse **Karşı Teklif** düğmesiyle kendi koşullarınızı gönderin."
+      "answer": "Sıra sizdedir. Teklifi inceleyin; uygun değilse **Karşı Teklif** düğmesiyle kendi koşullarınızı gönderin ya da **Detay** penceresinden onaylayın veya reddedin."
     },
     {
       "question": "Tür filtresindeki seçenekler ne anlama gelir?",
-      "answer": "**Teklif Verin**, alıcının kendi fiyatını önerdiği teklifleri; **Teklif Alın** ise alıcının sizden fiyat istediği talepleri listeler."
+      "answer": "**Teklif Verin** fiyatı belli teklifleri, **Teklif Alın** fiyatı sizden istenen talepleri listeler. Filtre teklifin şu anki türüne bakar; karşı teklif verilen talebin türü **Teklif Verin** olur."
+    },
+    {
+      "question": "Teklif durumları ne anlama gelir?",
+      "answer": "**Beklemede** pazarlığın sürdüğünü, **Onaylandı** anlaşmayı gösterir. **Reddedildi** ve **İptal edildi** kapanmış tekliflerdir; bunlarda mesajlaşma kapalıdır."
     },
     {
       "question": "Arama kutusu nerelerde arar?",
@@ -255,6 +279,10 @@
     {
       "question": "Alıcı olarak tekliflerimi nereden takip ederim?",
       "answer": "Alıcı profilinizle panelinizdeki **Teklifler** sayfasından. **Son Teklif** alanında **Satıcı** yazıyorsa yanıt sırası sizdedir."
+    },
+    {
+      "question": "Teklif onaylandıktan sonra karşı tarafın iletişim bilgilerini nerede görürüm?",
+      "answer": "Teklifin **Detay** penceresindeki **Firma Bilgileri** kutusunda iki tarafın firma adı, e-postası ve telefonu yer alır. Onaylanan teklif **Siparişler** sayfasında da listelenir."
     }
   ],
   "cta": {

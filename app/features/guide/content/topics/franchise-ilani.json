@@ -1,12 +1,12 @@
 {
   "slug": "franchise-ilani",
   "summary": "Franchise ilanınızın bilgilerini girin, ilanı yayınlayın ve adayların ilanınızı nasıl gördüğünü kontrol edin.",
-  "lead": "Marka bilgilerinizi ve mali koşullarınızı girin, ilanınızı yayınlayın. Bu rehberin sonunda adayların ilanınızı hem ilan sayfasında hem de listede nasıl gördüğünü bileceksiniz.",
+  "lead": "Marka bilgilerinizi ve franchise koşullarınızı girin, görsellerinizi ekleyin ve ilanınızı yayınlayın. Bu rehberin sonunda adayların ilanınızı hem listede hem de ilan sayfasında nasıl gördüğünü bileceksiniz.",
   "facts": [
     {
-      "icon": "clock",
-      "label": "Süre",
-      "value": "Birkaç dakika"
+      "icon": "user",
+      "label": "Gerekenler",
+      "value": "Doğrulanmış bayilik veren profili ve aktif abonelik"
     },
     {
       "icon": "building",
@@ -28,7 +28,7 @@
       },
       {
         "target": "adim-2",
-        "label": "Kaydedin"
+        "label": "Kaydedin, görsel ekleyin"
       },
       {
         "target": "adim-3",
@@ -36,11 +36,11 @@
       },
       {
         "target": "adim-4",
-        "label": "İlan sayfasını kontrol edin"
+        "label": "Listede görün"
       },
       {
         "target": "adim-5",
-        "label": "Listede görün"
+        "label": "İlan sayfasını kontrol edin"
       }
     ],
     "result": {
@@ -55,8 +55,17 @@
       "title": "İşletme detaylarını doldurun",
       "blocks": [
         {
+          "type": "note",
+          "tone": "info",
+          "text": "Franchise markaları da aynı **Bayilik veren** profilini, aynı **İşletme detayları** formunu ve aynı ilan sayfası düzenini kullanır."
+        },
+        {
           "type": "paragraph",
-          "text": "Adayların ilanda göreceği bilgileri girmek için **Bayilik işlemleri** sayfasındaki [[İşletme detayları]] bağlantısına tıklayın. Önce **Marka adı** alanına adayların tanıdığı ve arattığı marka adını yazın. Bu ad ilanınızın başlığı olur."
+          "text": "Franchise ilanınız da sol menüdeki **Bayilik ilanları** ile açılan **Bayilik işlemleri** sayfasından yönetilir. Adayların ilanda göreceği bilgileri girmek için sayfadaki [[İşletme detayları]] düğmesine tıklayın."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Şirket bilgileri** alanında **Şirket adı**, **Marka adı**, **Yetkili kişi**, **İletişim telefonu** ve **İletişim e-postası** zorunludur. **Marka adı** alanına adayların tanıdığı marka adını yazın; bu ad ilanınızın başlığı olur."
         },
         {
           "type": "image",
@@ -66,6 +75,10 @@
             "width": 1600,
             "height": 271
           }
+        },
+        {
+          "type": "paragraph",
+          "text": "**İşletme açıklaması** ilan sayfasında, kısaltılmış hâli ise ilan kartında görünür."
         },
         {
           "type": "paragraph",
@@ -83,22 +96,22 @@
             "**Franchise kategorisi ve alt kategori** — İlanınızın doğru sektörde listelenmesini ve ilgili adaylara ulaşmasını sağlar.",
             "**İsim hakkı bedeli** — Markanızı kullanma hakkı karşılığında adaydan aldığınız giriş bedeli. Türk lirası olarak girin.",
             "**Toplam yatırım bütçesi** — Bir şubeyi açmak için gereken toplam tutar. Türk lirası olarak girin.",
-            "**Ciro payı** — Franchise alan işletmenin cirosundan size düzenli ödeyeceği yüzde. Yüzde işaretini yazmadan yalnızca sayıyı girin.",
-            "**Yatırım geri dönüş süresi** — Yatırımın ortalama kaç ayda kendini çıkardığını ay olarak yazın. İlan kartında ve ilan sayfasında öne çıkar.",
+            "**Ciro payı** — Franchise alan işletmenin cirosundan size ödediği yüzde. Yüzde işaretini yazmadan yalnızca sayıyı girin.",
+            "**Yatırım geri dönüş süresi** — Yatırımın ortalama kaç ayda kendini çıkardığını ay olarak yazın. İlan kartında ve ilan sayfasında yer alır.",
             "**Asgari alan** — Bir şube için gereken en küçük metrekare. Adaylar uygun bir yerleri olup olmadığını buna göre değerlendirir."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Aynı alandaki **Kâr marjı**, **m² başına kurulum maliyeti**, **Ortalama kurulum süresi (gün)**, **Toplam franchise sayısı**, **Hedef bölgeler** ve **Destek hizmetleri** de adayların karşılaştırdığı bilgilerdir. Toplam franchise sayısı ilan kartında şube sayınız olarak görünür."
         }
       ]
     },
     {
       "id": "adim-2",
       "step": 2,
-      "title": "Görselleri ekleyin ve kaydedin",
+      "title": "Kaydedin ve görselleri ekleyin",
       "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Sayfanın altındaki **Görseller** alanından şirket logonuzu, kapak fotoğrafınızı ve galeri fotoğraflarını ekleyebilirsiniz. Şubelerinizden gerçek fotoğraflar, adayların markanızı tanımasına yardımcı olur."
-        },
         {
           "type": "figure",
           "image": {
@@ -108,8 +121,17 @@
             "height": 686
           },
           "fields": [
-            "Bilgileri kontrol edip [[Profil bilgilerini kaydet]] düğmesine tıklayın. **İşletme detayları kaydedildi** mesajını gördüğünüzde bilgileriniz ilanınızda kullanılır."
+            "Bilgileri kontrol edip [[Profil bilgilerini kaydet]] düğmesine tıklayın. **İşletme detayları kaydedildi.** mesajını gördüğünüzde bilgileriniz ilanınızda kullanılır."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sayfanın en altındaki **Görseller** alanından şirket logonuzu, kapak fotoğrafınızı ve **Galeri** için şube fotoğraflarınızı ekleyin. Şubelerinizden gerçek fotoğraflar, adayların markanızı tanımasına yardımcı olur."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Her dosya bir görsel olmalı ve 5 MB'ı geçmemeli. Görseller seçtiğiniz anda yüklenir; ayrıca kaydetmeniz gerekmez."
         }
       ]
     },
@@ -136,8 +158,13 @@
           ]
         },
         {
+          "type": "note",
+          "tone": "info",
+          "text": "İlanı yayınlamak için profil doğrulamanızın tamamlanmış ve aboneliğinizin aktif olması gerekir. Biri eksikse ekranda bir uyarı ve tamamlamanız için **Profil doğrulamasını tamamla** ya da **Abonelikleri görüntüle** bağlantısı çıkar."
+        },
+        {
           "type": "paragraph",
-          "text": "Durum **Yayında** olarak değişir ve ilanınız adaylara açılır."
+          "text": "Durum **Yayında** olarak değişir ve **İlan durumu güncellendi.** mesajı görünür."
         },
         {
           "type": "figure",
@@ -149,7 +176,7 @@
           },
           "fields": [
             "**Durum** — İlanınız artık Yayında.",
-            "[[İlanı yayından kaldır]] — İlanı dilediğiniz zaman yayından kaldırıp yeniden yayınlayabilirsiniz."
+            "[[İlanı yayından kaldır]] — İlanı dilediğiniz zaman taslağa alıp yeniden yayınlayabilirsiniz."
           ]
         }
       ]
@@ -157,8 +184,36 @@
     {
       "id": "adim-4",
       "step": 4,
+      "title": "Listede nasıl göründüğünü görün",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yayındaki ilanınız üst menüdeki **Bayilikler & Franchise** sayfasında listelenir. Burada yalnızca belgeleri doğrulanmış markalar yer alır."
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "adim-7-liste.webp",
+            "alt": "Bayilikler & Franchise sayfasında Fırsat Türü süzgeci ve ilan kartı",
+            "width": 1600,
+            "height": 868
+          },
+          "fields": [
+            "**Fırsat Türü** — Adaylar listeyi bu süzgeçle daraltabilir; **Tüm fırsat türleri** seçiliyken yayındaki bütün ilanlar görünür.",
+            "**İlan kartı** — Yatırım bütçesi, isim hakkı, geri dönüş süresi ve şube sayınız bir bakışta yer alır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adim-5",
+      "step": 5,
       "title": "Adayların gördüğü ilan sayfasını kontrol edin",
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Adaylar ilan kartında **Detaylı İncele** düğmesine tıklayarak ilan sayfanızı açar. En üstte marka adınız, kategoriniz, toplam yatırım ve geri dönüş süresi yer alır; adaylar size **Başvuru Yap** düğmesiyle başvurur."
+        },
         {
           "type": "figure",
           "image": {
@@ -173,30 +228,10 @@
             "**Toplam yatırım** — Girdiğiniz yatırım bütçesi öne çıkar.",
             "**Geri dönüş** — Girdiğiniz geri dönüş süresi öne çıkar."
           ]
-        }
-      ]
-    },
-    {
-      "id": "adim-5",
-      "step": 5,
-      "title": "Listede nasıl göründüğünü görün",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "**Bayilikler** sayfasında **Fırsat Türü** olarak **Franchise** seçeneğini işaretleyen adaylar ilanınızı listede görür."
         },
         {
-          "type": "figure",
-          "image": {
-            "src": "adim-7-liste.webp",
-            "alt": "Bayilikler sayfasında Franchise filtresi ve ilan kartı",
-            "width": 1600,
-            "height": 868
-          },
-          "fields": [
-            "**Fırsat Türü: Franchise** — Bu filtreyle franchise ilanları listelenir.",
-            "**İlan kartı** — Yatırım bütçesi, isim hakkı ve geri dönüş süresi bir bakışta yer alır."
-          ]
+          "type": "paragraph",
+          "text": "Sayfanın devamında kapak fotoğrafınız, **Galeri**, **Hakkında** altında açıklamanız ve **Bayilik Bilgileri** başlığı altında franchise koşullarınız görünür."
         }
       ]
     },
@@ -207,7 +242,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "İlanınız yayında. Bilgilerinizi dilediğiniz zaman **İşletme detayları** sayfasından güncelleyebilir, ilanı **Bayilik işlemleri** sayfasından yayından kaldırıp yeniden yayınlayabilirsiniz. Adaylardan gelen başvurular aynı sayfadaki **Başvurular** sekmesinde toplanır; ayrıntılar için [Başvuru yönetimi](topic:basvuru-yonetimi) konusuna bakın."
+          "text": "İlanınız yayında. Bilgilerinizi dilediğiniz zaman **İşletme detayları** sayfasından güncelleyebilir, ilanı **Bayilik işlemleri** sayfasından taslağa alıp yeniden yayınlayabilirsiniz. Adaylardan gelen başvurular aynı sayfadaki **Başvurular** sekmesinde toplanır. Yeni başvurular bildirim olarak gelmez; sekmeyi düzenli kontrol edin. Başvuruları görmek ve yanıtlamak için aktif abonelik gerekir. Ayrıntılar için [Başvuru yönetimi](topic:basvuru-yonetimi) konusuna bakın."
         }
       ]
     }
@@ -232,7 +267,11 @@
   "faq": [
     {
       "question": "İlanım ne zaman adaylara görünür?",
-      "answer": "**İlanı yayınla** düğmesine tıkladığınızda durum Yayında olur ve ilanınız adaylara açılır. Taslak ilan adaylara görünmez."
+      "answer": "**İlanı yayınla** düğmesine tıkladığınızda durum Yayında olur. Bunun için profil doğrulamanızın tamamlanmış ve aboneliğinizin aktif olması gerekir. İlanınız **Bayilikler & Franchise** sayfasında listelenir; burada yalnızca belgeleri doğrulanmış markalar yer alır. Taslak ilan adaylara görünmez."
+    },
+    {
+      "question": "Franchise ilanı bayilik ilanından farklı mı hazırlanır?",
+      "answer": "Hayır. Franchise markaları da aynı **Bayilik veren** profilini, aynı **İşletme detayları** formunu ve aynı **Bayilik işlemleri** sayfasını kullanır. İlan sayfasında koşullarınız **Bayilik Bilgileri** başlığı altında görünür."
     },
     {
       "question": "İlanı geçici olarak kapatabilir miyim?",
@@ -245,6 +284,10 @@
     {
       "question": "Ciro payını nasıl yazmalıyım?",
       "answer": "Yüzde işaretini yazmadan yalnızca sayıyı girin."
+    },
+    {
+      "question": "Görseller için bir sınır var mı?",
+      "answer": "Her dosya bir görsel olmalı ve 5 MB'ı geçmemeli. Görseller seçtiğiniz anda yüklenir; ayrıca kaydetmeniz gerekmez."
     }
   ],
   "cta": {

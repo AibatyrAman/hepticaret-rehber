@@ -15,6 +15,14 @@ export const guideGroupAnchor = (groupId: string) => `rehber-${groupId}`;
 const BASE_URL = (import.meta.env?.BASE_URL ?? "/").replace(/\/$/, "");
 export const guideAssetUrl = (slug: string, file: string) => `${BASE_URL}${GUIDE_ASSET_PATH}/${slug}/${file}`;
 
+/** youtube.com/watch?v=ID or youtu.be/ID → privacy-enhanced embed URL; null for anything else. */
+export function youtubeEmbedUrl(url: string): string | null {
+  let parsed: URL;
+  try { parsed = new URL(url); } catch { return null; }
+  const id = parsed.hostname === "youtu.be" ? parsed.pathname.slice(1) : parsed.searchParams.get("v");
+  return id && /^[\w-]{11}$/.test(id) ? `https://www.youtube-nocookie.com/embed/${id}?rel=0` : null;
+}
+
 const DATE_FORMAT = new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 /** "2026-11-11" → "11 Kasım 2026". UTC keeps server render and hydration identical. */

@@ -1,7 +1,7 @@
 {
   "slug": "teklif-onaylama",
-  "summary": "Pazarlıkta karşı tarafın son teklifini onaylayarak anlaşmaya varın; onayla birlikte iki firmanın iletişim bilgileri otomatik paylaşılır.",
-  "lead": "Platformda ayrı bir anlaşma düğmesi yoktur. Karşı tarafın son teklifini onayladığınız anda anlaşmaya varmış olursunuz ve iki firmanın iletişim bilgileri açılır.",
+  "summary": "Pazarlıkta karşı tarafın son teklifini onaylayarak anlaşmaya varın; onayla iki firmanın iletişim bilgileri açılır, teklif Siparişler'e geçer.",
+  "lead": "Platformda ayrı bir anlaşma düğmesi yoktur. Karşı tarafın son teklifini onayladığınız anda anlaşmaya varmış olursunuz: iki firmanın iletişim bilgileri açılır ve teklif Siparişler sayfasına geçer.",
   "facts": [
     {
       "icon": "building",
@@ -11,7 +11,7 @@
     {
       "icon": "user",
       "label": "Gerekenler",
-      "value": "Son teklif karşı taraftan gelmiş olmalı"
+      "value": "Karşı taraftan gelen son teklif; satıcı için aktif abonelik"
     },
     {
       "icon": "message",
@@ -63,11 +63,16 @@
             "height": 785
           },
           "fields": [
-            "**Yeni Teklif Sistemi** notu — Son teklifi gönderen taraf onaylayamaz. Onaylanan tekliflerde iletişim bilgileri otomatik paylaşılır.",
+            "**Yeni Teklif Sistemi** notu — Son teklifi gönderen taraf teklifi onaylayamaz ya da reddedemez. Onaylanan tekliflerde iletişim bilgileri otomatik paylaşılır.",
             "**Karşı Teklif Var** rozeti — Pazarlığın sürdüğünü gösterir.",
             "**Son Teklif** kutusu — Son fiyatı kimin verdiğini gösterir. Burada son teklif satıcıdan geldiği için yanıt sırası sizdedir.",
             "[[Detay]] düğmesine tıklayın."
           ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Son teklifi siz gönderdiyseniz ve teklif henüz beklemedeyse kartta **Sil** düğmesi görünür. **Sil** teklifinizi geri çeker: teklif listede **İptal edildi** olarak kalır ve mesajlaşma kapanır."
         }
       ]
     },
@@ -93,12 +98,12 @@
         },
         {
           "type": "paragraph",
-          "text": "Pencerenin aşağısındaki **Notlar** kısmında karşı tarafın açıklamasını da okuyabilirsiniz."
+          "text": "Pencerenin aşağısındaki **Notlar** kısmında karşı tarafın açıklamasını, **Teklif Geçmişi** kısmında pazarlığın önceki adımlarını görebilirsiniz."
         },
         {
           "type": "note",
           "tone": "info",
-          "text": "Son teklifi **siz** gönderdiyseniz teklifi onaylayamazsınız. Karşı tarafın yanıtını beklersiniz."
+          "text": "Son teklifi **siz** gönderdiyseniz teklifi onaylayamaz ya da reddedemezsiniz. Karşı tarafın yanıtını beklersiniz."
         }
       ]
     },
@@ -109,20 +114,29 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Pencerenin altındaki **Pazarlık ve İletişim** alanında iki seçenek vardır."
+          "text": "Pencerenin altındaki **Pazarlık ve İletişim** alanında üç seçenek vardır: [[Karşı Teklif Gönder]], [[Teklifi Onayla]] ve [[Teklifi Reddet]]."
         },
         {
           "type": "figure",
           "image": {
             "src": "adim-3-onayla.webp",
-            "alt": "Pazarlık ve İletişim alanında iki düğme",
+            "alt": "Pazarlık ve İletişim alanında Karşı Teklif Gönder ve Teklifi Onayla düğmeleri",
             "width": 1344,
             "height": 720
           },
           "fields": [
             "[[Karşı Teklif Gönder]] — Fiyatta hâlâ uzlaşamadıysanız yeni bir fiyat önerin.",
-            "[[Teklifi Onayla]] — Miktar ve fiyat sizin için uygunsa tıklayın. Anlaşma burada sağlanır."
+            "[[Teklifi Onayla]] — Miktar ve fiyat sizin için uygunsa tıklayın. **Bu teklifi onaylamak istediğinize emin misiniz?** sorusunu onaylayın. Anlaşma burada sağlanır."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "[[Teklifi Reddet]] pazarlığı bitirir. Bu işlem geri alınamaz ve teklifteki mesajlaşma kapanır."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Satıcıysanız karşı teklif göndermek ve teklifi onaylamak için aktif aboneliğiniz olmalıdır."
         },
         {
           "type": "note",
@@ -138,7 +152,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Teklifin durumu **Onaylandı** olarak değişir ve fiyat sabitlenir. Karşı taraf da teklifinin onaylandığını bir bildirimle öğrenir."
+          "text": "Teklifin durumu **Onaylandı** olarak değişir. Karşı taraf da teklifin onaylandığını uygulama içi bir bildirimle öğrenir."
         },
         {
           "type": "figure",
@@ -156,7 +170,7 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "Onaydan önce iletişim bilgileri gizli tutulur; teklif notlarına e-posta ya da telefon yazılmasına da izin verilmez."
+          "text": "Onaydan önce iletişim bilgileri gizli tutulur; teklif notlarına ve mesajlara e-posta ya da telefon yazılmasına izin verilmez."
         }
       ]
     },
@@ -184,7 +198,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Teslimat ve ödeme ayrıntılarını bu alandan ya da doğrudan firmayla konuşarak netleştirebilirsiniz. Platformda ödeme veya kargo takibi yoktur; koşullar teklifin içinde ve görüşmelerde belirlenir."
+          "text": "Onaylanan teklif sol menüdeki **Siparişler** sayfasına düşer. Teslimat, ödeme ve sevkiyatı ticaret ortağınızla doğrudan kararlaştırırsınız; ödeme platform dışında yapılır. Ayrıntıları bu yazışma alanından ya da doğrudan firmayla konuşarak netleştirebilirsiniz."
         }
       ]
     }
@@ -213,7 +227,7 @@
     },
     {
       "question": "Son teklifi ben gönderdim, onaylayabilir miyim?",
-      "answer": "Hayır. Son teklifi gönderen taraf onaylayamaz; yanıt sırası karşı taraftadır."
+      "answer": "Hayır. Son teklifi gönderen taraf teklifi onaylayamaz ya da reddedemez; yanıt sırası karşı taraftadır. Teklif beklemedeyse kartındaki **Sil** düğmesiyle teklifinizi geri çekebilirsiniz."
     },
     {
       "question": "İletişim bilgilerini ne zaman görürüm?",
@@ -222,6 +236,18 @@
     {
       "question": "Fiyatta uzlaşamadıysam ne yapmalıyım?",
       "answer": "**Karşı Teklif Gönder** ile yeni bir fiyat önerebilirsiniz."
+    },
+    {
+      "question": "Teklifi reddedersem ne olur?",
+      "answer": "**Teklifi Reddet** pazarlığı bitirir. Bu işlem geri alınamaz ve teklifteki mesajlaşma kapanır."
+    },
+    {
+      "question": "Onaydan sonra ödeme ve teslimat nasıl yapılır?",
+      "answer": "Onaylanan teklif **Siparişler** sayfasına düşer. Teslimat, ödeme ve sevkiyatı ticaret ortağınızla doğrudan kararlaştırırsınız; ödeme platform dışında yapılır."
+    },
+    {
+      "question": "Satıcı olarak teklifi onaylamak için ne gerekir?",
+      "answer": "Satıcıların karşı teklif göndermek ve teklifi onaylamak için aktif aboneliği olmalıdır."
     }
   ],
   "cta": {

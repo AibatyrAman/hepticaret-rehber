@@ -1,7 +1,7 @@
 {
   "slug": "panel-kullanimi",
   "summary": "Satıcı panelinizin genel bakış sayfasını, sol menüsünü, profil seçimini ve bildirimlerini kısa bir turla tanıyın.",
-  "lead": "Paneliniz işletmenizin ana ekranıdır. Bu rehberde genel bakış sayfasını, sol menüyü, aktif profil seçimini ve bildirimleri birlikte geziyoruz.",
+  "lead": "Paneliniz işletmenizin ana ekranıdır. Bu rehberde satıcı panelinin genel bakış sayfasını, sol menüsünü, aktif profil seçimini ve bildirimleri birlikte geziyoruz. Alıcı ve bayilik veren menüleri bazı farklarla aynı düzeni izler.",
   "facts": [
     {
       "icon": "clock",
@@ -11,7 +11,7 @@
     {
       "icon": "building",
       "label": "Nerede",
-      "value": "Panelime Git düğmesi"
+      "value": "Sitenin üstündeki Panelime Git"
     },
     {
       "icon": "check",
@@ -52,7 +52,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Panelinizi açtığınızda **Genel bakış** sayfası karşınıza çıkar. Burası ana ekranınızdır. Sayfanın üstündeki [[Panelime Git]] düğmesi sizi her zaman buraya getirir."
+          "text": "Panelinizi açtığınızda **Genel bakış** sayfası karşınıza çıkar. Burası ana ekranınızdır. Sitenin üst menüsündeki [[Panelime Git]] düğmesi sizi her zaman buraya getirir."
         },
         {
           "type": "figure",
@@ -64,9 +64,14 @@
           },
           "fields": [
             "[[Ürün ekle]] tek bir ürün oluşturur. Çok sayıda ürününüz varsa [[Toplu içe aktarım]] ile hepsini bir tablodan tek seferde yüklersiniz.",
-            "**Sonraki adımlarınız** — Yayına hazır olmak için yapmanız gerekenleri sıralar. Tamamlanan adımların yanında yeşil bir onay işareti görünür.",
+            "**Sonraki adımlarınız** — Üç hesap adımını gösterir: hesabınızı doğrulamak, işletme bilgilerinizi tamamlamak ve profilinizi doğrulatmak. Tamamlanan adımların yanında yeşil bir onay işareti görünür.",
             "**Tüm araçlarınız** — Menüdeki her araç bir kart olarak burada yer alır. Tıklayıp doğrudan geçersiniz."
           ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Taslaklarınızı ücretsiz hazırlayabilirsiniz. Ürünlerinizi yayınlamak için profil doğrulaması, uygun bir abonelik ve ilan onayı gerekir."
         }
       ]
     },
@@ -88,7 +93,7 @@
             "height": 1020
           },
           "fields": [
-            "**İşletme** — **Ürünler**'de ürünlerinizi oluşturup düzenlersiniz. **Pazar ilanları**'nda her ürünü, satış yapacağınız pazara göre fiyat, teslimat ve dil açısından uyarlarsınız. **İçe aktarım geçmişi**, tabloyla yaptığınız yüklemelerin sonuçlarını gösterir. **Konumlar ve stok**'ta depolarınızı ve stok miktarlarınızı yönetirsiniz. **Teklifler**'de teklif görüşmelerinizi, **Siparişler**'de kabul edilen teklifleri takip edersiniz. **Favoriler**'de beğendiğiniz ürünleri ve firmaları saklarsınız. **Raporlar** ürünlerinize ait güncel sayıları gösterir."
+            "**İşletme** — **Ürünler**'de ürünlerinizi oluşturup düzenlersiniz. **Pazar ilanları**'nda her ürünü, satış yapacağınız pazara göre fiyat, teslimat ve dil açısından uyarlarsınız. **Toplu içe aktarım** ile ürünlerinizi bir tablodan yüklersiniz; **İçe aktarım geçmişi** bu yüklemelerin sonuçlarını gösterir. **Konumlar ve stok**'ta depolarınızı ve stok miktarlarınızı yönetirsiniz. **Teklifler**'de teklif görüşmelerinizi, **Siparişler**'de kabul edilen teklifleri takip edersiniz; ödeme, teslimat ve sevkiyat ticaret ortağınızla doğrudan kararlaştırılır. **Favoriler**'de beğendiğiniz ürünleri ve firmaları saklarsınız. **Raporlar** ürünlerinize ait güncel sayıları gösterir."
           ]
         },
         {
@@ -100,8 +105,8 @@
             "height": 1476
           },
           "fields": [
-            "**Yapılandırma** — **Tedarikçi yapılandırması** ile işletme türlerinizi, sertifikalarınızı, sektörlerinizi ve ticaret yaptığınız ülkeleri belirlersiniz. Aboneliğinizi, işletme profilinizi, belgelerinizi ve sözleşmelerinizi de buradan yönetirsiniz.",
-            "**Hesap** — Profillerinizi, giriş bilgilerinizi ve şifrenizi yönetirsiniz. **Destek**'te talep oluşturup görüşmenizi takip edersiniz."
+            "**Yapılandırma** — **Tedarikçi yapılandırması** ile işletme türlerinizi, faaliyet sektörlerinizi, yetkinliklerinizi, sertifikalarınızı ve ticaret yaptığınız ülkeleri belirlersiniz. **Abonelik ve faturalandırma**, **İşletme profili** ile **Belgeler ve sözleşmeler** de bu gruptadır.",
+            "**Hesap** — **Profiller**, **Hesap ve güvenlik**, **Bildirimler** ve **Destek** bu grupta yer alır."
           ]
         }
       ]
@@ -120,7 +125,7 @@
             "height": 436
           },
           "fields": [
-            "**Aktif profil** — Hangi profille çalıştığınızı gösterir. Hem alıcı hem satıcı profiliniz varsa buradan geçiş yaparsınız; menü de seçiminize göre değişir.",
+            "**Aktif profil** — Hangi profille çalıştığınızı gösterir. Birden fazla profiliniz varsa buradan geçiş yaparsınız. Menü seçtiğiniz profile göre değişir; örneğin alıcı menüsünde **Adresler**, bayilik veren menüsünde **Bayilik ilanları** ve **Başvurular** bulunur.",
             "[[Profil yönet veya ekle]] bağlantısıyla yeni bir profil ekler ya da mevcut profillerinizi yönetirsiniz."
           ]
         }
@@ -133,7 +138,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Soldaki **Hesap** grubundan **Bildirimler**'i açın. Belge onayı gibi hesabınızla ilgili gelişmeler burada listelenir."
+          "text": "Soldaki **Hesap** grubundan **Bildirimler**'i açın. Teklif, mesaj, ürün onayı ve belge onayı gibi gelişmeler burada listelenir."
         },
         {
           "type": "figure",
@@ -145,8 +150,8 @@
           },
           "fields": [
             "**Sekmeler** — [[Tümü]], [[Okunmamış]] ve [[Okunmuş]] arasında geçiş yaparsınız.",
-            "**Arama ve tür filtresi** — [[Bildirim ara...]] kutusu ve **Tüm Türler** listesiyle aradığınızı hızla bulursunuz.",
-            "**Bildirim kartı** — Gelişmenin başlığı ve açıklaması burada görünür."
+            "**Arama ve filtre** — [[Bildirim ara...]] kutusu ve **Tüm Türler** listesiyle aradığınızı hızla bulursunuz. [[Tümünü Okundu İşaretle]] ile tüm bildirimleri tek tıkla okundu yaparsınız.",
+            "**Bildirim kartı** — Gelişmenin başlığı ve açıklaması burada görünür. [[Okundu İşaretle]] ile tek bir bildirimi okundu yaparsınız."
           ]
         }
       ]
@@ -158,7 +163,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Artık panelinizde her aracın yerini biliyorsunuz. Takıldığınız bir konuda soldaki **Destek** menüsünden bize yazabilirsiniz."
+          "text": "Artık panelinizde her aracın yerini biliyorsunuz. Sıradaki rehberlerle firma bilgilerinizi tamamlayıp ilk ürününüzü ekleyebilirsiniz."
         }
       ]
     }
@@ -183,19 +188,19 @@
   "faq": [
     {
       "question": "Panelime nereden ulaşırım?",
-      "answer": "Sayfanın üstündeki **Panelime Git** düğmesi sizi her zaman Genel bakış sayfasına getirir."
+      "answer": "Sitenin üst menüsündeki **Panelime Git** düğmesi sizi her zaman Genel bakış sayfasına getirir."
     },
     {
       "question": "Birden fazla ürünü nasıl yüklerim?",
       "answer": "**Toplu içe aktarım** ile ürünlerinizi bir tablodan tek seferde yüklersiniz. Sonuçları **İçe aktarım geçmişi**'nde görürsünüz."
     },
     {
-      "question": "Hem alıcı hem satıcı olarak çalışabilir miyim?",
-      "answer": "Evet. Hem alıcı hem satıcı profiliniz varsa menünün üstündeki **Aktif profil** alanından geçiş yaparsınız."
+      "question": "Birden fazla profille çalışabilir miyim?",
+      "answer": "Evet. Örneğin hem alıcı hem satıcı profiliniz varsa menünün üstündeki **Aktif profil** alanından geçiş yaparsınız. Menü seçtiğiniz profile göre değişir."
     },
     {
       "question": "Bildirimlerde bir şey ararken nasıl hızlanırım?",
-      "answer": "Sekmeleri, arama kutusunu ve tür filtresini kullanabilirsiniz."
+      "answer": "Sekmeleri, arama kutusunu ve tür filtresini kullanabilirsiniz. **Tümünü Okundu İşaretle** ile hepsini tek tıkla okundu yaparsınız."
     }
   ],
   "cta": {

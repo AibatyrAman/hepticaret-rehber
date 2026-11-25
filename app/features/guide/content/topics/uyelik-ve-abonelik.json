@@ -1,12 +1,12 @@
 {
   "slug": "uyelik-ve-abonelik",
-  "summary": "Üyelik ücretsizdir. Tedarikçi aboneliğinde süreyi seçin, kupon ve ödeme adımını tanıyın; fatura bilgilerinizi ve kartlarınızı yönetin.",
-  "lead": "HepTicaret'e üye olmak ücretsizdir. Abonelik paketleri tedarikçi ve bayilik veren hesaplar içindir. Bu rehberde süreyi seçmeyi, kuponu ve ödeme adımını, ardından aboneliğinizi yönetmeyi anlatıyoruz.",
+  "summary": "Satıcı ve bayilik veren aboneliğinde süreyi seçin; deneme, kupon ve ödeme adımını tanıyın; paketinizi, kartlarınızı ve faturalarınızı yönetin.",
+  "lead": "Abonelik paketleri satıcı ve bayilik veren profilleri içindir; alıcı olarak teklif vermek için paket gerekmez. Bu rehberde aboneliğin neleri açtığını, süre seçmeyi, deneme, kupon ve ödeme adımını, ardından aboneliğinizi yönetmeyi anlatıyoruz.",
   "facts": [
     {
       "icon": "wallet",
       "label": "Ücret",
-      "value": "Üyelik ücretsiz"
+      "value": "Satıcı ve bayilik veren için abonelik"
     },
     {
       "icon": "building",
@@ -44,7 +44,7 @@
       },
       {
         "target": "adim-6",
-        "label": "Bilgileri yönetin"
+        "label": "Aboneliği yönetin"
       },
       {
         "target": "adim-7",
@@ -65,16 +65,20 @@
           "type": "checklist",
           "items": [
             {
-              "title": "Üyelik ücretsizdir.",
-              "text": "Alıcı, girişimci ve bayilik alan profilleri için herhangi bir paket gerekmez."
+              "title": "Kimler abone olur?",
+              "text": "Abonelik yalnız satıcı ve bayilik veren profilleri içindir. Alıcı olarak teklif vermek için paket gerekmez."
             },
             {
-              "title": "Paketler kime?",
-              "text": "Abonelik paketleri tedarikçi ve bayilik veren hesaplar içindir."
+              "title": "Abonelik neyi açar?",
+              "text": "Satıcılar ürün yayınlamak, gelen tekliflere karşı teklif verip onaylamak için; bayilik verenler ilan yayınlamak ve başvuruları yönetmek için aktif abonelik ister. Abonelik, ilan onayından ayrı bir koşuldur."
             },
             {
-              "title": "Satıcı profili.",
-              "text": "Paket seçmek için aktif profiliniz Satıcı olmalıdır."
+              "title": "Aktif profil.",
+              "text": "Abonelik sayfası, aktif profiliniz Satıcı ya da Bayilik veren olduğunda menüde görünür."
+            },
+            {
+              "title": "Ödemeden önce.",
+              "text": "E-postanızı doğrulayın ve fatura bilgilerinizi tamamlayın; ödeme adımı bunlar olmadan açılmaz."
             }
           ]
         }
@@ -87,7 +91,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Satıcı profilindeyken sol menüde **Yapılandırma** altındaki [[Abonelik ve faturalandırma]] bağlantısına tıklayın."
+          "text": "Satıcı ya da bayilik veren profilindeyken sol menüde **Yapılandırma** altındaki [[Abonelik ve faturalandırma]] bağlantısına tıklayın."
         },
         {
           "type": "image",
@@ -118,7 +122,7 @@
             "height": 663
           },
           "fields": [
-            "**Süre seçin** — Aylık, 6 aylık ve yıllık paketler arasından seçin. Uzun süre seçtiğinizde aylık maliyetiniz düşer. Güncel fiyatları [Paketler sayfasında](/paket-secimi) görebilirsiniz.",
+            "**Süre seçin** — Paketler ve dolar cinsinden fiyatları burada listelenir. Güncel fiyatları [Paketler sayfasında](/paket-secimi) görebilirsiniz.",
             "**Ödeme özeti** — Seçiminize göre hemen güncellenir."
           ]
         }
@@ -139,8 +143,13 @@
           },
           "fields": [
             "**1 ay ücretsiz dene** — Deneme hakkınız varsa bu kutu görünür ve işaretli gelir.",
-            "**Bugün ödenecek** — Kutu işaretliyken ₺0,00 olur; paketi ilk ay ücretsiz kullanırsınız."
+            "**Bugün ödenecek** — Denemede paket ücreti bugün alınmaz. Kartınızı doğrulamak için küçük bir tutar alınabilir; tutar ve iade edilip edilmeyeceği özetin altındaki notta yazar."
           ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Deneme için kartınızı kaydetmeniz ve otomatik yenilemeyi onaylamanız gerekir. Deneme bitince paket kaydettiğiniz karttan kendiliğinden yenilenir."
         }
       ]
     },
@@ -160,13 +169,13 @@
           "fields": [
             "**1 ay ücretsiz dene** — İndirim kuponunuz varsa bu kutunun işaretini kaldırın.",
             "**Kupon kodu** — Alan açılır. Kodu yazıp [[Uygula]] düğmesine tıklayın.",
-            "**Bugün ödenecek** — İndirim bu tutara yansır."
+            "**Bugün ödenecek** — İndirim özette **İndirim** satırında görünür ve bu tutara yansır."
           ]
         },
         {
           "type": "note",
           "tone": "info",
-          "text": "Paket fiyatları dolar cinsindendir. Ödeme, günün kuruyla Türk lirasına çevrilerek alınır; ekrandaki tutar da bu şekilde hesaplanır."
+          "text": "Deneme ve kupon birlikte kullanılamaz. Deneme kutusunu yeniden işaretlerseniz girdiğiniz kupon silinir."
         }
       ]
     },
@@ -184,9 +193,18 @@
             "height": 700
           },
           "fields": [
-            "**Kartımı PayTR'da güvenle kaydet** — Kartınızı sonraki ödemelerde yeniden girmek istemiyorsanız işaretleyin.",
+            "**Kartımı PayTR'da güvenle kaydet** — Kartınızı sonraki ödemeler ve otomatik yenileme için kaydeder. Denemede zorunlu, normal ödemede isteğe bağlıdır.",
             "[[Ödemeye devam et]] düğmesiyle güvenli ödeme adımına geçin."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Otomatik yenileme açıksa bu kutunun altında **Her … ayda … karşılığında otomatik yenile. Yenilemeyi hesabımdan kapatabilirim.** onayı yer alır. Bu onay da denemede zorunludur. Paket fiyatları dolar cinsindendir; ödeme günün kuruyla, yenilemeler yenileme tarihindeki kurla Türk lirası olarak alınır."
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "E-postanız doğrulanmamışsa ya da fatura bilgileriniz eksikse [[Ödemeye devam et]] yerine **E-postamı doğrula** ya da **Fatura bilgilerini tamamla** düğmesi görünür. Önce bu adımı tamamlayın."
         },
         {
           "type": "note",
@@ -198,8 +216,20 @@
     {
       "id": "adim-6",
       "step": 6,
-      "title": "Fatura bilgilerinizi ve kartlarınızı yönetin",
+      "title": "Aboneliğinizi, fatura bilgilerinizi ve kartlarınızı yönetin",
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Aboneliğiniz başlayınca sayfanın üstünde **Mevcut paket** kartı görünür. Paketinizin adı ve **Yenileme tarihi** burada yazar."
+        },
+        {
+          "type": "list",
+          "items": [
+            "[[Yenilemeyi kapat]] — Aboneliği iptal eder. Onay sorusu çıkmaz; erişiminiz dönem sonuna kadar sürer ve yeni ödeme alınmaz. Kayıtlı kartınız varsa [[Yenilemeyi aç]] ile geri açabilirsiniz.",
+            "**Süreyi değiştir** — Başka bir süre seçip [[Değişikliği kaydet]] düğmesine tıklayın. Yeni süre mevcut dönem bitince başlar, bugün ödeme alınmaz. Bunun için otomatik yenilemenin açık olması gerekir.",
+            "[[Ödemeyi tekrar dene]] — Bir yenileme ödemesi başarısız olursa **Mevcut paket** kartında görünür."
+          ]
+        },
         {
           "type": "figure",
           "image": {
@@ -210,7 +240,7 @@
           },
           "fields": [
             "**Fatura bilgileri** — [[Düzenle]] ile bilgilerinizi güncelleyin.",
-            "**Kayıtlı kartlar** — Abonelik başladığında kart ekleyebilir, varsayılan kartı seçebilir ya da bir kartı kaldırabilirsiniz."
+            "**Kayıtlı kartlar** — Kart ekleyebilir, varsayılan kartı değiştirebilir ya da bir kartı kaldırabilirsiniz. Aktif aboneliğin varsayılan kartını kaldırmadan önce başka bir kart ekleyin."
           ]
         }
       ]
@@ -222,7 +252,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "**Faturalar** kısmında, ödeme sonrasında faturalarınız listelenir. Her birini PDF olarak indirebilirsiniz."
+          "text": "**Faturalar** kısmında, ödeme sonrasında faturalarınız listelenir. Her birini [[PDF indir]] ile indirebilirsiniz."
         },
         {
           "type": "image",
@@ -242,7 +272,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Paketinizi, kartlarınızı ve faturalarınızı istediğiniz zaman **Abonelik ve ödemeler** sayfasından yönetebilirsiniz. Ürünlerinizi yayına hazırlamaya devam edin."
+          "text": "Paketinizi, yenilemenizi, kartlarınızı ve faturalarınızı istediğiniz zaman **Abonelik ve ödemeler** sayfasından yönetebilirsiniz. Ürünlerinizi yayına hazırlamaya devam edin."
         }
       ]
     }
@@ -266,12 +296,12 @@
   ],
   "faq": [
     {
-      "question": "HepTicaret'e üye olmak ücretli mi?",
-      "answer": "Hayır, üyelik ücretsizdir. Alıcı, girişimci ve bayilik alan profilleri için herhangi bir paket gerekmez."
+      "question": "Alıcı olarak paket almam gerekir mi?",
+      "answer": "Hayır. Abonelik yalnız satıcı ve bayilik veren profilleri içindir; alıcı olarak teklif vermek için paket gerekmez."
     },
     {
-      "question": "Abonelik paketleri kimler için?",
-      "answer": "Abonelik paketleri tedarikçi ve bayilik veren hesaplar içindir."
+      "question": "Abonelik neleri açar?",
+      "answer": "Satıcılar ürün yayınlamak, gelen tekliflere karşı teklif verip onaylamak için; bayilik verenler ilan yayınlamak ve başvuruları yönetmek için aktif abonelik ister."
     },
     {
       "question": "HepTicaret satışlarımdan komisyon alıyor mu?",
@@ -279,11 +309,19 @@
     },
     {
       "question": "Paket fiyatları nelerdir?",
-      "answer": "Aylık, 6 aylık ve yıllık paketler vardır; uzun süre seçtiğinizde aylık maliyetiniz düşer. Güncel fiyatları [Paketler sayfasında](/paket-secimi) görebilirsiniz."
+      "answer": "Fiyatlar paket seçerken **Süre seçin** listesinde dolar cinsinden görünür. Güncel fiyatları [Paketler sayfasında](/paket-secimi) görebilirsiniz."
     },
     {
       "question": "Ödeme hangi para biriminde alınır?",
-      "answer": "Fiyatlar dolar cinsindendir; ödeme günün kuruyla Türk lirasına çevrilerek alınır. Ekrandaki tutar da bu şekilde hesaplanır."
+      "answer": "Fiyatlar dolar cinsindendir. Ödeme günün kuruyla, yenilemeler yenileme tarihindeki kurla Türk lirası olarak alınır."
+    },
+    {
+      "question": "Aboneliğimi nasıl iptal ederim?",
+      "answer": "**Mevcut paket** kartındaki **Yenilemeyi kapat** düğmesine tıklayın. Onay sorusu çıkmaz; erişiminiz dönem sonuna kadar sürer ve yeni ödeme alınmaz."
+    },
+    {
+      "question": "Ücretsiz deneme ile kupon birlikte kullanılır mı?",
+      "answer": "Hayır. Kupon kodu alanı, **1 ay ücretsiz dene** kutusunun işareti kaldırıldığında açılır."
     },
     {
       "question": "Kart bilgilerim güvende mi?",

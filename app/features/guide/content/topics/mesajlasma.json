@@ -58,15 +58,15 @@
           "items": [
             {
               "title": "Mesajlaşma ne zaman açılır?",
-              "text": "Teklife karşı teklif geldiğinde ya da teklif onaylandığında."
+              "text": "Teklife karşı teklif geldiğinde ya da teklif onaylandığında. Teklif reddedilir ya da iptal edilirse mesajlaşma kapanır."
             },
             {
-              "title": "Teklif Alın türündeki teklifler.",
+              "title": "Fiyatsız Teklif Alın teklifleri.",
               "text": "Karşı teklif gelene kadar yalnızca ürün sahibi yazabilir."
             },
             {
               "title": "İletişim bilgileri.",
-              "text": "Onaydan önce telefon ve e-posta paylaşılamaz. Teklif onaylanınca onaylayan tarafın bilgileri sohbete otomatik eklenir."
+              "text": "Onaydan önceki yazışmalarda telefon ve e-posta paylaşılamaz. Teklif onaylanınca onaylayan tarafın iletişim bilgileri sohbete kendiliğinden eklenir."
             }
           ]
         }
@@ -79,7 +79,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "**Teklifler** sayfasında yazışmalar teklif kartlarının içindedir. Sayfanın sağ üstündeki rozet kaç okunmamış mesajınız olduğunu gösterir."
+          "text": "**Teklifler** sayfasında yazışmalar teklif kartlarının içindedir. Sayfanın sağ üstündeki kutu kaç okunmamış mesajınız olduğunu gösterir."
         },
         {
           "type": "figure",
@@ -120,7 +120,7 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "Onaylanan tekliflerde iki taraf da yazabilir."
+          "text": "Mesajlaşma henüz açılmamış bir teklifin penceresinde **Mesajlaşma henüz aktif değil** uyarısı görünür. Onaylanan tekliflerde iki taraf da yazabilir."
         }
       ]
     },
@@ -163,8 +163,13 @@
           "fields": [
             "**Karşı tarafın mesajı** — Solda gri balonda görünür.",
             "**Sizin mesajınız** — Sağda mavi balonda görünür.",
-            "**Mesajınızı yazın** — Mesajı buraya yazın. Göndermek için Enter tuşuna basın ya da yanındaki gönder simgesine tıklayın. Alt satıra geçmek için Shift ile Enter'a birlikte basın."
+            "**Mesajınızı yazın** — Mesajı buraya yazın. Göndermek için Enter'a basın ya da yanındaki gönder simgesine tıklayın. Alt satıra geçmek için Shift ile Enter'a birlikte basın."
           ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Mesajlar yalnızca metindir; dosya ya da görsel eklenemez. Bir mesaj en fazla 10.000 karakter olabilir."
         },
         {
           "type": "note",
@@ -173,7 +178,7 @@
         },
         {
           "type": "paragraph",
-          "text": "İşiniz bitince [[Kapat]] düğmesiyle pencereyi kapatabilirsiniz. Karşı taraf yanıt verdiğinde size bildirim gelir."
+          "text": "İşiniz bitince [[Kapat]] düğmesiyle pencereyi kapatabilirsiniz. Onaylı bir teklifin penceresi açıkken yeni mesajlar 30 saniyede bir kendiliğinden gelir. Diğer tekliflerde yeni mesajları görmek için pencereyi kapatıp yeniden açın."
         }
       ]
     },
@@ -184,7 +189,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Yeni mesajlar sol menüdeki **Bildirimler** sayfasında **Yeni Mesaj** başlığıyla listelenir."
+          "text": "Karşı taraf yazdığında size panelde bildirim, ayrıca e-posta gelir. Yeni mesajlar sol menüdeki **Bildirimler** sayfasında **Yeni Mesaj** başlığıyla listelenir."
         },
         {
           "type": "figure",
@@ -197,7 +202,7 @@
           "fields": [
             "**Yeni Mesaj** — Karşı tarafın size mesaj gönderdiğini bildirir.",
             "**Koyu nokta** — Bildirimin henüz okunmadığını gösterir.",
-            "[[Detayları Gör]] — İlgili teklifin penceresini doğrudan açar."
+            "[[Detayları Gör]] — İlgili teklifin penceresini açar. Satırın kendisine tıklamak da aynı işi yapar."
           ]
         }
       ]
@@ -209,7 +214,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Bildirime tıkladığınızda teklifin penceresi açılır. Yanıtı sohbetin sonunda okuyup hemen cevap yazabilirsiniz. Konuşma kaldığı yerden devam eder ve tüm yazışmalar teklifin içinde saklı kalır."
+          "text": "Bildirime tıkladığınızda teklifin penceresi açılır. Yanıt sohbetin sonundadır. Mesajınızın saatinin yanındaki ✓ işareti, karşı tarafın mesajı okuduğunu gösterir. Tüm yazışmalar teklifin içinde saklı kalır."
         }
       ]
     }
@@ -229,19 +234,23 @@
   "faq": [
     {
       "question": "Ayrı bir mesaj kutusu var mı?",
-      "answer": "Hayır. Yazışmalar her teklifin kendi penceresinde tutulur. Okunmamış mesaj sayısını Teklifler sayfasının sağ üstünden görebilirsiniz."
+      "answer": "Hayır. Yazışmalar her teklifin kendi penceresinde tutulur. Okunmamış mesaj sayısını Teklifler sayfasının sağ üstünden, o teklifteki yeni mesajları da **Mesajlar** düğmesindeki kırmızı rozetten görebilirsiniz."
     },
     {
       "question": "Mesajlaşma ne zaman açılır?",
-      "answer": "Teklife karşı teklif geldiğinde ya da teklif onaylandığında. Teklif Alın türündeki tekliflerde karşı teklif gelene kadar yalnızca ürün sahibi yazabilir."
+      "answer": "Teklife karşı teklif geldiğinde ya da teklif onaylandığında. Fiyatsız Teklif Alın tekliflerinde karşı teklif gelene kadar yalnızca ürün sahibi yazabilir. Teklif reddedilir ya da iptal edilirse mesajlaşma kapanır."
     },
     {
       "question": "Telefon ve e-posta bilgilerimi paylaşabilir miyim?",
-      "answer": "Onaydan önce paylaşılamaz. Teklif onaylanınca onaylayan tarafın iletişim bilgileri sohbete otomatik eklenir."
+      "answer": "Onaydan önceki yazışmalarda paylaşılamaz. Teklif onaylanınca onaylayan tarafın iletişim bilgileri sohbete kendiliğinden eklenir."
     },
     {
       "question": "Mesajı nasıl gönderirim?",
-      "answer": "Enter tuşuna basın ya da yanındaki gönder simgesine tıklayın. Alt satıra geçmek için Shift ile Enter'a birlikte basın."
+      "answer": "Enter'a basın ya da yanındaki gönder simgesine tıklayın. Alt satıra geçmek için Shift ile Enter'a birlikte basın. Mesajlar yalnızca metindir ve en fazla 10.000 karakter olabilir; dosya ya da görsel eklenemez."
+    },
+    {
+      "question": "Yeni mesajdan nasıl haberdar olurum?",
+      "answer": "Karşı taraf yazdığında panelde **Yeni Mesaj** bildirimi ve e-posta gelir. Onaylı bir teklifin penceresi açıksa yeni mesajlar 30 saniyede bir kendiliğinden görünür."
     }
   ],
   "cta": {

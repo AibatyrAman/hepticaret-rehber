@@ -1,7 +1,7 @@
 {
   "slug": "urun-yonetimi",
-  "summary": "Ürünlerinizi bulun, düzenleyin, kopyalayın; pazar ilanını yayına alın ve satışa ara vermek istediğinizde duraklatın.",
-  "lead": "Ürünler sayfasından ürünlerinizi bulun, bilgilerini güncelleyin ve pazar ilanlarını yönetin. Yayını istediğiniz zaman duraklatıp yeniden açabilirsiniz.",
+  "summary": "Ürünlerinizi bulun, düzenleyin, kopyalayın; pazar ilanlarının onay ve yayın durumunu izleyin, satışa ara vermek için ilanı duraklatın.",
+  "lead": "Ürünler sayfasından ürünlerinizi bulun, bilgilerini güncelleyin ve pazar ilanlarının onay ve yayın durumunu yönetin. Yayını istediğiniz zaman duraklatıp yeniden açabilirsiniz.",
   "facts": [
     {
       "icon": "building",
@@ -65,14 +65,14 @@
           "fields": [
             "**Ürünlerinizde arayın** — Adından bir kelime, örneğin rengini yazıp Enter'a basın; liste eşleşen ürünlere iner.",
             "[[Hızlı taslak girişi]] — En fazla yirmi ürünün adını ve satış birimini yazıp hepsini birden taslak olarak kaydedin; ayrıntıları sonra eklersiniz.",
-            "**Durum rozeti** — İncelemedeki üründe *Taslak / inceleme bekliyor*, onaylanan üründe *Onaylandı* yazar.",
-            "[[Önizle]], [[Kopyala]], [[Düzenle]] — Önizle, kaydedilmiş ürün sayfasını yayınlamadan yalnızca size gösterir. Kopyala; ad, açıklama, kategori ve özellikleri yeni bir taslağa aktarır. Düzenle ürünü açar."
+            "**Durum rozeti** — Onaylanan üründe **Onaylandı**, henüz onaylanmayan üründe **Taslak / inceleme bekliyor**, reddedilen üründe **Düzeltme gerekli** yazar.",
+            "[[Önizle]], [[Kopyala]], [[Düzenle]] — Önizle, kaydedilmiş ürün sayfasını yayınlamadan yalnızca size gösterir. Kopyala; ad, açıklamalar, kategori, satış birimi, en az sipariş miktarı ve özellikleri yeni bir taslağa aktarır. Düzenle ürünü açar."
           ]
         },
         {
           "type": "note",
           "tone": "tip",
-          "text": "Kopyalanan taslağın **fotoğrafını ve fiyatlarını ayrıca ekleyin**."
+          "text": "Kopyala fiyat, fotoğraf, stok, teslim süresi, marka, stok kodu, barkod ve çevirileri aktarmaz; bunları **kopyada yeniden girin**."
         },
         {
           "type": "note",
@@ -107,7 +107,11 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "Yayındaki bir ürünün içeriğini değiştirirseniz ilanları yeniden incelemeye gider."
+          "text": "Yayındaki bir ürünün içeriğini değiştirirseniz ilanları yeniden incelemeye gider ve onaylanana kadar yayından kalkar. Sağdaki **Yayına hazırlanın** listesindeki işaretler yalnızca ad, kategori, açıklama ve görselin dolu olduğunu gösterir; yayın izni değildir."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ürünü tamamen kaldırmak için sağ sütunun altındaki [[Ürünü sil]] düğmesini kullanın. Ürün ve tüm pazar ilanları kataloğunuzdan kaldırılır. Bu işlem geri alınamaz; [[Silmeyi onayla]] düğmesine tıklamadan önce emin olun."
         }
       ]
     },
@@ -129,9 +133,13 @@
             "height": 474
           },
           "fields": [
-            "[[Pazar ilanı ekle]] — Başka pazarlar için yeni ilan oluşturun.",
+            "[[Pazar ilanı ekle]] — Başka bir pazar için yeni ilan oluşturun. Yeni ilan taslak olarak başlar.",
             "**Türkiye ilanı** — Türkiye ilanı ürünle birlikte hazırlanır. Ayrıntılarını görmek için ilanı seçin."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "İlan ayrıntıları altı başlıkta toplanır: **Satış koşulları**, **Fiyat kademeleri**, **Stok durumu**, **Teslimat**, **Konumlar** ve **Diller**. Buradaki içerik değişiklikleri de ilanı yeniden incelemeye gönderir."
         }
       ]
     },
@@ -142,7 +150,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "İlanı seçince üç yayın koşulu görünür: doğrulanmış profil, uygun abonelik ve ilan onayı. Yeni ve düzenlenen ilanlar yayından önce incelenir. Üç koşul tamamlanınca ilan yayında olur ve alıcılar onu görür."
+          "text": "İlanı seçince üç yayın koşulu görünür: **Doğrulanmış profil**, **Uygun abonelik** ve **İlan onayı**. Yeni ve düzenlenen ilanlar yayından önce incelenir; incelemedeki ilanda **Taslak · İnceleme bekliyor** yazar ve ilan onaylanmadan [[İlanı yayınla]] çalışmaz. Üç koşul tamamlanınca ilan yayında olur ve alıcılar onu görür."
         },
         {
           "type": "figure",
@@ -158,8 +166,13 @@
           ]
         },
         {
+          "type": "note",
+          "tone": "info",
+          "text": "İlanınız reddedilirse durumu **Düzeltme gerekli** olur ve yönetimin notu kırmızı kutuda yazar. İstenen düzeltmeyi ürün ya da ilan üzerinde yapıp kaydedin; ilan yeniden incelemeye girer."
+        },
+        {
           "type": "paragraph",
-          "text": "Satışa ara vermek isterseniz, örneğin stok bittiğinde, [[Duraklat]]'a tıklayın. İlan *Duraklatıldı* durumuna geçer; bilgileri ve onayı korunur. Hazır olduğunuzda [[İlanı yayınla]] düğmesine tıklayın; ilan alıcılara yeniden açılır."
+          "text": "Satışa ara vermek isterseniz, örneğin stok bittiğinde, [[Duraklat]]'a tıklayın. İlan **Duraklatıldı** durumuna geçer; bilgileri ve onayı korunur. Hazır olduğunuzda [[İlanı yayınla]] düğmesine tıklayın; ilan alıcılara yeniden açılır."
         },
         {
           "type": "figure",
@@ -170,9 +183,13 @@
             "height": 331
           },
           "fields": [
-            "**Durum** — *Duraklatıldı* ve *Onaylandı* rozetleri.",
+            "**Durum** — **Duraklatıldı** ve **Onaylandı** rozetleri.",
             "[[İlanı yayınla]] — İlanı yeniden yayına alır."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "[[Arşivle]] ise ilanı yayından kaldırır; işlemden önce onayınız istenir."
         }
       ]
     },
@@ -183,7 +200,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Ürünlerinizi bulabilir, düzenleyebilir ve kopyalayabilir; ilanlarınızı yayına alıp gerektiğinde duraklatabilirsiniz. Yeni ürün eklemek için [ürün yükleme rehberine](topic:urun-yukleme), çok sayıda ürün için [toplu ürün yükleme rehberine](topic:toplu-urun-yukleme) bakın."
+          "text": "Ürünlerinizi bulabilir, düzenleyebilir ve kopyalayabilir; ilanlarınızın onay durumunu izleyip gerektiğinde duraklatabilirsiniz. Yeni ürün eklemek için [ürün yükleme rehberine](topic:urun-yukleme), çok sayıda ürün için [toplu ürün yükleme rehberine](topic:toplu-urun-yukleme) bakın."
         }
       ]
     }
@@ -212,11 +229,15 @@
     },
     {
       "question": "Yayındaki ürünü değiştirirsem ne olur?",
-      "answer": "Yayındaki bir ürünün içeriğini değiştirirseniz ilanları yeniden incelemeye gider."
+      "answer": "İlanları yeniden incelemeye gider ve onaylanana kadar yayından kalkar. İlanda **Taslak · İnceleme bekliyor** yazar."
     },
     {
       "question": "Kopyala neyi aktarır?",
-      "answer": "Ad, açıklama, kategori ve özellikleri yeni bir taslağa aktarır. Kopyanın fotoğrafını ve fiyatlarını ayrıca eklemeniz gerekir."
+      "answer": "Ad, açıklamalar, kategori, satış birimi, en az sipariş miktarı ve özellikleri yeni bir taslağa aktarır. Fiyat, fotoğraf, stok, teslim süresi, marka, stok kodu, barkod ve çevirileri kopyada yeniden girmeniz gerekir."
+    },
+    {
+      "question": "Ürünümde \"Düzeltme gerekli\" yazıyor. Ne yapmalıyım?",
+      "answer": "Ürünün pazar ilanını açın; yönetimin notu kırmızı kutuda yazar. İstenen düzeltmeyi yapıp kaydedin, ilan yeniden incelemeye girer."
     },
     {
       "question": "Satışa nasıl ara veririm?",

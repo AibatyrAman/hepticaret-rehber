@@ -1,7 +1,7 @@
 {
   "slug": "urun-yukleme",
-  "summary": "Satıcı panelinden ürün ekleyin: temel bilgiler, özellikler, kademeli fiyat ve fotoğrafı girin, taslağı kaydedip önizleyin.",
-  "lead": "Satıcı panelinden ilk ürününüzü ekleyin. Ad, satış birimi, kademeli fiyat ve fotoğrafı girip taslağı kaydedin; ürün yalnızca size görünür, dilediğiniz zaman düzenleyebilirsiniz.",
+  "summary": "Satıcı panelinden ürün ekleyin: temel bilgiler, özellikler, kademeli fiyat ve fotoğrafı girin, taslağı kaydedip önizleyin ve yayına hazırlayın.",
+  "lead": "Satıcı panelinden ilk ürününüzü ekleyin. Ad, satış birimi, kademeli fiyat ve fotoğrafı girip taslağı kaydedin; taslak yalnızca size görünür. Yayına almak için ilan onayı, doğrulanmış satıcı profili ve aktif abonelik gerekir.",
   "facts": [
     {
       "icon": "file",
@@ -20,7 +20,7 @@
     }
   ],
   "flow": {
-    "title": "Ürün ekleme 6 adımda tamamlanır",
+    "title": "Ürün ekleme 7 adımda tamamlanır",
     "steps": [
       {
         "target": "adim-1",
@@ -45,6 +45,10 @@
       {
         "target": "adim-6",
         "label": "Kaydedip önizleyin"
+      },
+      {
+        "target": "adim-7",
+        "label": "Yayını yönetin"
       }
     ],
     "result": {
@@ -127,7 +131,7 @@
           },
           "fields": [
             "**Satış birimi** — Fiyatın ve minimum siparişin hangi birimle hesaplanacağını belirler.",
-            "**Kategoriler** — Alıcıların sizi filtrelerde bulmasını sağlar. Arayın, işaretleyin ve [[Tamam]]'a tıklayın; ilk seçtiğiniz **Ana kategori** olur.",
+            "**Kategoriler** — Alıcıların sizi filtrelerde bulmasını sağlar. Arayın, işaretleyin ve [[Tamam]]'a tıklayın. En fazla 20 kategori seçebilirsiniz; ilk seçtiğiniz **Ana kategori** olur.",
             "**Kısa açıklama** — Ürün sayfasında başlığın altında görünür. En önemli özellikleri tek cümlede yazın.",
             "**Açıklama** — Kumaş, ölçü, kullanım alanı ve paketleme gibi ayrıntıları maddeler halinde anlatın."
           ]
@@ -160,7 +164,7 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "**Ürün ailesi**, aynı modelin farklı renklerini birbirine bağlar. Stok kodu, barkod ve üretici parça numarası ürünü stokta, toplu aktarımda ve aramada tanımlar. Barkodunuz yoksa boş bırakın; markanız tanımlıysa seçin."
+          "text": "**Ürün ailesi**, aynı modelin varyantlarını birbirine bağlar. **Genel stok kodu** hesabınızda tekrar edemez. **Barkod / GTIN** 8, 12, 13 ya da 14 hanedir ve platformda yalnızca bir ürüne ait olabilir; barkodunuz yoksa boş bırakın. Markanız tanımlıysa seçin."
         }
       ]
     },
@@ -196,9 +200,9 @@
             "height": 483
           },
           "fields": [
-            "**Ödeme yöntemleri** — Kabul ettiğiniz yöntemleri virgülle ayırarak yazın.",
-            "**Stok durumu** — Hazır stoğunuz varsa stokta, yoksa sipariş üzerine üretim seçin.",
-            "**Teslim süresi** — Gün olarak yazın.",
+            "**Ödeme yöntemleri** — Alıcıyla anlaşacağınız ödeme şekillerini virgülle ayırarak yazın. Ödeme platform üzerinden alınmaz.",
+            "**Stok durumu** — **Stokta**, **Sipariş üzerine üretim**, **Ön sipariş** ya da **Mevcut değil** seçeneklerinden uygun olanı seçin.",
+            "**Teslim süresi** — Gün olarak yazın. Alıcının gördüğü ürün sayfasında **Üretim süresi** olarak görünür.",
             "**Sevkiyat yöntemleri** — Virgülle ayırarak yazın.",
             "**Özelleştirme mümkün** — Logo baskı gibi özel üretim yapıyorsanız işaretleyin."
           ]
@@ -229,7 +233,7 @@
           },
           "fields": [
             "**Fotoğraf veya video yükle** — Görsellerinizi buradan yükleyin. Tek seferde, her biri en fazla 5 MB olan 20 dosya yükleyebilirsiniz.",
-            "**Ana görsel** — İlk yüklediğiniz görsel ana görsel olur."
+            "**Ana görsel** — İlk yüklediğiniz görsel ana görsel olur. Başka bir görseli **Ana görsel yap** ile ana görsel yapabilirsiniz."
           ]
         },
         {
@@ -246,7 +250,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "**Yayına hazırlanın** listesinde eksik kalmadığını kontrol edin, ardından [[Kaydet ve önizle]]'ye tıklayın. Alıcının göreceği ürün sayfası açılır. Üstteki **ürün adının** alıcıya doğru göründüğünden emin olun."
+          "text": "**Yayına hazırlanın** listesi ürün adı, kategori, açıklama ve görseli kontrol eder. Listenin yeşil olması yayın onayı anlamına gelmez. [[Kaydet ve önizle]]'ye tıklayın; alıcının göreceği ürün sayfası açılır. Üstteki **ürün adının** alıcıya doğru göründüğünden emin olun."
         },
         {
           "type": "figure",
@@ -266,7 +270,30 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "Önizleme yalnızca size özeldir. Düzeltmek için [[Düzenleyiciye dön]]'e tıklayın."
+          "text": "Önizleme yalnızca size açıktır ve ürünü yayınlamaz. Düzeltmek için [[Düzenleyiciye dön]]'e tıklayın."
+        }
+      ]
+    },
+    {
+      "id": "adim-7",
+      "step": 7,
+      "title": "Yayını yönetin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ürün düzenleyicisinde [[Yayını yönet]]'e tıklayın. **Pazar ilanları** sayfasında ilanınızın **İlan onayı** durumunu görürsünüz. Yeni ve düzenlenen ilanlar yayınlanmadan önce yönetim ekibince incelenir; bu sırada durum **İnceleme bekliyor** olur."
+        },
+        {
+          "type": "list",
+          "items": [
+            "İlanınız onaylanmış olmalı.",
+            "Satıcı profiliniz doğrulanmış olmalı.",
+            "Aktif bir aboneliğiniz olmalı."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bu üç koşul sağlandığında [[İlanı yayınla]] düğmesiyle ürününüzü yayına alırsınız."
         }
       ]
     },
@@ -277,7 +304,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Ürününüz taslak olarak kaydedildi; dilediğiniz zaman düzenleyebilirsiniz. Kayıtlı ürünlerinizi [ürün yönetimi rehberinden](topic:urun-yonetimi) takip edin."
+          "text": "Ürününüz taslak olarak kaydedildi; dilediğiniz zaman düzenleyebilirsiniz. İlan onayını ve yayını [ürün yönetimi rehberinde](topic:urun-yonetimi) anlatıyoruz. Profil doğrulaması için [firma bilgileri ve doğrulama rehberine](topic:firma-bilgileri-ve-dogrulama) bakın."
         }
       ]
     }
@@ -306,11 +333,19 @@
     },
     {
       "question": "Taslak ürünü kimler görebilir?",
-      "answer": "Kaydedilen taslak ve önizleme yalnızca size görünür."
+      "answer": "Kaydedilen taslak ve önizleme yalnızca size görünür. Önizleme ürünü yayınlamaz."
+    },
+    {
+      "question": "Ürünüm ne zaman yayına çıkar?",
+      "answer": "İlanınız yönetim incelemesinden geçip onaylandığında, satıcı profiliniz doğrulandığında ve aktif bir aboneliğiniz olduğunda **İlanı yayınla** düğmesiyle yayına alırsınız."
     },
     {
       "question": "Fotoğrafı neden hemen yükleyemiyorum?",
       "answer": "Fotoğraf eklemek için ürünü önce taslak olarak kaydetmeniz gerekir."
+    },
+    {
+      "question": "Barkod ve stok kodu için kurallar neler?",
+      "answer": "Barkod 8, 12, 13 ya da 14 hanedir ve platformda yalnızca bir ürüne ait olabilir. Genel stok kodu hesabınızda tekrar edemez. Barkodunuz yoksa alanı boş bırakın."
     },
     {
       "question": "Birden fazla fiyat girebilir miyim?",

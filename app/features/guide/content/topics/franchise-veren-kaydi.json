@@ -1,26 +1,26 @@
 {
   "slug": "franchise-veren-kaydi",
-  "summary": "Franchise markanız için HepTicaret hesabı açın, e-postanızı doğrulayın ve marka profilinizi adım adım tamamlayın.",
-  "lead": "Franchise markanızı HepTicaret'e taşımak için hesabınızı oluşturun, e-posta adresinizi doğrulayın ve marka profilinizi açın. Bu rehberin sonunda franchise ilanlarınızı oluşturmaya hazır olacaksınız.",
+  "summary": "Franchise markanız için HepTicaret hesabı açın, e-postanızı doğrulayın, franchise bilgilerinizi, belgelerinizi ve sözleşmelerinizi tamamlayın.",
+  "lead": "Franchise markanız için hesabınızı oluşturun, e-posta adresinizi doğrulayın ve marka profilinizi etkinleştirin. Ardından franchise bilgilerinizi, belgelerinizi ve sözleşmelerinizi tamamlayıp profilinizi incelemeye gönderin. Franchise ilanınızı taslak olarak hemen hazırlayabilirsiniz.",
   "facts": [
     {
       "icon": "clock",
       "label": "Süre",
-      "value": "Birkaç dakika"
+      "value": "Kayıt birkaç dakika; belge onayı yönetim incelemesine bağlı"
     },
     {
       "icon": "wallet",
       "label": "Ücret",
-      "value": "Kayıt ücretsiz"
+      "value": "Kayıt ücretsiz; yayın için abonelik gerekir"
     },
     {
       "icon": "building",
       "label": "Sonuç",
-      "value": "Marka profiliniz açık"
+      "value": "Marka profiliniz incelemede"
     }
   ],
   "flow": {
-    "title": "Kayıt 5 adımda tamamlanır",
+    "title": "Kayıt 8 adımda tamamlanır",
     "steps": [
       {
         "target": "adim-1",
@@ -41,11 +41,23 @@
       {
         "target": "adim-5",
         "label": "Marka bilgilerini girin"
+      },
+      {
+        "target": "adim-6",
+        "label": "İşletme detaylarını girin"
+      },
+      {
+        "target": "adim-7",
+        "label": "Belge ve sözleşmeleri tamamlayın"
+      },
+      {
+        "target": "adim-8",
+        "label": "İncelemeye gönderin"
       }
     ],
     "result": {
       "target": "sonra",
-      "label": "İlanlarınıza başlayın"
+      "label": "Profiliniz incelemede"
     }
   },
   "sections": [
@@ -79,6 +91,18 @@
             {
               "title": "Kısa marka tanıtımı.",
               "text": "Hikâyeniz, şube sayınız ve sunduğunuz destekler."
+            },
+            {
+              "title": "Şirket belgeleri.",
+              "text": "PDF biçiminde, her biri en fazla 10 MB."
+            },
+            {
+              "title": "Logo ve görseller.",
+              "text": "Her biri en fazla 5 MB."
+            },
+            {
+              "title": "Franchise rakamları.",
+              "text": "Şube sayısı, isim hakkı bedeli, yatırım bütçesi, ciro payı, geri dönüş süresi, asgari alan, kurulum maliyeti ve süresi."
             }
           ]
         }
@@ -129,7 +153,7 @@
           "fields": [
             "**Ad, Soyad** — Hesap sizin adınıza açılır; panelinizde bu adı görürsünüz.",
             "**Telefon, E-posta adresi** — E-posta adresiniz giriş bilginizdir ve doğrulama kodu buraya gelir.",
-            "**Şifre, Şifre tekrar** — En az 8 karakter. Daha güçlü bir şifre için 12 veya daha fazla karakter önerilir. **Şifreler eşleşiyor** yazısı doğru girdiğinizi gösterir.",
+            "**Şifre, Şifre tekrar** — En az 8 karakter. Yaygın ya da tek karakterin tekrarından oluşan şifreler kabul edilmez; daha güçlü bir şifre için 12 veya daha fazla karakter önerilir. İki şifre aynıysa **Şifreler eşleşiyor.** yazısı görünür.",
             "**Kullanım Şartları ve Gizlilik Politikası** — Okuyup onay kutusunu işaretleyin.",
             "[[Hesabımı oluştur]] düğmesine tıklayın."
           ]
@@ -151,7 +175,7 @@
           },
           "fields": [
             "**6 haneli doğrulama kodu** — E-posta adresinize gelen kodu yazın.",
-            "[[Doğrula]] düğmesine tıklayın. Marka profilinizi açmak için bu doğrulama gereklidir.",
+            "[[Doğrula]] düğmesine tıklayın. Marka profilinizi etkinleştirmek için hesabınızın doğrulanmış olması gerekir.",
             "**Kod gelmediyse** — [[Kodu yeniden gönder]] ile tekrar isteyin ya da [[Yöntemi değiştir]] ile başka bir doğrulama yöntemi seçin."
           ]
         },
@@ -159,6 +183,11 @@
           "type": "note",
           "tone": "info",
           "text": "Kod görünmüyorsa e-postanızın **istenmeyen e-posta (spam)** klasörüne de bakın."
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "text": "**Yöntemi değiştir** ile kodu SMS olarak da alabilirsiniz; ancak belge yüklemek için e-posta adresinizin doğrulanmış olması gerekir. **Şimdi değil, hesabımda daha sonra hatırlat** ile doğrulamayı erteleyebilirsiniz, ama bayilik veren profili doğrulama olmadan etkinleşmez."
         }
       ]
     },
@@ -204,7 +233,7 @@
           "type": "fields",
           "items": [
             "**Profil bilgileri** — **Şirket adı** vergi levhanızdaki resmî unvanla, **Marka adı** ise franchise adaylarının tanıdığı isimle yazılır. **Yetkili kişi** ve **Yetkili telefonu**, markanız adına adaylarla iletişim kuracak kişiyi gösterir; kolay ulaşılabilecek bir numara yazın.",
-            "**Doğrulama adımları** — Şirket profilinizi ve belgelerinizi buradan incelemeye gönderirsiniz. Ayrıntılar için [firma doğrulama rehberine](topic:firma-bilgileri-ve-dogrulama) bakın."
+            "**Doğrulama adımları** — **Şirket profili**, **Şirket belgeleri** ve **Sözleşme** adımlarından oluşur. Bunları 8. adımda incelemeye gönderirsiniz."
           ]
         },
         {
@@ -215,13 +244,85 @@
       ]
     },
     {
-      "id": "sonra",
-      "done": true,
-      "title": "Kaydınız tamam. Sırada ne var?",
+      "id": "adim-6",
+      "step": 6,
+      "title": "İşletme detaylarınızı girin",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Panelinizde aktif profil artık **Bayilik veren**. Franchise markanız için hesabınız hazır."
+          "text": "Profil sayfanızdaki [[İşletme detaylarını yönet]] düğmesine tıklayın. Alanları doldurup [[Profil bilgilerini kaydet]] düğmesine tıklayın; **İşletme detayları kaydedildi.** mesajı görünür."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Şirket bilgileri** — **Şirket adı**, **Marka adı**, **Yetkili kişi**, **İletişim telefonu** ve **İletişim e-postası** zorunludur.",
+            "**İletişim ve fırsat detayları** — Franchise sisteminizi burada anlatın: franchise kategorisi, toplam franchise sayısı, isim hakkı bedeli, toplam yatırım bütçesi, ciro payı, yatırım geri dönüş süresi, kâr marjı, asgari alan, m² başına kurulum maliyeti, ortalama kurulum süresi, hedef bölgeler ve destek hizmetleri.",
+            "**Görseller** — Logo, kapak ve galeri görsellerinin her biri en fazla 5 MB olabilir."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Vergi ve fatura adresi bilgilerini burada değil, güvenli belge alanındaki **Fatura Bilgileri** adımında girersiniz."
+        }
+      ]
+    },
+    {
+      "id": "adim-7",
+      "step": 7,
+      "title": "Belgelerinizi ve sözleşmelerinizi tamamlayın",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Profil sayfanızda **Şirket belgeleri** kartındaki [[Güvenli belge alanını aç]] bağlantısına tıklayın. Güvenli belge alanındaki adımlar şu sırayla açılır:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Belge Yükleme** — Zorunlu belgeleri [[Belge Yükle]] ile PDF olarak yükleyin; dosya başına en fazla 10 MB.",
+            "**Yönetim Onayı Bekleniyor** — Belgelerinizi yönetim ekibi inceler. Onaylandığında sayfa sizi sözleşme adımına geçirir.",
+            "**Sözleşme ve Şartlar** — Her sözleşmeyi [[Oku ve Onayla]] ile açın, metni okuyup [[Onayla ve İmzala]] düğmesine tıklayın. Tüm sözleşmeler imzalanınca fatura adımı açılır.",
+            "**Fatura Bilgileri** — Şirket, vergi, iletişim ve fatura adresi bilgilerinizi tamamlayıp [[Bilgileri Kaydet]] düğmesine tıklayın. Paket satın almak için bu bilgiler zorunludur.",
+            "**Paket Seçimi** — Size uygun paketi seçip [[Paketi Başlat]] ile ödemeye geçersiniz. Ödemeden önce e-posta doğrulaması gerekir. Paketleri [Paketler sayfasında](/paket-secimi) karşılaştırabilirsiniz."
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "İlanınızı yayınlamak için aktif abonelik gerekir. Abonelik ayrıntıları [abonelik rehberinde](topic:uyelik-ve-abonelik)."
+        }
+      ]
+    },
+    {
+      "id": "adim-8",
+      "step": 8,
+      "title": "Doğrulama adımlarını incelemeye gönderin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bayilik veren profil sayfanıza dönün ve **Doğrulama adımları** alanındaki üç adımı gönderin."
+        },
+        {
+          "type": "fields",
+          "items": [
+            "**Şirket profili** — [[İncelemeye gönder]] düğmesine tıklayın.",
+            "**Şirket belgeleri, Sözleşme** — Önce **Gerekli dosya veya sözleşmeleri güvenli belge alanında tamamladığımı onaylıyorum.** kutusunu işaretleyin, sonra [[İncelemeye gönder]] düğmesine tıklayın."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Gönderdiğiniz adımların durumu **İncelemede** olur. Yönetim incelemesinden sonra durum **Doğrulandı**, **Değişiklik gerekli** ya da **Reddedildi** olarak güncellenir."
+        }
+      ]
+    },
+    {
+      "id": "sonra",
+      "done": true,
+      "title": "Profiliniz incelemede. Sırada ne var?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Panelinizde aktif profil **Bayilik veren**. Franchise ilanınızı sol menüdeki **Bayilik ilanları** sayfasından taslak olarak hazırlayabilirsiniz; yayınlamak için profil doğrulaması ve aktif abonelik gerekir."
         },
         {
           "type": "image",
@@ -236,7 +337,7 @@
           "type": "fields",
           "items": [
             "**Aktif profil** — Şu an hangi profille çalıştığınızı buradan görürsünüz.",
-            "**Bayilik ilanları** ve **Başvurular** — Franchise ilanlarınızı buradan oluşturur, adaylardan gelen başvuruları izlersiniz.",
+            "**Bayilik ilanları** ve **Başvurular** — İlan taslaklarınızı buradan hazırlar, adaylardan gelen başvuruları izlersiniz.",
             "**Sonraki adımlarınız** — Hesabınızı ve profilinizi tamamlamak için kalan adımları burada takip edin."
           ]
         }
@@ -250,9 +351,9 @@
       "text": "Markanızı franchise adaylarına tanıtın."
     },
     {
-      "topic": "firma-bilgileri-ve-dogrulama",
-      "title": "Firma bilgilerinizi doğrulayın",
-      "text": "Şirket profilini ve belgelerinizi incelemeye gönderin."
+      "topic": "uyelik-ve-abonelik",
+      "title": "Aboneliğinizi seçin",
+      "text": "İlanınızı yayınlamak için size uygun paketi seçin."
     },
     {
       "topic": "panel-kullanimi",
@@ -275,12 +376,16 @@
     },
     {
       "question": "Franchise ilanlarımı nereden oluştururum?",
-      "answer": "Profiliniz etkinleştikten sonra sol menüde yer alan **Bayilik ilanları** sayfasından."
+      "answer": "Profiliniz etkinleştikten sonra sol menüdeki **Bayilik ilanları** sayfasından taslak olarak hazırlarsınız. Yayınlamak için profil doğrulamanızın tamamlanması ve aktif bir aboneliğiniz olması gerekir."
+    },
+    {
+      "question": "Belgeleri hangi biçimde yüklemeliyim?",
+      "answer": "Yalnızca PDF yükleyebilirsiniz; her dosya en fazla 10 MB olabilir. Güvenli belge alanında **Zorunlu** işaretli belgeleri yüklemeniz yeterlidir."
     }
   ],
   "cta": {
     "title": "Franchise markanızı HepTicaret'e taşıyın",
-    "text": "Hesabınızı oluşturun, marka profilinizi açın.",
+    "text": "Hesabınızı oluşturun, marka profilinizi etkinleştirin.",
     "label": "Bayilik veren olarak kaydol",
     "href": "/kayit?redirect=%2Fhesabim%2Fprofiller%2Ffranchisor"
   }

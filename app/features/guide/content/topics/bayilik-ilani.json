@@ -1,7 +1,7 @@
 {
   "slug": "bayilik-ilani",
   "summary": "Bayilik ilanınızı hazırlayın: ilan bilgilerini girin, ilanı yayınlayın, bayi adaylarının gördüğü sayfayı görün ve ilanı yönetin.",
-  "lead": "İlanınızda görünen bilgileri doldurun, ilanı yayınlayın ve bayi adaylarının gördüğü sayfayı kontrol edin. İlanınızı istediğiniz zaman yeniden taslağa alabilir, bilgilerinizi güncelleyebilirsiniz.",
+  "lead": "İlanınızda görünen bilgileri doldurun, görsellerinizi ekleyin, ilanı yayınlayın ve bayi adaylarının gördüğü sayfayı kontrol edin. İlanınızı istediğiniz zaman yeniden taslağa alabilir, bilgilerinizi güncelleyebilirsiniz.",
   "facts": [
     {
       "icon": "building",
@@ -11,7 +11,7 @@
     {
       "icon": "user",
       "label": "Gerekenler",
-      "value": "Bayilik veren profili"
+      "value": "Doğrulanmış bayilik veren profili ve aktif abonelik"
     },
     {
       "icon": "chart",
@@ -28,15 +28,15 @@
       },
       {
         "target": "adim-2",
-        "label": "Marka ve kategori"
+        "label": "Şirket bilgileri"
       },
       {
         "target": "adim-3",
-        "label": "Yatırım bilgileri"
+        "label": "Fırsat detayları"
       },
       {
         "target": "adim-4",
-        "label": "Görseller ve kayıt"
+        "label": "Kayıt ve görseller"
       },
       {
         "target": "adim-5",
@@ -57,8 +57,8 @@
           "type": "checklist",
           "items": [
             {
-              "title": "Marka adı.",
-              "text": "Adayların tanıdığı ve arama kutusuna yazacağı ad."
+              "title": "Şirket ve iletişim bilgileri.",
+              "text": "Şirket adı, marka adı, yetkili kişi, iletişim telefonu ve iletişim e-postası zorunludur."
             },
             {
               "title": "Franchise kategorisi ve alt kategori.",
@@ -69,18 +69,22 @@
               "text": "Tutarlar Türk lirası olarak girilir."
             },
             {
-              "title": "Ciro payı ve asgari alan.",
-              "text": "Ciro payı yüzde, asgari alan metrekare olarak girilir."
+              "title": "Ciro payı, geri dönüş süresi ve asgari alan.",
+              "text": "Ciro payı yüzde, geri dönüş süresi ay, asgari alan metrekare olarak girilir."
+            },
+            {
+              "title": "Hedef bölgeler ve destek hizmetleri.",
+              "text": "Şube açmak istediğiniz yerler ve yeni şubelere sağladığınız destekler."
             },
             {
               "title": "Logo, kapak ve şube fotoğrafları.",
-              "text": "Gerçek ve net fotoğraflar tercih edin."
+              "text": "Her dosya bir görsel olmalı ve 5 MB'ı geçmemeli. Gerçek ve net fotoğraflar tercih edin."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Henüz bayilik veren profiliniz yoksa önce [kayıt rehberine](topic:bayilik-veren-kaydi) bakın."
+          "text": "Henüz bayilik veren profiliniz yoksa önce [kayıt rehberine](topic:bayilik-veren-kaydi) bakın. İlanı yayınlamak için profil doğrulamanızın tamamlanmış ve aboneliğinizin aktif olması gerekir."
         }
       ]
     },
@@ -91,7 +95,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Bayilik veren profilinizde **Bayilik işlemleri** sayfası ilanınızın merkezidir."
+          "text": "Sol menüdeki **Bayilik ilanları** sizi **Bayilik işlemleri** sayfasına getirir. Bu sayfa ilanınızın merkezidir."
         },
         {
           "type": "figure",
@@ -112,19 +116,38 @@
     {
       "id": "adim-2",
       "step": 2,
-      "title": "Marka adını ve kategoriyi girin",
+      "title": "Şirket bilgilerini girin",
       "blocks": [
         {
           "type": "figure",
           "image": {
             "src": "adim-2-marka.webp",
-            "alt": "İşletme detayları sayfasında Marka adı alanı işaretli",
+            "alt": "İşletme detayları sayfasında Şirket bilgileri ve Marka adı alanı işaretli",
             "width": 1600,
             "height": 741
           },
           "fields": [
             "**Marka adı** — İlanınızın başlığı olarak görünür. Şirket unvanınızdan bağımsız olarak adayların tanıdığı adı yazın."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Şirket bilgileri** alanında **Şirket adı**, **Marka adı**, **Yetkili kişi**, **İletişim telefonu** ve **İletişim e-postası** zorunludur; biri boşsa kayıt yapılmaz."
+        },
+        {
+          "type": "paragraph",
+          "text": "**İşletme açıklaması** ilan sayfasında **Hakkında** başlığı altında, kısaltılmış hâli ise ilan kartında görünür."
+        }
+      ]
+    },
+    {
+      "id": "adim-3",
+      "step": 3,
+      "title": "Fırsat detaylarını yazın",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sayfanın devamındaki **İletişim ve fırsat detayları** alanı, adayların karar verirken baktığı koşulları içerir."
         },
         {
           "type": "figure",
@@ -143,14 +166,7 @@
           "type": "note",
           "tone": "tip",
           "text": "İşinize en yakın kategori ve alt kategoriyi seçin."
-        }
-      ]
-    },
-    {
-      "id": "adim-3",
-      "step": 3,
-      "title": "Yatırım bilgilerini yazın",
-      "blocks": [
+        },
         {
           "type": "figure",
           "image": {
@@ -162,13 +178,17 @@
           "fields": [
             "**İsim hakkı bedeli** — Markanızı kullanma hakkı için aldığınız ücret.",
             "**Toplam yatırım bütçesi** — Bir şubeyi açmak için gereken tüm maliyet.",
-            "**Ciro payı** — Şubelerin cirosundan alacağınız pay, yüzde olarak. Ciro payı almıyorsanız sıfır yazın.",
+            "**Ciro payı** — Şubelerin cirosundan alacağınız pay. Yüzde işareti yazmadan yalnızca sayıyı girin. Ciro payı almıyorsanız sıfır yazın.",
             "**Asgari alan** — Bir şube için gereken en küçük alan, metrekare olarak. Adaylar uygun bir mekânları olup olmadığını buradan anlar."
           ]
         },
         {
           "type": "paragraph",
-          "text": "Aynı alandaki **Yatırım geri dönüş süresi** alanına yatırımın ortalama kaç ayda kendini çıkardığını ay olarak yazın. Bu süre ilan kartında ve ilan sayfasında öne çıkar."
+          "text": "**Yatırım geri dönüş süresi** alanına yatırımın ortalama kaç ayda kendini çıkardığını ay olarak yazın. **Ortalama kurulum süresi** gün olarak girilir. **Toplam franchise sayısı** ilan kartında şube sayınız olarak görünür."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alanın sonundaki **Hedef bölgeler** ve **Destek hizmetleri** alanlarını da doldurun."
         },
         {
           "type": "note",
@@ -180,11 +200,11 @@
     {
       "id": "adim-4",
       "step": 4,
-      "title": "Görselleri ekleyin ve kaydedin",
+      "title": "Kaydedin ve görselleri ekleyin",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sayfanın alt kısmındaki **Görseller** alanında logonuzu, kapak fotoğrafınızı ve galeri için şube fotoğraflarınızı ekleyebilirsiniz. Gerçek ve net fotoğraflar adayların markanızı tanımasını kolaylaştırır."
+          "text": "Bilgileri kontrol edip formun altındaki [[Profil bilgilerini kaydet]] düğmesine tıklayın. **İşletme detayları kaydedildi.** mesajını gördüğünüzde ilanınız güncel bilgileri kullanır."
         },
         {
           "type": "figure",
@@ -196,13 +216,18 @@
           },
           "fields": [
             "**Şirket logosu** — [[Logo yükle]] ile ekleyin.",
-            "**Kapak Fotoğrafı** — [[Kapak Fotoğrafı Yükle]] ile ekleyin.",
+            "**Kapak Fotoğrafı** — [[Kapak Fotoğrafı Yükle]] ile ekleyin. Kapak fotoğrafı ilan kartında da kullanılır.",
             "[[Profil bilgilerini kaydet]] — Bilgileri kontrol ettikten sonra düğmeye tıklayın."
           ]
         },
         {
           "type": "paragraph",
-          "text": "**İşletme detayları kaydedildi.** mesajını gördüğünüzde güncel bilgileriniz ilanınızda kullanılır."
+          "text": "Sayfanın en altındaki **Görseller** alanında logonuzu, kapak fotoğrafınızı ve **Galeri** için şube fotoğraflarınızı ekleyin. Galeriye fotoğraf eklemek için [[Galeri Fotoğrafı Ekle]] düğmesine tıklayın."
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Her dosya bir görsel olmalı ve 5 MB'ı geçmemeli. Görseller seçtiğiniz anda yüklenir ve **Medya yüklendi.** mesajı görünür; ayrıca kaydetmeniz gerekmez."
         }
       ]
     },
@@ -230,8 +255,13 @@
           ]
         },
         {
+          "type": "note",
+          "tone": "info",
+          "text": "İlanı yayınlamak için profil doğrulamanızın tamamlanmış ve aboneliğinizin aktif olması gerekir. Biri eksikse ekranda bir uyarı ve tamamlamanız için **Profil doğrulamasını tamamla** ya da **Abonelikleri görüntüle** bağlantısı çıkar."
+        },
+        {
           "type": "paragraph",
-          "text": "Durum **Yayında** olarak değişir ve ilanınız bayilik ilanları arasında yer alır."
+          "text": "Durum **Yayında** olarak değişir ve **İlan durumu güncellendi.** mesajı görünür."
         },
         {
           "type": "figure",
@@ -255,7 +285,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Bayi adayları ilanınızı kendi sayfasında görür, inceler ve size başvurabilir."
+          "text": "Yayındaki ilanınız üst menüdeki **Bayilikler & Franchise** sayfasında listelenir. Burada yalnızca belgeleri doğrulanmış markalar yer alır. Kartınızda yatırım bütçesi, isim hakkı, geri dönüş süresi ve şube sayınız görünür."
         },
         {
           "type": "figure",
@@ -266,14 +296,18 @@
             "height": 381
           },
           "fields": [
-            "**Marka adı, şirket unvanı ve kategoriler** — İlan sayfasının en üstünde yer alır.",
+            "**Marka adı, şirket adı ve kategoriler** — Adaylar kartta **Detaylı İncele** düğmesine tıkladığında açılan ilan sayfasının en üstünde yer alır.",
             "**Toplam yatırım** — Girdiğiniz yatırım bütçesi tutarı olarak görünür.",
             "[[Başvuru Yap]] — Adaylar ilanınıza buradan başvurur."
           ]
         },
         {
           "type": "paragraph",
-          "text": "Bilgilerinizi **İşletme detayları** sayfasından istediğiniz zaman güncelleyebilirsiniz. Gelen başvuruları **Bayilik işlemleri** sayfasındaki **Başvurular** sekmesinden takip edin. Ayrıntılar için [başvuru yönetimi rehberine](topic:basvuru-yonetimi) bakın."
+          "text": "Aşağıda kapak fotoğrafınız, galeriniz, açıklamanız ve koşullarınız görünür. Bilgilerinizi **İşletme detayları** sayfasından istediğiniz zaman güncelleyebilirsiniz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yeni başvurular bildirim olarak gelmez; **Bayilik işlemleri** sayfasındaki **Başvurular** sekmesini düzenli kontrol edin. Başvuruları görmek ve yanıtlamak için de aktif abonelik gerekir. Ayrıntılar için [başvuru yönetimi rehberine](topic:basvuru-yonetimi) bakın."
         }
       ]
     }
@@ -298,15 +332,23 @@
   "faq": [
     {
       "question": "İlanda hangi bilgiler görünür?",
-      "answer": "İlanda görünen bilgilerin tamamı **İşletme detayları** sayfasından gelir. Marka adı ilanın başlığı olur; kategoriler ve toplam yatırım tutarı ilan sayfasının en üstünde yer alır."
+      "answer": "İlanda görünen bilgilerin tamamı **İşletme detayları** sayfasından gelir. Marka adı ilanın başlığı olur; kategoriler ve toplam yatırım tutarı ilan sayfasının en üstünde yer alır. İşletme açıklamanız **Hakkında** başlığı altında, kısaltılmış hâli ise ilan kartında görünür."
     },
     {
       "question": "Taslak ilanı adaylar görebilir mi?",
       "answer": "Hayır. Taslak ilan, bayilik ilanları arasında adaylara görünmez. **İlanı yayınla** düğmesine tıkladığınızda durum Yayında olur."
     },
     {
+      "question": "İlanı yayınlamak için ne gerekir?",
+      "answer": "Profil doğrulamanızın tamamlanmış ve aboneliğinizin aktif olması gerekir. Biri eksikse **Bayilik işlemleri** sayfasında bir uyarı ve tamamlamanız için **Profil doğrulamasını tamamla** ya da **Abonelikleri görüntüle** bağlantısı çıkar."
+    },
+    {
       "question": "İlanı yayından kaldırabilir miyim?",
       "answer": "Evet. **Bayilik işlemleri** sayfasındaki **İlanı yayından kaldır** düğmesi ilanı yeniden taslağa alır."
+    },
+    {
+      "question": "Görseller için bir sınır var mı?",
+      "answer": "Her dosya bir görsel olmalı ve 5 MB'ı geçmemeli. Görseller seçtiğiniz anda yüklenir; **Profil bilgilerini kaydet** düğmesine ayrıca tıklamanız gerekmez."
     },
     {
       "question": "Bilgilerimi sonradan değiştirebilir miyim?",
@@ -314,7 +356,7 @@
     },
     {
       "question": "Ciro payı almıyorsam ne yazmalıyım?",
-      "answer": "Ciro payı alanına sıfır yazabilirsiniz."
+      "answer": "Ciro payı alanına sıfır yazabilirsiniz. Ciro payı alıyorsanız yüzde işareti yazmadan yalnızca sayıyı girin."
     }
   ],
   "cta": {

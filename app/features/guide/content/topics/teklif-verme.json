@@ -1,7 +1,7 @@
 {
   "slug": "teklif-verme",
-  "summary": "Alıcıdan gelen teklif talebini inceleyin, miktar, birim fiyat ve notlarınızı belirleyip karşı teklifinizi alıcıya iletin.",
-  "lead": "Alıcıdan gelen teklif talebini inceleyin, kendi koşullarınızı belirleyin ve karşı teklifinizi gönderin. Bu rehberin sonunda teklifiniz alıcıya iletilmiş olacak.",
+  "summary": "Alıcıdan gelen teklifi inceleyin; onaylayın, reddedin ya da miktar, birim fiyat ve notlarınızla karşı teklif gönderin.",
+  "lead": "Alıcıdan gelen teklifi inceleyin; uygunsa onaylayın, değilse reddedin ya da kendi koşullarınızla karşı teklif gönderin. Bu rehberin sonunda karşı teklifiniz alıcıya iletilmiş olacak.",
   "facts": [
     {
       "icon": "clock",
@@ -11,7 +11,7 @@
     {
       "icon": "file",
       "label": "Gerekenler",
-      "value": "Miktar ve birim fiyat"
+      "value": "Aktif abonelik, miktar ve birim fiyat"
     },
     {
       "icon": "check",
@@ -53,12 +53,16 @@
           "type": "checklist",
           "items": [
             {
+              "title": "Aktif aboneliğiniz.",
+              "text": "Karşı teklif göndermek ve teklifi onaylamak için aktif aboneliğiniz olmalıdır; reddetmek abonelik istemez. Ayrıntılar [üyelik ve abonelik rehberinde](topic:uyelik-ve-abonelik)."
+            },
+            {
               "title": "Karşılayabileceğiniz miktar.",
-              "text": "Alıcının istediği adetle aynı olmak zorunda değil."
+              "text": "Alıcının istediği miktarla aynı olmak zorunda değil, ama ürünün minimum sipariş miktarının altına inemez."
             },
             {
               "title": "Birim fiyatınız.",
-              "text": "Bir adet için Türk lirası cinsinden önereceğiniz fiyat."
+              "text": "Bir satış birimi (örneğin bir koli) için Türk lirası cinsinden önereceğiniz fiyat."
             },
             {
               "title": "Teslim süresi ve ödeme vadesi.",
@@ -86,9 +90,9 @@
             "height": 631
           },
           "fields": [
-            "**Ürün, not ve teslimat yeri** — Ürünün adı, alıcının notu ve teslimat yeri.",
-            "**Miktar, Tarih, Son teklif** — İstenen adet, tarih ve son teklifi kimin verdiği.",
-            "**Birim fiyat ve toplam** — Alıcının önerdiği fiyat. **Beklemede** rozeti teklifin henüz sonuçlanmadığını gösterir.",
+            "**Ürün, not ve teslimat yeri** — Ürünün adı, alıcının notu ve teslimat yeri. Alıcı numune ya da özel üretim istediyse kartta **Numune talep edildi** ya da **OEM talep edildi** rozeti görünür.",
+            "**Miktar, Tarih, Son teklif** — İstenen miktar, tarih ve son teklifi kimin verdiği. **Son Teklif** alanında **Alıcı** yazıyorsa sıra sizdedir.",
+            "**Birim fiyat ve toplam** — Alıcının önerdiği fiyat. **Beklemede** rozeti pazarlığın sürdüğünü gösterir.",
             "[[Detay]], [[Mesajlar]] ve [[Karşı Teklif]] düğmeleri."
           ]
         }
@@ -101,7 +105,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "[[Detay]] düğmesi teklifin tamamını bir pencerede açar. Karar vermeden önce bilgileri gözden geçirin."
+          "text": "[[Detay]] düğmesi teklifin tamamını ve **Teklif Geçmişi**'ni bir pencerede açar. Karar vermeden önce bilgileri gözden geçirin."
         },
         {
           "type": "figure",
@@ -120,7 +124,19 @@
         {
           "type": "note",
           "tone": "info",
-          "text": "Pencereyi [[Kapat]] ile kapatıp karta dönün. [[Mesajlar]] düğmesi, karşı teklif gönderildiğinde ya da teklif onaylandığında etkinleşir. Telefon ve e-posta bilgileri ise ancak iki taraf da teklifi kabul ettikten sonra paylaşılır."
+          "text": "Kart üzerindeki [[Mesajlar]] düğmesi de bu pencereyi açar. Mesajlaşma, karşı teklif gönderildiğinde ya da teklif onaylandığında başlar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pencerenin **Pazarlık ve İletişim** alanında üç seçeneğiniz var: **Karşı Teklif Gönder**, **Teklifi Onayla** ve **Teklifi Reddet**."
+        },
+        {
+          "type": "list",
+          "items": [
+            "[[Teklifi Onayla]] önce emin olup olmadığınızı sorar. Onaylanan teklif **Siparişler** sayfasına geçer ve iki tarafın iletişim bilgileri açılır; ödeme ve teslimatı alıcıyla doğrudan kararlaştırırsınız.",
+            "[[Teklifi Reddet]] pazarlığı bitirir ve mesajlaşmayı kapatır. Bu işlem geri alınamaz.",
+            "[[Karşı Teklif Gönder]] kendi koşullarınızı önermenizi sağlar; sonraki adımda anlatıyoruz."
+          ]
         }
       ]
     },
@@ -131,7 +147,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Alıcının fiyatı sizin için uygun değilse ya da farklı koşullar önermek istiyorsanız kartta [[Karşı Teklif]] düğmesine tıklayın."
+          "text": "Alıcının fiyatı sizin için uygun değilse ya da farklı koşullar önermek istiyorsanız Detay penceresinde [[Karşı Teklif Gönder]] düğmesine tıklayın. Karttaki [[Karşı Teklif]] düğmesi de aynı pencereyi açar."
         },
         {
           "type": "figure",
@@ -143,9 +159,9 @@
           },
           "fields": [
             "**Mevcut Teklif** — Alıcının teklifinin özeti. Kendi teklifinizi bununla karşılaştırabilirsiniz.",
-            "**Miktar** — Alıcının istediği adetle dolu gelir. Karşılayabileceğiniz miktar farklıysa değiştirin.",
-            "**Birim Fiyat** — Bir adet için önerdiğiniz fiyat. Altındaki **Toplam** tutar otomatik hesaplanır.",
-            "**Notlar** — İsteğe bağlı. Teslim süresi ve ödeme vadesi gibi şartlarınızı yazın; alıcı teklifinizi bu notla görür.",
+            "**Miktar** — Alıcının istediği miktarla dolu gelir. Karşılayabileceğiniz miktar farklıysa değiştirin; ürünün minimum sipariş miktarının altına inemezsiniz.",
+            "**Birim Fiyat** — Bir satış birimi için önerdiğiniz fiyat. Altındaki **Toplam** tutar siz yazdıkça hesaplanır.",
+            "**Notlar** — İsteğe bağlı. Teslim süresi ve ödeme vadesi gibi şartlarınızı yazın; telefon ve e-posta yazılamaz. Not yazmazsanız alıcının önceki notu geçerli kalır.",
             "[[Karşı Teklif Gönder]] düğmesine tıklayın."
           ]
         },
@@ -163,7 +179,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Gönderdikten sonra teklif detayında yeni durumu görürsünüz."
+          "text": "Gönderdikten sonra teklif detayında yeni durumu görürsünüz. Alıcıya bildirim gider."
         },
         {
           "type": "figure",
@@ -177,6 +193,10 @@
             "**Karşı Teklif Yapıldı** rozeti, teklifinizin gönderildiğini gösterir.",
             "**Teklif Detayları** — Yeni birim fiyatınız ve toplam tutar. **Son Teklifi Gönderen** artık **Siz**'siniz."
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sıra artık alıcıda; yanıt gelene kadar teklifi onaylayamaz ya da yeni karşı teklif veremezsiniz. Pencerede **Karşı tarafın cevabı bekleniyor...** yazar. Teklifi geri çekmek isterseniz yanındaki [[Sil]] düğmesini kullanın; teklif **İptal edildi** olarak kalır."
         }
       ]
     },
@@ -187,7 +207,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Sıra alıcıda: teklifinizi onaylayabilir ya da yeni bir karşı teklifle yanıt verebilir. Yanıtı [[Teklifler]] sayfasından takip edin, [[Mesajlar]] düğmesiyle görüşmeye devam edin."
+          "text": "Sıra alıcıda: teklifinizi onaylayabilir, reddedebilir ya da yeni bir karşı teklifle yanıt verebilir. Yanıtı [[Teklifler]] sayfasından takip edin; karşı teklifinizle birlikte mesajlaşma da açıldı, [[Mesajlar]] düğmesiyle görüşmeye devam edin."
         }
       ]
     }
@@ -212,11 +232,11 @@
   "faq": [
     {
       "question": "Karşı teklifte hangi alanları değiştirebilirim?",
-      "answer": "Miktarı, birim fiyatı ve notları belirlersiniz. Miktar alıcının istediği adetle dolu gelir."
+      "answer": "Miktarı, birim fiyatı ve notları belirlersiniz. Miktar alıcının istediği miktarla dolu gelir ve ürünün minimum sipariş miktarının altına inemez."
     },
     {
       "question": "Notlar alanı zorunlu mu?",
-      "answer": "Hayır, isteğe bağlıdır. Ancak teslim süresi ve ödeme vadesi gibi şartlarınızı yazmanız önerilir."
+      "answer": "Hayır, isteğe bağlıdır. Not yazmazsanız alıcının önceki notu geçerli kalır. Notlara telefon ve e-posta yazılamaz."
     },
     {
       "question": "Alıcıyla ne zaman yazışabilirim?",
@@ -224,7 +244,15 @@
     },
     {
       "question": "Telefon ve e-posta bilgileri ne zaman paylaşılır?",
-      "answer": "İki taraf da teklifi kabul ettikten sonra paylaşılır."
+      "answer": "Teklif onaylandığında iki tarafın iletişim bilgileri açılır."
+    },
+    {
+      "question": "Karşı teklif ve onay için abonelik gerekir mi?",
+      "answer": "Evet. Karşı teklif göndermek ve teklifi onaylamak için aktif aboneliğiniz olmalıdır. Teklifi reddetmek abonelik istemez."
+    },
+    {
+      "question": "Gönderdiğim karşı teklifi geri çekebilir miyim?",
+      "answer": "Evet. Alıcı yanıt vermeden önce teklif detayındaki **Sil** düğmesine tıklayın. Teklif silinmez, **İptal edildi** olarak kalır."
     }
   ],
   "cta": {

@@ -3,7 +3,7 @@ import {
   Package, Play, Search, ShieldCheck, Store, Upload, User, Users, Wallet, type LucideIcon,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { formatGuideDate, guideAssetUrl } from "../services/guide-registry";
+import { formatGuideDate, youtubeEmbedUrl } from "../services/guide-registry";
 import type { GuideFactIcon, GuideTopic, GuideTopicContent } from "../services/guide.types";
 import { GuideInline } from "./guide-inline";
 
@@ -79,25 +79,21 @@ export function GuideFlow({ flow }: { flow: GuideTopicContent["flow"] }) {
   );
 }
 
+/** The topic's YouTube video, embedded directly on the page. */
 export function GuideVideo({ topic }: { topic: GuideTopic }) {
   const { t } = useTranslation("common");
-  if (!topic.videoUrl) return null;
+  const embed = topic.videoUrl ? youtubeEmbedUrl(topic.videoUrl) : null;
+  if (!embed) return null;
   return (
-    <a
-      href={topic.videoUrl}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="relative mb-2 mt-6 block overflow-hidden rounded-[20px] shadow-[0_16px_40px_rgba(20,30,44,0.12)]"
-    >
-      <img src={guideAssetUrl(topic.slug, "kapak.webp")} alt="" width={1440} height={810} loading="lazy" decoding="async" className="block h-auto w-full" />
-      <span aria-hidden className="absolute inset-0 bg-[linear-gradient(180deg,transparent_55%,rgba(20,30,44,0.7))]" />
-      <span className="absolute inset-x-[22px] bottom-[18px] flex items-center gap-4 text-white">
-        <span aria-hidden className="grid h-[60px] w-[60px] shrink-0 place-items-center rounded-full bg-brand-500 shadow-[0_10px_30px_rgba(0,0,0,0.35)]">
-          <Play className="ms-1 h-6 w-6 fill-navy-900 text-ink" />
-        </span>
-        <strong className="flex-1 text-base">{t("business.guide.topic.watchVideo", { title: topic.shortTitle })}</strong>
-        {topic.videoDuration ? <span className="rounded-lg bg-navy-900/75 px-2 py-1 text-[13px] font-bold">{topic.videoDuration}</span> : null}
-      </span>
-    </a>
+    <div className="mb-2 mt-6 aspect-video overflow-hidden rounded-[20px] bg-black shadow-[0_16px_40px_rgba(20,30,44,0.12)]">
+      <iframe
+        src={embed}
+        title={t("business.guide.topic.watchVideo", { title: topic.shortTitle })}
+        loading="lazy"
+        allow="encrypted-media; picture-in-picture; fullscreen"
+        allowFullScreen
+        className="h-full w-full border-0"
+      />
+    </div>
   );
 }

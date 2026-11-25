@@ -1,7 +1,7 @@
 {
   "slug": "destek",
   "summary": "Destek ekibine panelinizden talep oluşturun, İletişim sayfasından e-posta veya form ile ulaşın. Adım adım anlatım.",
-  "lead": "Bir sorunuz olduğunda panelinizdeki Destek sayfasından talep hazırlayabilir, İletişim sayfasındaki diğer kanallardan da bize ulaşabilirsiniz.",
+  "lead": "Bir sorunuz olduğunda alıcı ya da satıcı profilinizle panelinizdeki Destek sayfasından talep hazırlayabilir, İletişim sayfasındaki diğer kanallardan da bize ulaşabilirsiniz.",
   "facts": [
     {
       "icon": "clock",
@@ -69,6 +69,11 @@
             "**Sol menü** — Hesap başlığının altındaki [[Destek]].",
             "**Destek kartı** — Tüm araçlarınız altındaki [[Destek]]."
           ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "text": "Panel içi destek talebi alıcı ve satıcı profillerinde vardır. Bayilik veren, bayilik alan ya da girişimci profilindeyseniz Destek sayfasındaki [[Destek ekibine ulaşın]] düğmesi sizi İletişim sayfasına götürür; oradan 4. adımdaki kanallarla bize ulaşın."
         }
       ]
     },
@@ -112,7 +117,7 @@
           "fields": [
             "**Konu** — Sorunuzu birkaç kelimeyle özetleyin. Bu başlık talep listenizde görünür; talebi kolayca ayırt edersiniz.",
             "**Nasıl yardımcı olabiliriz?** — Ne yapmak istediğinizi, hangi sayfada olduğunuzu ve nerede takıldığınızı yazın. Gereken bilgiyi baştan verirseniz ekibimiz size ek soru sormadan yanıt verebilir.",
-            "**Ekler** — İsteğe bağlıdır. Durumu gösteren bir ekran görüntüsü ya da ilgili bir belgeniz varsa ekleyin; birden fazla dosya seçebilirsiniz.",
+            "**Ekler** — İsteğe bağlıdır. Resim, video, PDF, Word, Excel ya da metin dosyası ekleyebilirsiniz; en fazla 5 dosya, her biri en fazla 10 MB.",
             "Bilgileri kontrol edip [[Talebi gönder]] düğmesine tıklayın."
           ]
         },
@@ -130,7 +135,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Hesabınıza giriş yapamadığınızda da bize ulaşabilirsiniz. Sitenin en altındaki **İletişim ve Destek** bağlantısı İletişim sayfasını açar. Burada e-posta adreslerimiz ve ofis adresimiz yer alır; destek konuları için **destek@hepticaret.com** adresine yazabilirsiniz."
+          "text": "Hesabınıza giriş yapamadığınızda da bize ulaşabilirsiniz. Sitenin en altındaki **İletişim & Destek** bağlantısı İletişim sayfasını açar. Burada e-posta adreslerimiz ve ofis adresimiz yer alır; destek konuları için **destek@hepticaret.com** adresine yazabilirsiniz."
         },
         {
           "type": "figure",
@@ -159,8 +164,8 @@
           "fields": [
             "**Ad Soyad, E-posta** — Zorunludur. Size dönebilmemiz için e-posta adresinizi doğru yazın.",
             "**Telefon** — İsteğe bağlıdır.",
-            "**Konu** — Listeden Teknik Destek gibi en uygun başlığı seçin.",
-            "**Mesajınız** — Sorunuzu buraya yazın.",
+            "**Konu** — Zorunludur. Listeden Genel Bilgi, Teknik Destek, İş Birliği ya da Diğer seçeneklerinden en uygununu seçin.",
+            "**Mesajınız** — Zorunludur. Sorunuzu buraya yazın; mesaj en fazla 2.000 karakter olabilir.",
             "Hazırsanız [[Mesaj Gönder]] düğmesine tıklayın."
           ]
         }
@@ -173,7 +178,19 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Taleplerinizi ve görüşmelerinizi panelinizdeki **Destek** sayfasından dilediğiniz zaman takip edebilirsiniz. Giriş yapamadığınızda İletişim sayfasından bize yazabilirsiniz."
+          "text": "Taleplerinizi ve görüşmelerinizi panelinizdeki **Destek** sayfasından takip edin. Ekibimizin yanıtları talebin içinde görünür; yanıt için ayrıca bildirim ya da e-posta gönderilmez, bu yüzden Destek sayfanızı ara ara kontrol edin."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Durum** — Talebiniz **Açık**, **İşlemde**, **Çözüldü** ya da **Kapalı** olarak görünür.",
+            "**Yanıtınız** — Görüşmeyi sürdürmek için yanıtınızı yazıp [[Yanıtı gönder]] düğmesine tıklayın. Yanıtlara dosya eklenemez.",
+            "**Çözüldü ya da Kapalı talepler** — Bu taleplere yanıt yazılamaz. Yeni bir sorunuz varsa yeni talep açın."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Giriş yapamadığınızda İletişim sayfasından bize yazabilirsiniz."
         }
       ]
     }
@@ -193,11 +210,15 @@
   "faq": [
     {
       "question": "Destek sayfasına nereden ulaşırım?",
-      "answer": "Panelinizin sol menüsünde **Hesap** başlığı altındaki **Destek**'ten ya da **Tüm araçlarınız** altındaki **Destek** kartından."
+      "answer": "Panelinizin sol menüsünde **Hesap** başlığı altındaki **Destek**'ten ya da **Tüm araçlarınız** altındaki **Destek** kartından. Panel içi destek talebi alıcı ve satıcı profillerinde vardır; diğer profillerde **Destek ekibine ulaşın** düğmesi İletişim sayfasını açar."
     },
     {
       "question": "Talebime dosya ekleyebilir miyim?",
-      "answer": "Evet. **Ekler** alanı isteğe bağlıdır; ekran görüntüsü veya belge ekleyebilir, birden fazla dosya seçebilirsiniz."
+      "answer": "Evet. **Ekler** alanı isteğe bağlıdır; resim, video, PDF, Word, Excel ya da metin dosyası ekleyebilirsiniz. En fazla 5 dosya seçebilirsiniz, her biri en fazla 10 MB olabilir. Talebe sonradan yazdığınız yanıtlara dosya eklenemez."
+    },
+    {
+      "question": "Talebime yanıt geldiğini nasıl anlarım?",
+      "answer": "Yanıtlar talebin içinde, panelinizdeki **Destek** sayfasında görünür. Ayrıca bildirim ya da e-posta gönderilmez; Destek sayfanızı ara ara kontrol edin."
     },
     {
       "question": "Giriş yapamıyorum, nasıl ulaşırım?",
@@ -205,7 +226,7 @@
     },
     {
       "question": "İletişim formunda hangi alanlar zorunlu?",
-      "answer": "Ad Soyad, E-posta, Konu ve Mesajınız zorunludur; Telefon isteğe bağlıdır."
+      "answer": "Ad Soyad, E-posta, Konu ve Mesajınız zorunludur; Telefon isteğe bağlıdır. Mesaj en fazla 2.000 karakter olabilir."
     }
   ],
   "cta": {

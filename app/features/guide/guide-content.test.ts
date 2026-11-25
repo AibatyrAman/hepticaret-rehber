@@ -4,6 +4,14 @@ import { resolve } from "node:path";
 import test from "node:test";
 import { GUIDE_ROLE_IDS, type GuideRegistry, type GuideTopicContent } from "./services/guide.types";
 import { validateGuideTopic } from "./services/guide-validation";
+import { youtubeEmbedUrl } from "./services/guide-registry";
+
+test("youtubeEmbedUrl accepts watch and short links only", () => {
+  assert.equal(youtubeEmbedUrl("https://www.youtube.com/watch?v=vrNVUv9Wuqo"), "https://www.youtube-nocookie.com/embed/vrNVUv9Wuqo?rel=0");
+  assert.equal(youtubeEmbedUrl("https://youtu.be/C-HzXJlr5vo"), "https://www.youtube-nocookie.com/embed/C-HzXJlr5vo?rel=0");
+  assert.equal(youtubeEmbedUrl("https://www.youtube.com/playlist?list=PL1"), null);
+  assert.equal(youtubeEmbedUrl("not a url"), null);
+});
 
 const root = resolve(import.meta.dirname, "../../..");
 const contentDir = resolve(import.meta.dirname, "content/topics");
@@ -33,6 +41,7 @@ test("registry slugs and groups are consistent", () => {
     if (topic.videoUrl) {
       assert.ok(topic.videoDuration, `${topic.slug}: a video needs videoDuration`);
       assert.match(topic.videoUrl, /^https:\/\//, `${topic.slug}: videoUrl must be https`);
+      assert.ok(youtubeEmbedUrl(topic.videoUrl), `${topic.slug}: videoUrl must be a YouTube video link (plays in the modal)`);
       assert.ok(imageExists(topic.slug, "kapak.webp"), `${topic.slug}: video needs kapak.webp`);
     }
   }
